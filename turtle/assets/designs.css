@@ -1,0 +1,138 @@
+/* ============================================================
+   designs.css – wählbare Designs wie in Kara (assets/designs.css)
+   Klassisch = ohne Attribut (basis.css, turtle.css). Blüte und Winter setzen Variablen
+   und ein paar Regeln unter html[data-design="bluete"] bzw. "winter". Zuletzt laden, damit es
+   die Hell/Dunkel-Variablen überstimmt. Gesetzt von design-start.js, umgeschaltet
+   mit design.js.
+   ============================================================ */
+
+/* ---------- Umschalter ---------- */
+.design-knopf{
+  position:fixed;top:8px;right:8px;z-index:35;display:flex;align-items:center;gap:6px;
+  font:600 .78rem/1 "IBM Plex Sans",sans-serif;padding:7px 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;opacity:.92;
+}
+.design-knopf:hover{border-color:var(--accent);opacity:1}
+.design-knopf:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* im Vollbild stünde er auf den Knöpfen oben rechts */
+body[data-vollbild] .design-knopf{display:none}
+/* Musik-Knopf (nur Winter, neben dem Design-Knopf) */
+.design-musik{display:none;position:fixed;top:8px;right:118px;z-index:35;width:32px;height:32px;padding:0;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 .95rem/1 "IBM Plex Sans",sans-serif;cursor:pointer;opacity:.92;align-items:center;justify-content:center}
+html[data-design="winter"] .design-musik{display:flex}
+.design-musik:hover{border-color:var(--accent);opacity:1}
+.design-musik[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.design-musik:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body[data-vollbild] .design-musik{display:none!important}
+@media print{.design-musik{display:none!important}}
+@media print{.design-knopf,.design-aufstieg{display:none!important}}
+
+/* ---------- Blüte (hell, pastell) ---------- */
+html:root[data-design="bluete"]{
+  --ground:#fff7fb;--surface:#ffffff;--line:#f2d6e6;--ink:#3a2140;--ink-soft:#7a5f80;
+  --accent:#b8327a;--accent-soft:#fde6f1;--ok:#1f8a63;--ok-soft:#dff5ec;--no:#c2410c;--no-soft:#fde8e0;
+  --radius:12px;
+  /* Editor (turtle.css) */
+  --tok-kw:#b8327a;--tok-str:#2f6db5;--tok-num:#7d4cc9;--tok-com:#a08aa6;--tok-def:#7d4cc9;--tok-builtin:#1f8a63;
+  --sel:#fde0ee;--fehlerzeile:rgba(194,65,12,.14);--aktivzeile:rgba(184,50,122,.12);
+  color-scheme:light;
+}
+html[data-design="bluete"] body{background-image:radial-gradient(circle at 1px 1px,#f2d6e6 1.2px,transparent 0);background-size:22px 22px}
+html[data-design="bluete"] h1{background:linear-gradient(90deg,#b8327a,#7d4cc9);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-design="bluete"] .eyebrow::before{content:"\273F  "}
+html[data-design="bluete"] .bk-knopf.primaer{background:linear-gradient(90deg,#b8327a,#7d4cc9);border-color:transparent;color:#fff;border-radius:999px}
+
+/* ---------- Winter (hell, Eisfarben; festlich) ---------- */
+html:root[data-design="winter"]{
+  --ground:#f1f7fc;--surface:#ffffff;--line:#c9dcec;--ink:#14283c;--ink-soft:#4a6277;
+  --accent:#1a68a0;--accent-soft:#e2f0fa;--ok:#1b7048;--ok-soft:#ddf3e7;--no:#b3261e;--no-soft:#fde7e4;
+  --radius:12px;
+  /* Editor (turtle.css): Tannengrün, Eisblau, Rot und Gold sparsam */
+  --tok-kw:#b3261e;--tok-str:#1b6a9c;--tok-num:#8a5a00;--tok-com:#52697d;--tok-def:#0f5f8f;--tok-builtin:#1a7048;
+  --sel:#d6eaf8;--fehlerzeile:rgba(179,38,30,.13);--aktivzeile:rgba(26,104,160,.12);
+  color-scheme:light;
+}
+html[data-design="winter"] body{
+  background-color:var(--ground);
+  background-image:linear-gradient(180deg,#cfe4f5 0,#e6f1fa 260px,#f1f7fc 620px);background-repeat:no-repeat;
+  position:relative;
+}
+html[data-design="winter"] h1{
+  background:linear-gradient(100deg,#174f7a 0%,#174f7a 38%,#2a78b0 50%,#174f7a 62%,#174f7a 100%) 100% 0/260% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:eisschimmer 7s ease-in-out infinite;
+}
+@keyframes eisschimmer{0%,30%{background-position:100% 0}70%,100%{background-position:0 0}}
+html[data-design="winter"] .eyebrow::before{content:"\2744  ";color:#c8323c}
+html[data-design="winter"] .bk-knopf.primaer{background:linear-gradient(90deg,#1a68a0,#2a5fa8);border-color:transparent;color:#fff;border-radius:999px}
+
+/* Fallender Schnee: zwei feste Ebenen hinter dem Inhalt (nur transform) */
+html[data-design="winter"]::before,html[data-design="winter"]::after{
+  content:"";position:fixed;left:0;width:100%;z-index:-1;pointer-events:none;will-change:transform;
+}
+html[data-design="winter"]::before{top:-380px;height:calc(100% + 380px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='380' viewBox='0 0 380 380'%3E%3Cdefs%3E%3Cg id='f' stroke='%238dbbe0' stroke-width='1.6' stroke-linecap='round' fill='none'%3E%3Cpath d='M0 -9V9M-7.8 -4.5L7.8 4.5M-7.8 4.5L7.8 -4.5M-2 -7L0 -5L2 -7M-2 7L0 5L2 7'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f' transform='translate(40 60) rotate(10) scale(1.1)'/%3E%3Cuse href='%23f' transform='translate(160 210) rotate(40) scale(0.7)'/%3E%3Cuse href='%23f' transform='translate(290 90) rotate(0) scale(1.4)'/%3E%3Cuse href='%23f' transform='translate(330 310) rotate(20) scale(0.8)'/%3E%3Cuse href='%23f' transform='translate(95 330) rotate(50) scale(1.0)'/%3E%3Ccircle cx='220' cy='30' r='3' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='120' cy='130' r='2.2' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='350' cy='200' r='2.6' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='20' cy='230' r='2' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='240' cy='350' r='3' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3C/svg%3E") 0 0/380px 380px repeat;animation:schneefall1 22s linear infinite;opacity:.8}
+html[data-design="winter"]::after{top:-520px;height:calc(100% + 520px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cdefs%3E%3Cg id='f' stroke='%23a3c8e8' stroke-width='1.5' stroke-linecap='round' fill='none'%3E%3Cpath d='M0 -9V9M-7.8 -4.5L7.8 4.5M-7.8 4.5L7.8 -4.5M-2 -7L0 -5L2 -7M-2 7L0 5L2 7'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f' transform='translate(80 120) rotate(15) scale(0.8)'/%3E%3Cuse href='%23f' transform='translate(260 60) rotate(35) scale(1.0)'/%3E%3Cuse href='%23f' transform='translate(430 260) rotate(5) scale(0.7)'/%3E%3Cuse href='%23f' transform='translate(180 400) rotate(25) scale(1.2)'/%3E%3Cuse href='%23f' transform='translate(470 470) rotate(45) scale(0.6)'/%3E%3Ccircle cx='350' cy='100' r='2.4' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='30' cy='300' r='2.8' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='300' cy='200' r='2' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='120' cy='260' r='2' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='400' cy='380' r='3' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3Ccircle cx='220' cy='500' r='2.2' fill='%23ffffff' stroke='%23b9d7ee' stroke-width='.8'/%3E%3C/svg%3E") 0 0/520px 520px repeat;animation:schneefall2 34s linear infinite;opacity:.65}
+@keyframes schneefall1{to{transform:translate3d(0,380px,0)}}
+@keyframes schneefall2{to{transform:translate3d(0,520px,0)}}
+
+/* Schneedecke mit Eiszapfen am Kopf, Schneewehe am Fuss der Seite (überdecken nichts) */
+html[data-design="winter"] body:not([data-vollbild]) .bk{padding-top:46px}
+html[data-design="winter"] body::after{
+  content:"";position:absolute;top:0;left:0;right:0;height:42px;z-index:1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='42' viewBox='0 0 240 42'%3E%3Cg stroke-linejoin='round'%3E%3Cpath d='M0 -2H240V14Q220 23 200 14Q170 3 140 16Q110 27 80 14Q40 1 0 14Z' fill='%23ffffff'/%3E%3Cpath d='M240 14Q220 23 200 14Q170 3 140 16Q110 27 80 14Q40 1 0 14' fill='none' stroke='%23c3dcf0' stroke-width='1.2'/%3E%3Cpath d='M26 11L34 11L30 28 Z' fill='%23eef7fd' stroke='%23c3dcf0' stroke-width='1'/%3E%3Cpath d='M96 11L104 11L100 36 Z' fill='%23eef7fd' stroke='%23c3dcf0' stroke-width='1'/%3E%3Cpath d='M148 11L156 11L152 23 Z' fill='%23eef7fd' stroke='%23c3dcf0' stroke-width='1'/%3E%3Cpath d='M210 11L218 11L214 31 Z' fill='%23eef7fd' stroke='%23c3dcf0' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E") 0 0/240px 42px repeat-x;filter:drop-shadow(0 2px 3px rgba(60,110,160,.18));
+}
+html[data-design="winter"] body::before{
+  content:"";position:absolute;bottom:0;left:0;right:0;height:34px;z-index:1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='34' viewBox='0 0 300 34'%3E%3Cpath d='M0 36V20Q40 4 90 18Q140 30 190 14Q250 -2 300 20V36Z' fill='%23ffffff'/%3E%3Cpath d='M0 20Q40 4 90 18Q140 30 190 14Q250 -2 300 20' fill='none' stroke='%23c3dcf0' stroke-width='1.2'/%3E%3C/svg%3E") 0 100%/300px 34px repeat-x;
+}
+
+/* Frostige Panels: weisser Innenrand, zarter Eisverlauf, Eiskristall in der Ecke */
+html[data-design="winter"] .bk-bau,html[data-design="winter"] .bk-lauf,html[data-design="winter"] .bk-aufgabe,html[data-design="winter"] .bk-pfad{
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg stroke='%239cc4e4' stroke-width='1.3' stroke-linecap='round' fill='none' opacity='.55'%3E%3Cpath d='M56 0L26 30M56 0H28M56 0V28M48 0L40 8M56 8L48 16M42 14L34 14M44 20L44 12M36 22L30 22M30 36L28 30M22 34L26 30'/%3E%3C/g%3E%3C/svg%3E") right 0 top 0/56px 56px no-repeat,linear-gradient(180deg,#ffffff 0,#f5faff 100%);
+  border-color:#bcd6ea;box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(255,255,255,.85),0 6px 18px rgba(70,120,170,.12);
+}
+html[data-design="winter"] body[data-vollbild] .bk-bau,html[data-design="winter"] body[data-vollbild] .bk-lauf{box-shadow:none}
+
+/* Gelegentliche Gäste (design.js legt die Elemente an): Schneemann, Schneeball, Skifahrer.
+   Lange Zyklen, nur kurz sichtbar; nur transform (Spur: clip-path); ohne Wirkung auf Klicks. */
+.winter-vorne,.winter-hinten{display:none}
+html[data-design="winter"] .winter-vorne,html[data-design="winter"] .winter-hinten{display:block;position:fixed;inset:0;pointer-events:none;overflow:hidden}
+html[data-design="winter"] .winter-vorne{z-index:4}
+html[data-design="winter"] .winter-hinten{z-index:-1}
+.winter-schneemann{position:absolute;left:0;bottom:6px;font-size:2rem;line-height:1;animation:schneemann 61s linear 14s infinite;transform:translate3d(-80px,0,0)}
+.winter-schneemann span{display:block;animation:wackeln .7s ease-in-out infinite alternate}
+@keyframes schneemann{0%{transform:translate3d(-80px,0,0)}9%{transform:translate3d(calc(100vw + 80px),0,0)}100%{transform:translate3d(calc(100vw + 80px),0,0)}}
+@keyframes wackeln{from{transform:rotate(-7deg) translateY(0)}to{transform:rotate(7deg) translateY(-4px)}}
+.winter-ball{position:absolute;left:0;bottom:12vh;animation:ballx 43s linear 27s infinite;transform:translate3d(-30px,0,0)}
+.winter-ball i{display:block;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,#e9f4fc 55%,#bcd6ea 100%);box-shadow:0 1px 3px rgba(60,110,160,.35);animation:bally 43s ease-out 27s infinite;transform:translate3d(0,0,0)}
+@keyframes ballx{0%{transform:translate3d(-30px,0,0)}5%{transform:translate3d(calc(100vw + 30px),0,0)}100%{transform:translate3d(calc(100vw + 30px),0,0)}}
+@keyframes bally{0%{transform:translate3d(0,0,0);animation-timing-function:ease-out}2.5%{transform:translate3d(0,-36vh,0);animation-timing-function:ease-in}5%,100%{transform:translate3d(0,20vh,0)}}
+.winter-ski{position:absolute;left:0;top:0;font-size:1.6rem;line-height:1;visibility:hidden;offset-rotate:0deg;offset-anchor:50% 50%}
+.winter-spur{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+.winter-spur svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.winter-spur path{fill:none;stroke:rgba(120,160,195,.55);stroke-width:2;stroke-linecap:round;stroke-dasharray:1 1}
+/* Taste F: Schneemann sofort (design.js setzt «sofort»); der Skifahrer läuft über design.js (Kurvenpfad) */
+.winter-schneemann.sofort{animation:schneemann 61s linear 0s 1}
+body[data-vollbild] .winter-vorne,body[data-vollbild] .winter-hinten{display:none!important}
+@media (prefers-reduced-motion:reduce){html[data-design="winter"] .winter-vorne,html[data-design="winter"] .winter-hinten{display:none}}
+@media print{.winter-vorne,.winter-hinten{display:none!important}}
+
+/* Im Vollbild zurücknehmen: Platz fürs Feld */
+html[data-design="winter"] body[data-vollbild]::after,html[data-design="winter"] body[data-vollbild]::before{display:none}
+html[data-design="winter"]:has(body[data-vollbild])::before,html[data-design="winter"]:has(body[data-vollbild])::after{display:none}
+
+@media (max-width:40rem){html[data-design="winter"] body::after{height:32px;background-size:180px 32px}}
+@media (prefers-reduced-motion:reduce){
+  html[data-design="winter"]::before,html[data-design="winter"]::after,html[data-design="winter"] h1{animation:none}
+  html[data-design="winter"]::before,html[data-design="winter"]::after{will-change:auto;opacity:.5}
+}
+@media print{
+  html[data-design="winter"]::before,html[data-design="winter"]::after,html[data-design="winter"] body::after,html[data-design="winter"] body::before{display:none!important}
+  html[data-design="winter"] h1{background:none;color:#000;animation:none}
+}
+
+/* Aufsteigende Blumen (Blüte) bzw. fallende Flocken (Winter) bei einer gelösten Aufgabe */
+.design-aufstieg.faellt{bottom:auto;top:-10vh;animation-name:fallen}
+@keyframes fallen{from{transform:translateY(0) rotate(-12deg);opacity:1}to{transform:translateY(118vh) rotate(25deg);opacity:0}}
+.design-aufstieg{position:fixed;bottom:-10vh;z-index:9000;pointer-events:none;font-size:2.2rem;animation:aufsteigen 3s ease-out both}
+@keyframes aufsteigen{from{transform:translateY(0) rotate(-8deg);opacity:1}to{transform:translateY(-115vh) rotate(14deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.design-aufstieg{animation-duration:.01s}}

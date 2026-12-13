@@ -1,0 +1,11 @@
+{
+  "name": "pyturtles-kurs",
+  "private": true,
+  "scripts": {
+    "test": "node --test werkzeuge/test_run.js && playwright test",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "~1.58.2"
+  }
+}

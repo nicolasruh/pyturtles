@@ -1,0 +1,2303 @@
+{
+  "demos": [
+    {
+      "id": "demo-stern",
+      "slug": "stern",
+      "titel": "Stern",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass ein Stern mit sechs Strahlen gezeichnet wird.</p>",
+        "<p>Können Sie ein schwarzes Oktagon (Achteck) mit Seitenlänge 50 daraus machen?</p>",
+        "<p>Und jetzt ein Siebeneck, mit 5 Pixel breiten Linien in violett.</p>"
+      ],
+      "einleitung": "Dieses Demo ist ein erster Einstieg ins Programmieren mit Python-Turtles.",
+      "fragen": "<ol>\n<li>Welche Figur wird gezeichnet?</li>\n<li>Was bewirken die auskommentierten Code-Zeilen? (Gibt es Abhängigkeiten mit anderen Zeilen?)</li>\n<li>Wo findet man eine Liste der Befehle, die man der Turtle geben kann?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Ähnliche Aufgaben: <a href=\"einheit.html?typ=aufgabe&amp;slug=stern\">Stern</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=quadrat\">Quadrat</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=dashdot\">DashDot</a> </li>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/befehle\">Turtle-Befehlen</a></li>\n<li>Noch mehr <a href=\"https://py.oinf.ch/aufgaben/category:1#body-wrapper\">Einstiegsaufgaben</a></li>\n</ul>"
+    },
+    {
+      "id": "demo-schneemann",
+      "slug": "schneemann",
+      "titel": "Schneemann",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Striche",
+        "Kreise",
+        "Punkte",
+        "Shapes"
+      ],
+      "erweiterungen": [
+        "<p>Zeichnen Sie dem Schneemann passende Knöpfe auf den Bauch.</p>",
+        "<p>Zeichnen Sie auch den zweiten Arm des Schneemanns.</p>",
+        "<p>Zeichnen Sie ihm auch noch einen bunten Hut auf den Kopf.</p>",
+        "<p>Signieren Sie das Bild, indem Sie Ihre Initialen neben den Schneemann zeichnen.</p>"
+      ],
+      "einleitung": "Dieses Demo zeigt, wie man Striche, Kreise, Punkte (und Shapes) zeichnet.",
+      "fragen": "<ol>\n<li>Welche Figur wird gezeichnet?</li>\n<li>Was bewirken die auskommentierten Code-Zeilen? (Gibt es Abhängigkeiten mit anderen Zeilen?)</li>\n<li>Was bewirkt das Minus beim letzten circle?</li>\n<li>Mit welchem Trick wird die Anfangsposition des Arm-Strichs gefunden?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/befehle\">Turtle-Befehlen</a></li>\n<li>Weitere Aufgaben zu Zeichenbefehlen: <a href=\"einheit.html?typ=aufgabe&amp;slug=olympische_ringe\">Olympische Ringe</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=flagge\">Flagge</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=herz\">Herz</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=gesicht\">Gesicht</a>;</li>\n<li>Noch mehr <a href=\"https://py.oinf.ch/aufgaben/category:1#body-wrapper\">einfache Aufgaben</a></li>\n</ul>"
+    },
+    {
+      "id": "demo-schnecke",
+      "slug": "schnecke",
+      "titel": "Schnecke",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Farben",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p>Gestalten Sie auch die Dicke der Striche variabel: Je länger der Strich, desto dünner soll er sein.</p>",
+        "<p>Zeichnen Sie grösser werdende Kreise anstelle der Striche.</p>",
+        "<p>Und jetzt grösser werdende Fünfecke (Tipp: der circle()-Befehl kann mehr).</p>"
+      ],
+      "einleitung": "Dieses Demo führt ein in den Umgang mit Variablen.",
+      "fragen": "<ol>\n<li>Welche Figur wird gezeichnet?</li>\n<li>Was bewirken die auskommentierten Code-Zeilen? (Gibt es Abhängigkeiten mit anderen Zeilen?)</li>\n<li>Welche Zahlen verändern die Figur wie? (Und warum?)</li>\n<li>Wozu setzt man Variablen ein? (Tipp: es gibt eigentlich drei Gründe)</li>\n</ol>",
+      "mehr": "<ul>\n<li>Ähnliche Aufgaben: <a href=\"einheit.html?typ=aufgabe&amp;slug=kreishelix\">Kreishelix</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=spirale_1\">Spirale_1</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=spirale_2\">Spirale_2</a> </li>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/variablen\">Variablen</a></li>\n<li>Noch mehr <a href=\"https://py.oinf.ch/aufgaben/tag:Variablen#body-wrapper\">Aufgaben mit Variablen</a></li>\n</ul>"
+    },
+    {
+      "id": "demo-farbquadrat",
+      "slug": "farbquadrat",
+      "titel": "Farbquadrat",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass der Punkt oben rechts die Farbe Cyan (=Mischung aus blau und grün) hat.</p>",
+        "<p>Wie schaffen Sie es mit möglichst wenigen Code-Änderungen, dass die Figur an einer der Diagonalen gespiegelt gezeichnet wird?</p>",
+        "<p>Ändern Sie den Code so ab, dass ein Verlauf von Violett-Tönen entsteht.</p>",
+        "<p>Ändern Sie den Code so ab, dass ein horizontaler Verlauf Rot nach Grün entsteht.</p>",
+        "<p>Ändern Sie den Code so ab, dass ein vertikaler Verlauf von Schwarz via Grau nach Weiss entsteht.</p>",
+        "<p>Sorgen Sie dafür, dass ein Farbverlauf von aussen (schwarz) nach innen (weiss) entsteht.</p>",
+        "<p>Zeichnen Sie mithilfe einzelner Punkte eine ganz andere Figur (z.B. ein Dreieck) oder Linie (z.B. eine Spirale) mit einem passenden Farbverlauf.</p>"
+      ],
+      "einleitung": "Dieses Demo zeigt den Einsatz von RGB-Farben (und einer doppelten Schleife).",
+      "fragen": "<ol>\n<li>Was wird gezeichnet?</li>\n<li>Wieso entstehen genau diese Farben?</li>\n<li>Was bewirken die auskommentierten Code-Zeilen?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/farben\">Farben</a></li>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/schleifen\">Schleifen</a></li>\n<li>Viele <a href=\"https://py.oinf.ch/aufgaben\">Aufgaben</a> haben mit Farben und/oder Schleifen zu tun - suchen Sie sich etwas aus.</li>\n</ul>\n<p><em>Hinweis: In der Übersicht sind die Aufgaben grob nach Schwierigkeit geordnet. Per Klick auf die Tags kann man ausserdem diejenigen Aufgaben herausfiltern, die das jeweilige Konzept benötigen.</em></p>"
+    },
+    {
+      "id": "demo-fadenbild",
+      "slug": "fadenbild",
+      "titel": "Fadenbild",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass auch unten von 6 Punkten ausgegangen wird, jedoch nur die schiefen Linien (also keine senkrechte Linien) gezeichnet werden.</p>",
+        "<p>Lassen Sie die senkrechten Linien auch zeichnen, jedoch in sattem Rot.</p>",
+        "<p>Ändern Sie die Strichdicke in Abhängigkeit der x-Koordinate des unteren Punktes: Je weiter rechts der Punkt, desto dünner die Linie.</p>",
+        "<p>Ändern Sie die Strichdicke in Abhängigkeit der Neigung: Je steiler die Linie, desto dicker.</p>",
+        "<p>Lassen Sie beim Zeichnen jeder Linie die Länge dieser Linie ausgeben (Pythagoras...). Machen Sie die Strickdicke von der Länge abhängig (je länger desto dünner).</p>",
+        "<p>Wenn Sie das Bild mit Fadenstücken legen wollen: Wie viel Faden (Länge) brauchen Sie dazu insgesamt? Lassen Sie die Gesamtlänge ausgeben.</p>"
+      ],
+      "einleitung": "Dieses Demo zeigt den Umgang mit verschachtelten Schleifen",
+      "fragen": "<ol>\n<li>Wie viele Linien werden insgesamt gezeichnet?</li>\n<li>In welcher Reihenfolge werden die Linien gezeichnet?</li>\n<li>Was passiert, wenn die innere Schleife durch die auskommentierte Variante ersetzt wird? </li>\n<li>Was bewirkt die auskommentierte Verzweigung? (Und wie \"rettet\" man nach entfernen des # die Syntax?)</li>\n<li>Was passiert, wenn man in der Verzweigung das == durch ein != ersetzt?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Ähnliche Aufgaben: <a href=\"einheit.html?typ=aufgabe&amp;slug=faeden_1\">Fäden_1</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=faeden_3\">Fäden_3</a>; <a href=\"einheit.html?typ=aufgabe&amp;slug=faeden_4\">Fäden_4</a> </li>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/schleifen\">Variablen</a></li>\n<li>Noch mehr <a href=\"https://py.oinf.ch/aufgaben/tag:Schleifen#body-wrapper\">Aufgaben mit Schleifen</a></li>\n</ul>"
+    },
+    {
+      "id": "demo-treppe",
+      "slug": "treppe",
+      "titel": "Treppe",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass alle waagrechten Striche eine andere Farbe haben als die senkrechten.</p>",
+        "<p>Die ersten 4 Stufen sollen mit Strichdicke 10 gezeichnet werden, alle weiteren mit Dicke 5.</p>",
+        "<p>Wählen Sie die Option i%6==0 und lassen Sie insgesamt 30 Striche zeichnen. Können Sie den Code nun noch so abändern, dass jedes zweite Quadrat eine andere Farbe hat?</p>",
+        "<p>Können Sie mit möglichst wenigen Änderungen im Code einen Stern mit sechs Ecken zeichnen?</p>"
+      ],
+      "einleitung": "Dieses Demo zeigt den Umgang mit Verzweigungen sowie die in vielerlei Hinsicht sehr nützliche Modulo-Operation.",
+      "fragen": "<ol>\n<li>Wieso steht in der Bedingung ein doppeltes Gleichzeichen?</li>\n<li>Für die wievielte Iteration ist die Bedingung wahr? (Und welche Farbe haben die folgenden Linien?)</li>\n<li>Was bedeutet das %-Zeichen in der zweiten Bedingung?</li>\n<li>Welche Figur wird gezeichnet, wenn der Block-Kommentar entfernt wird?</li>\n<li>Welche Figur ergibt sich, wenn die zweite Bedingung geändert wird auf i%2==1?</li>\n<li>Welche Figur ergibt sich, wenn die zweite Bedingung geändert wird auf i%3==0? (Und für i%4==0? Und für i%6==0?)</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/verzweigungen\">Verzweigungen</a></li>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/modulo\">Modulo</a></li>\n<li>Weitere <a href=\"https://py.oinf.ch/aufgaben/tag:Verzweigungen#body-wrapper\">Aufgaben mit Verzweigungen</a> (der Einsatz von Modulo vereinfacht häufig die Umsetzung)</li>\n</ul>"
+    },
+    {
+      "id": "demo-drunkenturtle",
+      "slug": "drunkenturtle",
+      "titel": "DrunkenTurtle",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass anstelle des Strichs jeweils ein Dot mit Radius 10 an die Position der Turtle gezeichnet wird.</p>",
+        "<p>Sorgen Sie für eine ansehnliche Farbgebung, bei der mindestens einer der vier Parameter (RGB plus Deckkraft) zufällig gewählt wird.</p>",
+        "<p>Auch die Radien der Kreise sollen sich verändern. Der neue Radius soll dafür nicht komplett zufällig gewählt werden, sondern um höchstens 5 Pixel grösser oder kleiner sein als der vorherige (Prinzip s. oben bei der Strichdicke).</p>",
+        "<p>(optional) Zeichnen Sie wieder Striche statt Dots und benutzen Sie die Variable, mit der eben noch die Radien der Dots festgelegt wurden, um die Drehung der Turtle nach jedem Strich zu bestimmen.</p>"
+      ],
+      "einleitung": "Dieses Demo zeigt den Einsatz von Zufallszahlen.",
+      "fragen": "<ol>\n<li>Nach welcher Methode entsteht hier eine Zeichnung?</li>\n<li>Was bewirken die auskommentierte Code-Zeilen? (Gibt es Abhängigkeiten mit anderen Zeilen?)</li>\n<li>Welchem Zweck dient der auskommentierte Block (die zwei Verzweigungen am Ende)</li>\n<li>Wie/wofür wird der Modulo-Operator eingesetzt?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/zufall\">Zufall</a></li>\n<li>Weitere <a href=\"https://py.oinf.ch/aufgaben/tag:Zufall#body-wrapper\">Aufgaben mit Zufall</a> (natürlich kann man auch in alle bisher gezeichneten Figuren zufällige Elemente einbauen)</li>\n</ul>"
+    },
+    {
+      "id": "demo-sternenhimmel",
+      "slug": "sternenhimmel",
+      "titel": "Sternenhimmel",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Anstatt Sterne sollen Sechsecke gezeichnet werden. Benutzen Sie dafür eine neue Funktionsdefinition, etwa so: def sechseck():</p>",
+        "<p>Erweitern Sie die eben erstellte Funktion um Übergabewerte für Grösse und Strichdicke, also: def sechseck(kantenLaenge, strichDicke): Die beiden Übergabewerte sollen beim Aufruf der Funktion zufällig gewählt werden.</p>",
+        "<p>Und jetzt Schneeflocken: Definieren Sie eine weitere Funktion namens flocke(), in deren Körper Sie Aufrufe von stern() und sechseck() kombinieren, um eine Art Schneeflocke zu zeichnen. Bauen Sie ggf. passende Übergabewerte ein.</p>",
+        "<p>Und/oder passen Sie die ein oder andere Funktion so an, dass die Funktion flocke() noch echter aussehende Schneeflocken (mit geeigneten Zufallsvariationen?) produziert.</p>"
+      ],
+      "einleitung": "Dieses Demo führt ein in selbst definierte Funktionen.",
+      "fragen": "<ol>\n<li>Was wird hier gezeichnet?</li>\n<li>Wieso gibt es einen Fehler, wenn der Kommentar vor stern() entfernt wird?</li>\n<li>War der Block-Kommentar um das \"def stern():\" notwendig?</li>\n<li>Könnte die Definition der Funktion stern() auch anderswo stehen?</li>\n<li>*Wie kann man die Grösse des Sterns beim Aufruf einstellbar machen? </li>\n<li>Wie könnte man die drei Zeilen zur zufälligen Bestimmung der Position in eine eigene Funktion auslagern?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/funktionen\">Funktionen</a></li>\n<li>Weitere <a href=\"https://py.oinf.ch/aufgaben/tag:Funktionen#body-wrapper\">Aufgaben mit Funktionen</a> (natürlich kann man auch in alle bisher gezeichneten Figuren zufällige Elemente einbauen)</li>\n</ul>"
+    },
+    {
+      "id": "demo-polygone",
+      "slug": "polygone",
+      "titel": "Polygone",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen",
+        "Funktionen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass das kleinste Polygon sechs, das grösste 12 Ecken hat.</p>",
+        "<p>Jetzt 4 Ecken, dann 6, dann 8, usw. (bis 20), und nach jedem Polygon jeweils 30 Grad weiter nach rechts drehen.</p>",
+        "<p>Sorgen Sie dafür, dass der Funktion polygon() auch die gewünschte Seitenlänge übergeben werden kann.</p>",
+        "<p>Nutzen Sie die eben eingeführte Anpassung, um insgesamt 10 Fünfecke so zu zeichnen, dass die Seitenlänge jedes Fünfecks 10 Pixel grösser ist als die des vorhergehenden; das kleinste Fünfeck soll die Seitenlänge 30 haben.</p>"
+      ],
+      "einleitung": "Dieses Demo vertieft das Arbeiten mit Funktionen, insb. solcher mit Übergabewerten.",
+      "fragen": "<ol>\n<li>Welche Figur wird gezeichnet?</li>\n<li>Wie definiert man eigene Befehle (=Funktionen)?</li>\n<li>Ist es wichtig, wo die Funktionsdefinitionen stehen?</li>\n<li>Wozu dient die Funktion teleport()?</li>\n<li>Wieso lohnt sich die Funktion teleport() in diesem Beispiel eigentlich nicht?</li>\n<li>Wann brauchen Funktionen (welche) Übergabewerte?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/funktionen\">Funktionen</a></li>\n<li>Weitere <a href=\"https://py.oinf.ch/aufgaben/tag:Funktionen#body-wrapper\">Aufgaben mit Funktionen</a></li>\n</ul>"
+    },
+    {
+      "id": "demo-farblisten",
+      "slug": "farblisten",
+      "titel": "Farblisten",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass jede der vorhandenen Farben genau 2x benutzt wird. (Achtung: Es soll auch z.B. die Reihenfolge blau, rot, rot, gelb, blau, gelb möglich sein.)</p>",
+        "<p>Ändern Sie den Code so ab, dass die Radien zufällig gewählt werden, die Punkte aber trotzdem immer grösser werden.</p>",
+        "<p>Zeichnen Sie einen Regenbogen (z.B. mit grossen Dots auf der Position 0|-200). Achten Sie darauf, die \"richtigen\" sieben Farben zu verwenden – in der korrekten Reihenfolge</p>"
+      ],
+      "einleitung": "Dieses Demo führt ein in den Umgang mit Listen (bzw. Arrays).",
+      "fragen": "<ol>\n<li>In welcher Reihenfolge werden die farbigen Punkte gezeichnet?</li>\n<li>Was bewirken die auskommentierte Code-Zeilen? (Gibt es Abhängigkeiten mit anderen Zeilen?)</li>\n<li>Was macht die Funktion len() ?</li>\n<li>Worauf muss man achten, wenn das Einfügen/Löschen einer Farbe in der Liste im Rest des Programms keine Probleme verursachen soll?</li>\n<li>Verstehen sie die alternative Version im finalen Blockkommentar?  Was bewirkt die Funktion pop()? Welche Farbreihenfolge ergibt sich?</li>\n</ol>",
+      "mehr": ""
+    },
+    {
+      "id": "demo-zahlenraten",
+      "slug": "zahlenraten",
+      "titel": "Zahlenraten",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Machen Sie das Spiel attraktiver: Geben Sie bei falschen Eingaben jeweils eine Rückmeldung, ob die eingegebene Zahl zu klein ist oder ob sie zu gross ist. (Entscheiden Sie selber, ob Sie diese Rückmeldung als Text ausgeben oder Sie die Farbe der ausgegebenen Zahl passend wählen.)</p>",
+        "<p>Anstatt Ratezahlen sollen zwei Werte abgefragt werden: Einer für Körpergrösse (in cm) und einer für Gewicht (in kg).</p>",
+        "<p>Auf Basis dieser Angaben soll dann der <a href=\"https://de.wikipedia.org/wiki/Body-Mass-Index\">BMI</a> ausgerechnet und angezeigt werden.</p>",
+        "<p>Zusätzlich soll noch die <a href=\"https://de.wikipedia.org/wiki/Body-Mass-Index#Interpretation\">Interpretation des BMI-Werts</a> angezeigt werden, also \"Untergewicht\" oder \"Normalgewicht\" oder ...</p>"
+      ],
+      "einleitung": "Dieses Demo führt ein in Eingaben sowie Textausgabe (in die Konsole bzw. Zeichnungsfläche).",
+      "fragen": "<ol>\n<li>Wie funktioniert das hier umgesetzte Mini-Spiel?</li>\n<li>Wozu dient das <code>int()</code> in Zeile 12? </li>\n<li>Wozu braucht es im finalen <code>write()</code> in Zeile 18 das <code>str()</code>? Und wie ist das Plus zu verstehen?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/eingaben\">Eingaben</a></li>\n<li>Weitere <a href=\"https://py.oinf.ch/aufgaben/tag:Eingaben#body-wrapper\">Aufgaben mit Eingaben</a></li>\n</ul>"
+    },
+    {
+      "id": "demo-sternenhimmel-ohne-uebergabewerte",
+      "slug": "sternenhimmel-ohne-uebergabewerte",
+      "titel": "Sternenhimmel ohne Übergabewerte",
+      "entwurf": true,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Striche",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p>Lagen Sie auch die Zeile zur zufälligen Bestimmung geeignet aus.</p>",
+        "<p>Anstatt Sterne sollen Sechsecke gezeichnet werden. Benutzen Sie dafür eine neue Funktionsdefinition, etwa so: def sechseck():</p>",
+        "<p>Und jetzt Schneeflocken: Definieren Sie eine weitere Funktion namens flocke(), in deren Körper Sie Aufrufe von stern() und sechseck() kombinieren, um eine Art Schneeflocke zu zeichnen.<br />\nTipp: Damit das Sechseck kleiner wird, können Sie innerhalb von flocke() nach dem Zeichnen des Sterns den Wert der Variablen \"size\" ändern.</p>"
+      ],
+      "einleitung": "Dieses Demo führt ein in selbst definierte Funktionen.",
+      "fragen": "<ol>\n<li>Was wird hier gezeichnet?</li>\n<li>Wieso gibt es einen Fehler, wenn der Kommentar vor stern() entfernt wird?</li>\n<li>War der Block-Kommentar um das \"def stern():\" notwendig?</li>\n<li>Könnte die Definition der Funktion stern() auch anderswo stehen? (Also z.B. nach dem Hauptprogramm?)</li>\n<li>Wie könnte man die drei Zeilen zur zufälligen Bestimmung der Position in eine eigene Funktion auslagern?</li>\n</ol>",
+      "mehr": "<ul>\n<li>Informationen zu <a href=\"https://py.oinf.ch/konzepte/funktionen\">Funktionen</a></li>\n<li>Weitere <a href=\"https://py.oinf.ch/aufgaben/tag:Funktionen#body-wrapper\">Aufgaben mit Funktionen</a> (natürlich kann man auch in alle bisher gezeichneten Figuren zufällige Elemente einbauen)</li>\n</ul>"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "aufgabe-additionstrainer",
+      "slug": "additionstrainer",
+      "titel": "Additionstrainer",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Die Anzahl der ausgegebenen Zahlen soll ebenfalls zufällig gewählt werden (z.B. 3 bis max. 8 Zahlen).</p>",
+        "<p>Lassen Sie anstelle der Summe das Produkt / den größten Wert / den Mittelwert berechnen.</p>",
+        "<p>Lassen Sie auch die Aufgabenstellung (Summe/Produkt/Maximum/Mittelwert) zufällig sein.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/additionstrainer/additionstrainer.png",
+      "aufgabe": "<p>Lassen Sie 5 zufällige Zahlen ausgeben und verlangen Sie vom Nutzer die Eingabe der Summe dieser Zahlen.<br />\nPrüfen Sie anschliessend die Nutzereingabe und geben Sie eine passende Rückmeldung. </p>\n<p><img alt=\"additionstrainer\" src=\"RessourcenOinf/05.aufgaben/additionstrainer/additionstrainer.png\" title=\"additionstrainer\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom random import randint\n\nsumme = 0\nfor i in range(5): \n  zahl = randint(1, 10) \n  summe = summe + zahl\n  print(zahl)\n\nantwort = input(&quot;Summiere obige Zahlen:&quot;)\nif(int(antwort) == summe):\n  print &quot;richtig&quot;\nelse:\n  print &quot;falsch:&quot;, str(summe)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-blitz",
+      "slug": "blitz",
+      "titel": "Blitz",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so, dass es mehr wie ein Blitz aussieht, z.B.:\n- Die Drehung nicht komplett zufällig, so dass die generelle Richtung (nach unten?) beibehalten wird\n- Nach einer Weile (oder wenn unten angekommen) neuen Blitz starten\n- Leuchteffekt durch mehrere sich überlagernde Linien, wobei die breiteren auch transparenter sind</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/blitz/blitz.png",
+      "aufgabe": "<p><img alt=\"blitz\" src=\"RessourcenOinf/05.aufgaben/blitz/blitz.png\" title=\"blitz\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import random\n\npensize(3)\nspeed()\nfor i in range(100):\n    steps = int(random() * 70)\n    angle = int(random() * 360)\n    right(angle)\n    forward(steps)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-blume_1",
+      "slug": "blume_1",
+      "titel": "Blume_1",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass die Blume aus zwölf quadratischen Blättern besteht</p>",
+        "<p>... oder aus 17 Dreiecken</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/blume_1/blume_1.png",
+      "aufgabe": "<p><img alt=\"blume_1\" src=\"RessourcenOinf/05.aufgaben/blume_1/blume_1.png\" title=\"blume_1\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\npensize(12)\n\nfor count in range(10):\n  color('#%06x' % randint(0, 2**24 - 1)) \n  for count in range(4):\n    forward(100)\n    right(90)\n  right(36)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-blume_2",
+      "slug": "blume_2",
+      "titel": "Blume_2",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Befehle",
+        "Schleifen",
+        "Farben",
+        "Zufall",
+        "Funktionen"
+      ],
+      "erweiterungen": [
+        "<p>Schreiben Sie eine Funktion namens <code>hex(size)</code>, die Sechsecke zeichnet, und benutzen Sie diese anstatt <code>tri()</code>, um die Blütenblätter sechseckig zu machen.</p>",
+        "<p>Schreiben Sie noch eine weitere Funktion namens <code>poly(size, edges)</code>, bei der man die Anzahl der Ecken per Übergabewert einstellen kann. Zeichnen Sie dann drei Blumen, je eine mit drei-, vier- und fünfeckigen Blättern.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/blume_2/blume_2.png",
+      "aufgabe": "<p><img alt=\"blume_2\" src=\"RessourcenOinf/05.aufgaben/blume_2/blume_2.png\" title=\"Blume_2\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\n\ndef tri(size):\n  for count in range(3):\n    forward(size)\n    right(120)\n\npensize(12)\nspeed(0)\nfor count in range(10):\n  color('#%06x' % randint(0, 2**24 - 1))  #muss man nicht im Detail verstehen\n  tri(150)\n  right(36)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-blume_3",
+      "slug": "blume_3",
+      "titel": "Blume_3",
+      "entwurf": false,
+      "stufe": "4",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Verzweigungen",
+        "Zufall",
+        "Funktionen"
+      ],
+      "erweiterungen": [
+        "<p>Die Blütenblätter sollen mit Kantenlänge 150 starten. Verstehen Sie, warum jedes Blütenblatt jetzt aus vier Quadraten besteht?</p>",
+        "<p>Können Sie den Code so anpassen, dass insgesamt fünf Quadrate pro Blatt gezeichnet werden – ohne die Kantenlänge noch mal zu ändern?</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/blume_3/blume_3.png",
+      "aufgabe": "<p><img alt=\"blume_3\" src=\"RessourcenOinf/05.aufgaben/blume_3/blume_3.png\" title=\"Blume_3\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\npensize(12)\n\ndef rect(size):\n  for count in range(4):\n    forward(size)\n    right(90)\n    if count == 1 and size &gt; 30:\n      rect(size/2)\n\nfor count in range(10):\n  color('#%06x' % randint(0, 2**24 - 1))  #muss man nicht im Detail verstehen\n  rect(100)\n  right(36)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-blume_4",
+      "slug": "blume_4",
+      "titel": "Blume_4",
+      "entwurf": false,
+      "stufe": "4",
+      "tags": [
+        "Befehle",
+        "Schleifen",
+        "Farben",
+        "Verzweigungen",
+        "Zufall",
+        "Funktionen"
+      ],
+      "erweiterungen": [
+        "<p>Im Code sollen alle Befehle so bleiben, aber die Werte geändert werden – so dass sich eine in Ihren Augen ansprechende Variante der Figur ergibt.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/blume_4/blume_4.png",
+      "aufgabe": "<p><img alt=\"blume_4\" src=\"RessourcenOinf/05.aufgaben/blume_4/blume_4.png\" title=\"Blume_4\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\n\ndef rect(size):\n  for count in range(4):\n    pensize(size/10)\n    forward(size)\n    right(90)\n    if count == 1 and size &gt; 30:\n      right(180)\n      rect(size/3*2)\n      right(180)\n\nfor count in range(10):\n  color('#%06x' % randint(0, 2**24 - 1))  #muss man nicht im Detail verstehen\n  rect(60)\n  right(36)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-blume_5",
+      "slug": "blume_5",
+      "titel": "Blume_5",
+      "entwurf": false,
+      "stufe": "4",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Verzweigungen",
+        "Zufall",
+        "Funktionen"
+      ],
+      "erweiterungen": [
+        "<p>Bauen Sie vor dem Selbstaufruf der Funktion <code>rect()</code> noch eine Drehung ein.</p>",
+        "<p>Können Sie dafür sorgen, dass alle Blütenblätter dieselbe Farbgebung haben (Farbe selbst wählen), die Quadrate aber mit zunehmender Größe immer heller werden?</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/blume_5/blume_5.png",
+      "aufgabe": "<p><img alt=\"blume_5\" src=\"RessourcenOinf/05.aufgaben/blume_5/blume_5.png\" title=\"Blume_5\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\n\ndef rect(size):\n  for count in range(4):\n    pensize(size/10)\n    forward(size)\n    right(360/4)\n  if size &gt; 30:    \n      rect(size/3*2)\n\nfor count in range(10):\n  color('#%06x' % randint(0, 2**24 - 1))  #muss man nicht im Detail verstehen\n  rect(120)\n  right(360/10)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-brille",
+      "slug": "brille",
+      "titel": "Brille",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"brille_e1\" src=\"RessourcenOinf/05.aufgaben/brille/brille_e1.png\" title=\"brille_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/brille/brille.png",
+      "aufgabe": "<p><img alt=\"brille\" src=\"RessourcenOinf/05.aufgaben/brille/brille.png\" title=\"brille\" /></p>\n<p>Hinweis: Benutzen Sie <code>circle(-30,60)</code>, um den ersten 60°-Kreisbogen im Uhrzeigersinn zu zeichnen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(3)\nleft(90)\ncircle(-30,60)\nforward(40)\nright(120)\ncircle(30,540)\ncircle(-10,180)\ncircle(30,540)\nleft(120)\nforward(40)\ncircle(30,60)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-dashdot",
+      "slug": "dashdot",
+      "titel": "DashDot",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"dashdot_e1\" src=\"RessourcenOinf/05.aufgaben/dashdot/dashdot_e1.png\" title=\"dashdot_e1\" /></p>\n<p>Erweitern Sie den Code, um nach jedem Punkt die Richtung um einen bestimmten Winkel zu ändern und ein polygonales Muster zu erzeugen (vgl. Abbildung).</p>",
+        "<p>Ändern Sie die Größe der Punkte und Striche zufällig, um ein abwechslungsreicheres Muster zu erhalten.</p>",
+        "<p>Lassen Sie die Abstände zwischen den Strichen und Punkten variieren, um eine zufälligere Darstellung zu erzielen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/dashdot/dashdot.png",
+      "aufgabe": "<p><img alt=\"dashdot\" src=\"RessourcenOinf/05.aufgaben/dashdot/dashdot.png\" title=\"dashdot\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npensize(3)\npenup()\nbackward(40)\npendown()\n\nfor i in range(8):\n  forward(10)\n  penup()\n  forward(10)\n  dot(3)\n  forward(10)\n  pendown()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": true
+    },
+    {
+      "id": "aufgabe-derspringendepunkt",
+      "slug": "derspringendepunkt",
+      "titel": "DerSpringendePunkt",
+      "entwurf": false,
+      "stufe": "4",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen",
+        "Verzweigungen",
+        "Funktionen",
+        "Text",
+        "Eingaben"
+      ],
+      "erweiterungen": [
+        "<p>Verwenden Sie eine andere Bewegungsart für den Punkt – bspw. könnte er sich aktiv vom Mauscursor wegbewegen (Tipp: Befehl towards() nutzen).</p>",
+        "<p>Sorgen Sie dafür, dass alle relevanten Informationen auf das Spielfeld geschrieben werden (mit write()) anstatt in die Konsole (mit print())</p>",
+        "<p>Denken Sie sich weitere Änderungen aus ...</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/derspringendepunkt/Bildschirmfoto 2025-01-15 um 16.27.22.png",
+      "aufgabe": "<p>Ein kleines Spiel:</p>\n<p><a href=\"https://pyedit.oinf.ch/embed/python/1ab6dbaf7f11?outputOnly=true&amp;start=result\">Interaktives Beispiel auf der bisherigen Kursseite öffnen</a></p>\n<p><em>Hinweis:</em> Beginnen Sie mit einer Basisversion, also einer Turtle mit shape(\"circle\"), die sich irgendwie bewegt und einem Screen().onclick()-Ereignis, dessen Callback-Funktion ausrechnet, wie weit der Klick vom Zentrum der Turtle entfernt ist. Fügen Sie dann weitere Details hinzu, bspw. wie die Rückmeldung (getroffen oder nicht) per Hintergrundfarbe oder einen Score, der sich entsprechend anpasst – und ggf. die Schwierigkeit des Spiels schrittweise erhöht.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<p><em>Hinweis:</em> Die Musterlösung zeigt die Umsetzung einer erweiterten Basisversion des Spiels, in die man weitere Features einbauen könnte (s. Kommentare)</p>\n<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\n\ndef clickHandler(x,y):\n  #print(distance(x,y))\n  if distance(x,y) &gt; 10:\n    Screen().bgcolor(&quot;red&quot;)\n  else:\n    Screen().bgcolor(&quot;green&quot;)\n    global score\n    score += 1\n    nextLevel()\n  print(&quot;Score: &quot; + str(score))\n\ndef nextLevel():\n  print(&quot;next level&quot;)\n  #schreiben Sie hier Code, mit dem die Schwierigkeit des Spiels graduell gesteigert wird\n  #z.B. indem der Punkt sich schneller, weiter oder weniger vorhersagbar bewegt\n  #auch eine Grössenänderung des Punkts wäre geeignet, aber das ist in einem Trinket sehr schwer umzusetzen\n\ndef isoutside():\n  #schreiben Sie hier Code, der True nur dann zurückgibt, wenn der Punkt ausserhalb der Zeichnungsfläche ist (andernfalls soll False zurückgegeben werden)\n  return False\n\nshape(&quot;circle&quot;)\npenup()\ngamespeed = 2\nstep = 2\nangle = 20\nscore = 0 \nspeed(gamespeed)\nScreen().onclick(clickHandler)\nprint(&quot;Click on the dot&quot;)\nprint(&quot;Game starts after the first click&quot;)\n\nwhile True:\n  Screen().bgcolor(&quot;white&quot;)\n  left(randint(-angle,angle))\n  forward(step)\n  if isoutside():\n    goto(randint(-worldsize,worldsize),randint(-worldsize,worldsize))\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-eratosthenes-sieb",
+      "slug": "eratosthenes-sieb",
+      "titel": "Eratosthenes Sieb",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Listen"
+      ],
+      "erweiterungen": [
+        "<p>Stellen Sie den Prozess auch graphisch dar:\n* Schreiben Sie zunächst die ganze Zahlenliste geeignet hin.\n* Wird eine Zahl \"gelöscht\", so überschreiben Sie diese Zahl mit grau.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/eratosthenes-sieb/eratosthenes-sieb_e1.png",
+      "aufgabe": "<p>Bestimmen Sie alle Primzahlen unter 100 mit Hilfe von Eratosthenes Methode.  </p>\n<p>Vorgehen:\n* Füllen Sie eine Liste mit allen ganzen Zahlen von 0 bis und mit 99 (in dieser Reihenfolge).\n* Ersetzen Sie in der Liste ab der 4 jede zweite Zahl durch einen leeren Text.\n* Ersetzen Sie in der Liste ab der 6 jede dritte Zahl durch einen leeren Text.<br />\n...\n* Ersetzen Sie in der Liste ab der 18 jede neunte Zahl durch einen leeren Text.\n* Löschen Sie in der Liste alle leeren Texte.\n* Geben Sie die Liste aus (sie enthält neben der 0 und der 1 genau die Primzahlen unter 100).</p>\n<p><img alt=\"eratosthenes-sieb_e1\" src=\"RessourcenOinf/05.aufgaben/eratosthenes-sieb/eratosthenes-sieb_e1.png\" title=\"eratosthenes-sieb_e1\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nliste = []\nfor i in range(100):\n  liste.append(i)\n\n\n\nfor faktor in range(2,10):\n  for i in range(2*faktor,100,faktor):\n    liste[i] = &quot;&quot;\n\nfor item in liste:\n  if item == &quot;&quot;:\n    liste.remove(item)\n\nprint(liste)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-faeden_1",
+      "slug": "faeden_1",
+      "titel": "Fäden_1",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"faeden\" src=\"RessourcenOinf/05.aufgaben/faeden_1/faeden_1_e1.png\" title=\"faeden_1_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/faeden_1/faeden_1.png",
+      "aufgabe": "<p><img alt=\"faeden\" src=\"RessourcenOinf/05.aufgaben/faeden_1/faeden_1.png\" title=\"faeden_1\" /></p>\n<p>Vorgehen: \n* Zeichnen Sie als erste Linie die Senkrechte ganz links. Bewegen Sie die Turtle mit <code>goto( , )</code> zur Startposition und danach auf gleiche Art (mit abgesenktem Stift) zur Zielposition.\n* Zeichnen Sie anschliessend in dieser Weise die zweite, leicht dazu geneigte Linie. Wie muss man Start- und Zielposition anpassen?\n* Packen Sie das Zeichnen und die Veränderungen an den Koordinaten in eine Schleife.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nspeed()\nx1 = -100\ny1 = -100\nx2 = -100\ny2 = 100\n\nfor x in range(21):\n    penup()\n    goto(x1, y1)\n    pendown()\n    goto(x2, y2)\n    x1 = x1 + 10\n    y2 = y2 - 10\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-faeden_2",
+      "slug": "faeden_2",
+      "titel": "Fäden_2",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"faeden_2_e1\" src=\"RessourcenOinf/05.aufgaben/faeden_2/faeden_2_e1.png\" title=\"faeden_2_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/faeden_2/faeden_2.png",
+      "aufgabe": "<p><img alt=\"faeden_2\" src=\"RessourcenOinf/05.aufgaben/faeden_2/faeden_2.png\" title=\"faeden_2\" /></p>\n<p>Hinweis: Die unteren Enden der Fäden befinden sich auf einer Sinuskurve.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom math import *\nspeed()\nhideturtle()\nx1 = -200\ny1 = -200\nx2 = 200\ny2 = 180\n\nfor x in range(81):\n    color(x*3, 20, 160)\n    y1 = sin(x*0.2)*50 - 100\n    penup()\n    goto(x1, y1)\n    pendown()\n    goto(x2, y2)\n    x1 = x1 + 5\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-faeden_3",
+      "slug": "faeden_3",
+      "titel": "Fäden_3",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"faeden_3_e1\" src=\"RessourcenOinf/05.aufgaben/faeden_3/faeden_3_e1.png\" title=\"faeden_3_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/faeden_3/faeden_3.png",
+      "aufgabe": "<p><img alt=\"faeden_3\" src=\"RessourcenOinf/05.aufgaben/faeden_3/faeden_3.png\" title=\"faeden_3\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(1) \n\nfor x1 in range(5): \n  for y2 in range(5): \n    penup() \n    goto(30*x1,0) \n    pendown() \n    color(&quot;orange&quot;) \n    goto(150,30*y2+30) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-faeden_4",
+      "slug": "faeden_4",
+      "titel": "Fäden_4",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"faeden_4_e1\" src=\"RessourcenOinf/05.aufgaben/faeden_4/faeden_4_e1.png\" title=\"faeden_4_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/faeden_4/faeden_4.png",
+      "aufgabe": "<p><img alt=\"faeden_4\" src=\"RessourcenOinf/05.aufgaben/faeden_4/faeden_4.png\" title=\"faeden_4\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(1) \ncolor(&quot;indigo&quot;) \n\nfor a in range(10): \n  for b in range(10): \n    penup() \n    goto(-50,150-15*a) \n    pendown() \n    goto(50,150-15*b) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-flagge",
+      "slug": "flagge",
+      "titel": "Flagge",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"flagge_e1\" src=\"RessourcenOinf/05.aufgaben/flagge/flagge_e1.png\" title=\"flagge_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/flagge/flagge.png",
+      "aufgabe": "<p><img alt=\"flagge\" src=\"RessourcenOinf/05.aufgaben/flagge/flagge.png\" title=\"flagge\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npenup()\n\nfillcolor(&quot;red&quot;) \nbegin_fill()\nforward(100)\nleft(90)\nforward(100)\nleft(90)\nforward(100)\nleft(90)\nforward(100)\nleft(90)\nend_fill()\n\nfillcolor(&quot;white&quot;)\ngoto(10,35)\nbegin_fill()\nforward(25)\nright(90)\nforward(25)\nleft(90)\nforward(30)\nleft(90)\nforward(25)\nright(90)\nforward(25)\nleft(90)\nforward(30)\nleft(90)\nforward(25)\nright(90)\nforward(25)\nleft(90)\nforward(30)\nleft(90)\nend_fill()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-flappyturtle",
+      "slug": "flappyturtle",
+      "titel": "FlappyTurtle",
+      "entwurf": false,
+      "stufe": "5",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen",
+        "Verzweigungen",
+        "Funktionen",
+        "Eingaben",
+        "Zufall",
+        "Instanzen"
+      ],
+      "erweiterungen": [
+        "<p>Sorgen sie für mehr Hindernisse - sagen wir 5.</p>",
+        "<p>Sorgen Sie dafür, dass die Geschwindigkeit der Hindernisse zufällig bestimmt wird.</p>",
+        "<p>Die zufällige Geschwindigkeit soll nach jeder Bildschirmüberquerung neu gesetzt werden.</p>",
+        "<p>Können Sie den Code so ändern, dass die Turtle per Leertaste bewegt wird?</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/flappyturtle/flappyturtle.png",
+      "aufgabe": "<p><a href=\"https://pyedit.oinf.ch/embed/python/1f5c43a4ed35?outputOnly=true&amp;runOption=run&amp;start=result\">Interaktives Beispiel auf der bisherigen Kursseite öffnen</a></p>\n<p>Die Aufgabe wäre, ein Spiel wie das obenstehende zu programmieren. Das ist nicht einfach, insb. wenn man nur die Funktionalität von PyTurtles in Trinkets benutzen möchte. Also vielleicht lieber gleich die Musterlösung nachvollziehen und sich an den Erweiterungen versuchen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nimport turtle\nimport random\n\n# Fenster einrichten\nwindow = turtle.Screen()\nwindow.bgcolor(&quot;skyblue&quot;)\nwindow.tracer(0)\n\n# Status, ob das Spiel läuft\ngame_running = False\n\n# Turtle (Vogel) erstellen\nbird = turtle.Turtle()\nbird.shape(&quot;turtle&quot;)\nbird.color(&quot;red&quot;)\nbird.penup()\nbird.goto(-100, 160)\nbird.dy = 0\n\n# Schwerkraft\ngravity = -0.05  #Menge der Beschleunigung nach unten \n\n#Hindernisse\npipes = []   #eine bisher leere Liste namens &quot;pipes&quot;\nfor i in range(3):\n  # Hindernisse erstellen\n  thispipe = turtle.Turtle()\n  thispipe.shape(&quot;square&quot;)\n  thispipe.color(&quot;green&quot;)\n  thispipe.penup()\n  thispipe.goto(random.randint(0, 400), random.randint(-200, 200))  #Anfangsposition\n  thispipe.pipe_speed = 2  #Bewegungsgeschwindigkeit, könnte auch individuell gesetzt werden, s. nächste Zeile\n  #thispipe.pipe_speed = random.random()*2+1\n  pipes.append(thispipe)  #die gerade erstellte turtle wird der Liste hinzugefügt\n\nprint(&quot;Mausklick startet das Spiel und steuer die Turtle&quot;)\n\n# Funktionen\ndef bird_up(x,y):\n  bird.dy = 2 #Beschleunigung nach oben, wird dann in der Vogelbewegung automatisch von gravity reduziert und rutscht irgendwann ins Minus\n\ndef move_pipes():\n  for pipe in pipes:  #also für jedes Element auf der Liste pipes\n    pipe.setx(pipe.xcor() - pipe.pipe_speed) #um speed nach links verschieben\n\n    #anstatt den shape zu benutzen könnte man auch selbst etwas zeichnen\n    #pipe.hideturtle()\n    #pipe.clear()\n    #pipe.dot(40,&quot;blue&quot;)\n\n    # Wenn das Hindernis den linken Rand erreicht, an/hinter den rechten Rand zurücksetzen\n    if pipe.xcor() &lt; -350:\n      pipe.goto(random.randint(200, 400), random.randint(-200, 200))\n\n# Kollisionserkennung\ndef check_collision():\n  for pipe in pipes:\n    if bird.distance(pipe) &lt; 40:  #zu nah am Hindernis\n      return True\n  if bird.ycor() &lt; -190 or bird.ycor() &gt; 190:  #am Boden oder am Himmel angekommen\n    return True\n  return False\n\n# Spiel starten\ndef start_game(x, y):\n  global game_running\n  game_running = True\n  #window.onclick(None)  # Klick deaktivieren, um wiederholten Start zu verhindern\n\n# Tastenbindung\nwindow.listen()\n#window.onkey(bird_up, &quot;space&quot;)\n\n# Hauptspiel-Schleife\nwhile True:\n  window.update()\n\n  if game_running: # Spielrunde\n    # Vogelbewegung\n    window.onclick(bird_up)\n    bird.dy += gravity\n    bird.sety(bird.ycor() + bird.dy)\n\n    # Hindernisse bewegen\n    move_pipes()\n\n    # Kollisionserkennung\n    if check_collision():\n      print(&quot;Game Over!&quot;)\n      game_running = False \n      #Reset\n      bird.goto(-100, 160)  # Vogel zurücksetzen\n      bird.dy = 0\n      for pipe in pipes:\n        pipe.goto(random.randint(200, 400), random.randint(-200, 200))\n\n  else:\n    window.onclick(start_game)  # Spiel Starten\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-fluegelrad",
+      "slug": "fluegelrad",
+      "titel": "Flügelrad",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"fluegelrad_e1\" src=\"RessourcenOinf/05.aufgaben/fluegelrad/fluegelrad_e1.png\" title=\"fluegelrad_e1\" /></p>\n<p>Hinweis: Verwenden Sie <code>begin_fill()</code> und <code>end_fill()</code>, um die dazwischen gezeichnete Figur auszufüllen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/fluegelrad/fluegelrad.png",
+      "aufgabe": "<p><img alt=\"fluegelrad\" src=\"RessourcenOinf/05.aufgaben/fluegelrad/fluegelrad.png\" title=\"fluegelrad\" /></p>\n<p>Hinweis: Nutzen Sie <code>circle(80,60)</code>, um einen 60°-Kreisbogen mit Radius 80 zu zeichnen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nforward(80)\nleft(90)\ncircle(80,60)\nright(90)\nbackward(80)\nleft(60)\n\nforward(80)\nleft(90)\ncircle(80,60)\nright(90)\nbackward(80)\nleft(60)\n\nforward(80)\nleft(90)\ncircle(80,60)\nright(90)\nbackward(80)\nleft(60)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-gatter",
+      "slug": "gatter",
+      "titel": "Gatter",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Funktionen"
+      ],
+      "erweiterungen": [],
+      "bild": "RessourcenOinf/05.aufgaben/gatter/gatter.png",
+      "aufgabe": "<p><img alt=\"gatter\" src=\"RessourcenOinf/05.aufgaben/gatter/gatter.png\" title=\"gatter\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\ndef square(size):\n  for i in range(4):\n    right(90)\n    forward(size)\n\ndef hiddenfd(dist):\n  penup()\n  forward(dist)\n  pendown()\n\npensize(5)\nhiddenfd(-100)\nspeed(0)\nfor i in range(5):\n  left(45)\n  square(100)\n  right(45)\n  hiddenfd(50)\n\n</code></pre>"
+        },
+        {
+          "titel": "Vertiefung",
+          "inhalt": "<ol>\n<li>Lagern Sie auch die Schleife in eine eigene Funktion aus, der man die Anzahl Quadrate, die Quadratgrösse und den Abstand zwischen zwei Quadraten als Parameter übergeben kann</li>\n<li>Machen Sie auch aus dem Neigungswinkel der Quadrate einen Übergabewert</li>\n</ol>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-gedaechtnistrainer",
+      "slug": "gedaechtnistrainer",
+      "titel": "Gedächtnistrainer",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Listen"
+      ],
+      "erweiterungen": [
+        "<p>Zweiter Teil:\n* Fragen Sie zehnmal ab und merken Sie sich die Antworten </p>\n<p><img alt=\"gedaechtnistrainer_e1\" src=\"RessourcenOinf/05.aufgaben/gedaechtnistrainer/gedaechtnistrainer_e1.png\" title=\"gedaechtnistrainer_e1\" /></p>\n<p>Dritter Teil:\n* Vergleichen Sie die Antworten mit den eingangs ausgegebenen Zahlen.<br />\nGeben Sie zu jeder Zahl (und Antwort) eine Rückmeldung. \n* Zählen Sie auch die Anzahl richtiger Antworten und geben Sie diese am Schluss aus. </p>\n<p><img alt=\"gedaechtnistrainer_e2\" src=\"RessourcenOinf/05.aufgaben/gedaechtnistrainer/gedaechtnistrainer_e2.png\" title=\"gedaechtnistrainer_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/gedaechtnistrainer/gedaechtnistrainer.png",
+      "aufgabe": "<p>Schreiben Sie ein Programm, das zunächst 10 Zufallszahlen zwischen 1 und 100 ausgibt (und abspeichert).\nDer Benutzer soll diese Zahlen auswendig lernen. Danach kann er sich testen, indem er jede Zahl (in der richtigen Reihenfolge) eingibt.\nDas Programm merkt sich diese eingegebenen Zahlen, zählt dabei die richtigen Antworten und gibt eine detaillierte Auskunft darüber, welche Zahlen korrekt wiedergegeben wurden und welche nicht.  </p>\n<p>Erster Teil:\n* Lassen Sie zehn Zahlen ausgeben und sich merken. \n* Sobald der Benutzer bereit ist, drückt er Enter.<br />\nDaraufhin gibt der Computer 100 leere Zeilen aus, so dass die Zahlen nicht mehr sichtbar sind.</p>\n<p><img alt=\"gedaechtnistrainer\" src=\"RessourcenOinf/05.aufgaben/gedaechtnistrainer/gedaechtnistrainer.png\" title=\"gedaechtnistrainer\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom random import randint\n\nprint(&quot;Merke Dir folgende Zahlen:&quot;)\nprint(&quot;(Beachte auch die Reihenfolge)&quot;)\nprint(&quot;&quot;)\n\nzahlenfolge = []\nfor i in range(10):\n  zahl = randint(1, 100)\n  print(zahl)\n  zahlenfolge.append(zahl)\n\nprint(&quot;&quot;)\na = input(&quot;Gelernt? Drücke Enter.&quot;)\n\nfor i in range(100):\n  print(&quot;&quot;)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-gesicht",
+      "slug": "gesicht",
+      "titel": "Gesicht",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle"
+      ],
+      "erweiterungen": [],
+      "bild": "RessourcenOinf/05.aufgaben/gesicht/gesicht.png",
+      "aufgabe": "<p><img alt=\"Aufgabe\" src=\"RessourcenOinf/05.aufgaben/gesicht/gesicht.png\" title=\"Aufgabe\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npensize(2)\nspeed(0)\ndot(20)  # Nase, markiert auch die Position 0 | 0 (=home)\npenup()\n\n# linkes Auge\ngoto(-70, 30)\npendown()\ncircle(50)\npenup()\nleft(80)\nforward(30)\ndot(60)\n\n# rechtes Auge\nhome()\ngoto(70, 30)\npendown()\ncircle(50)\npenup()\nleft(105)\nforward(30)\ndot(60)\n\n# Oberlippe\nhome()\ngoto(-100, -40)\nright(45)\npendown()\ncircle(140, 90)\npenup()\n\n# Unterlippe\nhome()\ngoto(-100, -40)\nright(55)\npendown()\ncircle(120, 110)\npenup()\n\n# Augenbrauen\npensize(4)\nhome()\ngoto(20, 130)\nleft(25)\npendown()\nforward(100)\npenup()\n\nhome()\ngoto(-20, 130)\nleft(155)\npendown()\nforward(100)\npenup()\n\nhome()\n\n</code></pre>"
+        },
+        {
+          "titel": "Vertiefung",
+          "inhalt": "<ol>\n<li>Wie wäre es mit farbigen Pupillen?</li>\n<li>Können Sie ein grumpy face daraus machen?</li>\n</ol>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-halbkreise_1",
+      "slug": "halbkreise_1",
+      "titel": "Halbkreise_1",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"halbkreise_1_e1\" src=\"RessourcenOinf/05.aufgaben/halbkreise_1/halbkreise_1_e1.png\" title=\"halbkreise_1_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/halbkreise_1/halbkreise_1.png",
+      "aufgabe": "<p><img alt=\"halbkreise_1\" src=\"RessourcenOinf/05.aufgaben/halbkreise_1/halbkreise_1.png\" title=\"halbkreise_1\" /></p>\n<p>Hilfreicher Befehl: <code>circle(10,180)</code> lässt die Turtle einen Halbkreis mit Radius 10 zeichnen.  </p>\n<p>Zum Vorgehen:\n1. Notieren Sie den Code für die ersten vier Halbkreise.\n2. Falls Sie für den eben erstellten Code noch keine Schleife benutzt haben: Überlegen Sie, wie Sie als Abkürzung eine Schleife nutzen können.\n3. Ändern Sie die Schleife so ab, dass das gewünschte Bild gezeichnet wird.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *   \n\npensize(1)   \n\nright(90) \n\nfor i in range(9):  \n  circle(10,180)  \n  right(180)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-halbkreise_2",
+      "slug": "halbkreise_2",
+      "titel": "Halbkreise_2",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"halbkreise_2_e1\" src=\"RessourcenOinf/05.aufgaben/halbkreise_2/halbkreise_2_e1.png\" title=\"halbkreise_2_e1\" /></p>",
+        "<p><img alt=\"halbkreise_2_e2\" src=\"RessourcenOinf/05.aufgaben/halbkreise_2/halbkreise_2_e2.png\" title=\"halbkreise_2_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/halbkreise_2/halbkreise_2.png",
+      "aufgabe": "<p><img alt=\"halbkreise_2\" src=\"RessourcenOinf/05.aufgaben/halbkreise_2/halbkreise_2.png\" title=\"halbkreise_2\" /></p>\n<p>Hilfreicher Befehl: <code>circle(20,180)</code> lässt die Turtle einen Halbkreis mit Radius 20 im Gegenuhrzeigersinn in \"Vorwärtsrichtung\" der Turtle zeichnen. <code>circle(20,-180)</code> zeichnet den Halbkreis im Uhrzeigersinn in \"Rückwärtsrichtung\" der Turtle.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *   \n\npensize(1)   \n\nfor i in range(7): \n  circle(40,180) \n  circle(40,-180) \n  right(30) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-halbkreise_3",
+      "slug": "halbkreise_3",
+      "titel": "Halbkreise_3",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"halbkreise_3_e1\" src=\"RessourcenOinf/05.aufgaben/halbkreise_3/halbkreise_3_e1.png\" title=\"halbkreise_3_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/halbkreise_3/halbkreise_3.png",
+      "aufgabe": "<p><img alt=\"halbkreise_3\" src=\"RessourcenOinf/05.aufgaben/halbkreise_3/halbkreise_3.png\" title=\"halbkreise_3\" /></p>\n<p>Hilfreicher Befehl: <code>circle(20,180)</code> lässt die Turtle einen Halbkreis mit Radius 20 im Gegenuhrzeigersinn in \"Vorwärtsrichtung\" der Turtle zeichnen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *  \n\npensize(1)  \n\nradius=10  \n\nfor i in range(16): \n  circle(radius,180) \n  radius = radius+10 \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-herz",
+      "slug": "herz",
+      "titel": "Herz",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"herz_e1\" src=\"RessourcenOinf/05.aufgaben/herz/herz_e1.gif\" title=\"herz_e1\" /></p>\n<p>Lassen Sie das Herz pulsieren, indem Sie es - mit eine Schleife - immer wieder zeichnen und dabei die Füllfarbe variieren.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/herz/herz.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/herz/herz.png\" title=\"herz\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npenup()\nfillcolor(&quot;red&quot;)\nbegin_fill()\nleft(45)\nforward(67)\ncircle(30,190)\nright(110)\ncircle(30,190)\nend_fill()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-inputpoly",
+      "slug": "inputpoly",
+      "titel": "InputPoly",
+      "entwurf": false,
+      "stufe": "4",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen",
+        "Funktionen",
+        "Eingaben"
+      ],
+      "erweiterungen": [
+        "<p>Der Code soll jetzt eine Blume aus Polygonen zeichnen – dafür soll zusätzlich auch die Anzahl Blätter vom Benutzer erfragt werden.</p>",
+        "<p>Die Position (=Mittelpunkt) jeder neuen Blume soll zufällig gewählt werden.</p>",
+        "<p>Machen Sie auch die Farbgebung der Blume von Benutzereingaben und/oder Zufall abhängig.</p>"
+      ],
+      "bild": "",
+      "aufgabe": "<p>Der Benutzer bestimmt die Anzahl Ecken:</p>\n<p><a href=\"https://pyedit.oinf.ch/embed/python/a6077dad0252?outputOnly=true&amp;start=result\">Interaktives Beispiel auf der bisherigen Kursseite öffnen</a></p>\n<p><em>Hinweis:</em> Die Grundversion können Sie sich am <a href=\"einheit.html?typ=demo&amp;slug=polygone\">Demo Polygon</a> abschauen (am besten mit einer Funktion umsetzen!). Dann noch die Benutzerabfrage einbauen ist simpel.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\ndef polygon(edges):\n  for i in range(edges):\n    forward(100)\n    right(360/edges)\n\ndef teleport(x,y):\n  penup()\n  goto(x,y)\n  pendown()\n\npensize(3) \nspeed(5)\nteleport(-100,150)\nwhile True:\n  e = int(input(&quot;wie viele Ecken?&quot;))\n  polygon(e)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-kreishelix",
+      "slug": "kreishelix",
+      "titel": "Kreishelix",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"kreishelix_e1\" src=\"RessourcenOinf/05.aufgaben/kreishelix/kreishelix_e1.png\" title=\"kreishelix_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/kreishelix/kreishelix.png",
+      "aufgabe": "<p><img alt=\"kreishelix\" src=\"RessourcenOinf/05.aufgaben/kreishelix/kreishelix.png\" title=\"kreishelix\" /></p>\n<p>Hinweise: \n* Einen Kreis mit Radius 30 zeichnen Sie mit <code>circle(30)</code> im Gegenuhrzeigersinn und mit <code>circle(-30)</code> im Uhrzeigersinn.<br />\n* Lassen Sie pro Schleifendurchgang immer 2 Kreise zeichnen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nspeed(2) \n\nfor i in range(15): \n    circle(5*i) \n    circle(-5*i) \n    left(i) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-magische_wand",
+      "slug": "magische_wand",
+      "titel": "Magische Wand",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"magische_wand_e1\" src=\"RessourcenOinf/05.aufgaben/magische_wand/magische_wand_e1.png\" title=\"magische_wand_e1\" /></p>\n<p>Zusätzlich soll die Turtle nach unten gesetzt werden (wiederum mit hellgrauer Stiftfarbe), sobald die y-Koordinate grösser als 100 ist.</p>",
+        "<p>Lassen Sie zu Beginn mit roter Farbe ein passendes Quadrat zeichnen, dessen Seiten die Grenzen repräsentieren.</p>",
+        "<p>Verwenden Sie einen zufälligen Startwinkel. </p>\n<p><img alt=\"magische_wand_e2\" src=\"RessourcenOinf/05.aufgaben/magische_wand/magische_wand_e2_v4.png\" title=\"magische_wand_e2\" /></p>",
+        "<p>Drehen Sie die Turtle nach jedem Schritt um einen zufälligen kleinen Winkel.</p>",
+        "<p>Es kann jetzt passieren, dass die Turtle auch links oder unten im Quadrat \"anschlägt\"; sie soll auch dann (wiederum mit hellgrauer Stiftfarbe) auf die andere Seite gesetzt werden.   </p>\n<p><img alt=\"magische_wand_e3\" src=\"RessourcenOinf/05.aufgaben/magische_wand/magische_wand_e3_v2.png\" title=\"magische_wand_e3\" /></p>",
+        "<p>Lassen Sie zu Beginn die Turtle irgendwo in der unteren Hälfte des Quadrates einen Kreis zeichnen.</p>",
+        "<p>Sobald die Turtle in den Kreis eindringt (d.h. ihr Abstand zum Zentrum des Kreises kleiner als der Radius ist), soll sie an einen beliebigen Punkt in der oberen Hälfte des Quadrates versetzt werden.</p>",
+        "<p>Variante: Der Kreis soll auf der genau gegenüberliegenden Seite verlassen werden.</p>\n<p><img alt=\"magische_wand_e4\" src=\"RessourcenOinf/05.aufgaben/magische_wand/magische_wand_e4.png\" title=\"magische_wand_e4\" /></p>",
+        "<p>Erstellen Sie einen zweiten, gleich grossen Kreis. Lassen Sie die Turtle nach dem Eindringen in den einen Kreis den anderen Kreis an exakt gleicher Stelle wieder verlassen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/magische_wand/magische_wand.png",
+      "aufgabe": "<p><img alt=\"magische_wand\" src=\"RessourcenOinf/05.aufgaben/magische_wand/magische_wand.png\" title=\"magische_wand\" /></p>\n<p>Die Turtle soll links unten starten, sich etwas drehen und danach in 1er-Schritten fortbewegen (insgesamt 1000 Schritte). Immer wenn ihre x-Koordinate grösser 100 ist, wird sie (mit hellgrauer Stiftfarbe) nach ganz links bewegt.  </p>\n<p>Hinweis: Die aktuelle x-Koordinate der Turtle erhält man mit <code>xcor()</code>.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(2) \nleft(15) \n\ncolor(&quot;blue&quot;) \n\nfor i in range(1000): \n  forward(1) \n  if xcor()&gt;100: \n    color(&quot;lightgray&quot;) \n    setx(0) # Alternativen: goto(0,ycor()) oder Rechtsdrehung, rueckwaerts (100 Einheiten), Linksdrehung\n    color(&quot;blue&quot;)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-minigolfspiel",
+      "slug": "minigolfspiel",
+      "titel": "MiniGolfSpiel",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben"
+      ],
+      "erweiterungen": [
+        "<p>Lassen Sie am Ende zusätzlich ausgeben, wie viele Eingaben (\"Schläge\") bis zum Erreichen des Loches nötig waren</p>",
+        "<p>Können Sie einen automatischen Restart einbauen, so dass bei Erreichen eines Lochs gleich das nächste (andere Farbe?) angezeigt wird?</p>",
+        "<p>Können Sie eine kontinuiertiche Steigerung der Schwierigkeit einbauen, bspw. indem jedes neue Loch etwas kleiner ist als das vorherige?</p>",
+        "<p>Der Minigolf-Parcours soll aus 9 Löchern bestehen, nach Erreichen des letzten Lochs soll ein Gesamtscore angezeigt werden. Entwickeln sie eine motivierende Art, den Gesamtscore zu berechnen, bspw. indem sie neben der möglichst geringen Anzahl Schläge auch noch einberechnen, wie genau der Mittelpunkt des Lochs getroffen wurde oder wie schnell die Eingaben erfolgten...</p>",
+        "<p>Gestalten Sie eine Art \"GameOver\"-Screen, auf dem der finale Score verständlich angezeigt wird (anstatt per print in der Konsole)</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/minigolfspiel/MiniGolfSpiel.png",
+      "aufgabe": "<p>Per Konsoleneingabe mit der Turtle Minigolf spielen - so soll es funktionieren:\nZu beginn wird an eine zufällige Position ein schwarzer Punkt gezeichnet, dann startet die Turtle in der Mitte der Zeichnungsfläche, in eine zufällige Richtung gedreht. Jetzt werden vom Benutzer immer wieder zwei Zahlen erfragt: 1) um wie viel Grad sich die Turtle drehen und 2) wie viele Pixel sie sich nach vorne bewegen soll. Mit diesen beiden Angaben wird dann die Turtle entsprechend bewegt. Ist sie auf dem schwarzen Punkt gelandet, wurde das Spiel gewonnen, andernfalls werden erneut Drehung und Schrittlänge erfragt ...</p>\n<p><img alt=\"zinseszinsrechner\" src=\"RessourcenOinf/05.aufgaben/minigolfspiel/MiniGolfSpiel.png\" title=\"MiniGolfSpiel\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\n\nScreen().bgcolor(&quot;white&quot;)\npenup()\nx = randint(-200,200)\ny = randint(-200,200)\ngoto(x,y)\ndot(20)\nhome()\nleft(randint(0,360))\npendown()\n\nprint(&quot;Versuche, die Turtle auf den schwarzen Punkt zu steuern.&quot;)\n\nwhile True:\n  angle = int(input(&quot;Um wie viel Grad soll sich die Turtle nach links drehen?:&quot;))\n  step = int(input(&quot;Um wie viele Pixel soll sich die Turtle bewegen?:&quot;))\n  left(angle)\n  forward(step)\n  if distance(x,y) &lt; 10:\n    print(&quot;Geschafft!&quot;)\n    break\n  else:\n    print(&quot;Nochmal:&quot;)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-modulospirale",
+      "slug": "modulospirale",
+      "titel": "Modulospirale",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Modulo",
+        "Verzweigungen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"modulospirale_e1\" src=\"RessourcenOinf/05.aufgaben/modulospirale/modulospirale_e1.png\" title=\"modulospirale_e1\" /></p>\n<p>Hinweis: Die Form erfordert nur minimale Änderungen (hauptsächlich der Winkel) - die Farben ungefähr so hinzubekommen ist hier der Knackpunkt.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/modulospirale/modulospirale.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/modulospirale/modulospirale.png\" title=\"ModuloSpirale\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nspeed(0)\nfor steps in range(400):\n  if (steps%3 == 0):\n    color('blue')\n  elif (steps%3 == 1):\n    color('red')\n  else:\n    color('green')\n  forward(steps/5)\n  right(30)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-montecarlo",
+      "slug": "montecarlo",
+      "titel": "MonteCarlo",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Verzweigungen",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Zählen Sie, wie viele der Punkte innerhalb des Kreises liegen.<br />\nWie gross ist der Anteil dieser Punkte an allen Punkten? (Und welchen Anteil würde man ungefähr erwarten?)</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/montecarlo/monte_carlo.png",
+      "aufgabe": "<p><img alt=\"monte_carlo\" src=\"RessourcenOinf/05.aufgaben/montecarlo/monte_carlo.png\" title=\"monte_carlo\" /></p>\n<p>Lassen Sie ein Quadrat (z.B. mit Zentrum (0,0) und Seitenlänge 200) sowie einen passend grossen Kreis zeichnen. </p>\n<p>Setzen Sie danach 1000 zufällig gewählte Punkte ins Quadrat: Zeichnen Sie den Punkt grün, falls er innerhalb des Kreises liegt, ansonsten blau.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nfrom random import randint \n\nr = 100 \npensize(2) \n\nspeed(0)\nhideturtle()\n\ncolor(&quot;orange&quot;) \npenup()\ngoto(-r,-r)\npendown()\nfor i in range(4): \n  forward(2*r) \n  left(90) \n\nforward(r)\ncolor(&quot;lightgray&quot;)\ncircle(r)\npenup()\n\nfor i in range(1000):\n  x = randint(-r+1, r)\n  y = randint(-r+1, r)\n  if x**2+y**2&lt;r**2:\n    color(&quot;green&quot;)\n  else:\n    color(&quot;blue&quot;)\n  goto(x,y)\n  dot(4)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-nim-spiel",
+      "slug": "nim-spiel",
+      "titel": "Nim-Spiel",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"nim-spiel_e1\" src=\"RessourcenOinf/05.aufgaben/nim-spiel/nim-spiel_e1.png\" title=\"nim-spiel_e1\" /></p>\n<p>Falls der Spieler nicht eine der Zahlen 1, 2 oder 3 eingibt, so soll er erneut zur Eingabe aufgefordert werden.</p>",
+        "<p>Stellen Sie sicher, dass die Anzahl Hölzchen nicht negativ werden kann.</p>",
+        "<p>Lassen Sie die vorhandenen Hölzchen auch grafisch darstellen.</p>",
+        "<p>Sorgen Sie dafür, dass der Computer zumindest ganz am Schluss nicht mehr zufällig wählt.</p>",
+        "<p>Bringen Sie dem Computer eine gute Strategie bei.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/nim-spiel/nim-spiel.png",
+      "aufgabe": "<p>Wir starten mit einer zufällig festgelegten Anzahl \"Hölzchen\" (zwischen 20 und 30) und geben diese aus.<br />\nDer Spieler darf/muss 1, 2 oder 3 davon nehmen. Diese Anzahl gibt er als Zahl in die Konsole ein.<br />\nEs wird die neue Anzahl Hölzchen angezeigt.<br />\nDer Computer wählt danach ebenfalls 1, 2 oder 3 Hölzchen (zunächst einfach zufällig).<br />\nDanach ist wieder der Spieler dran.<br />\nWer das letzte Hölzchen nehmen muss, hat verloren. Geben Sie aus, wer gewonnen hat.  </p>\n<p>Tipp: Damit Sie immer wissen, wer am Zug ist: Erstellen Sie eine Variable <code>amZug</code>; hat sie den Wert 0, ist der Spieler dran, ansonsten der Computer.</p>\n<p><img alt=\"nim-spiel\" src=\"RessourcenOinf/05.aufgaben/nim-spiel/nim-spiel.png\" title=\"nim-spiel\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom random import randint\n\nanzahlHoelzchen = randint(20,30)\n\namZug = 1 # 0: Spieler, 1: Computer\n\nwhile anzahlHoelzchen &gt; 0:\n  print(&quot;Es sind &quot;+str(anzahlHoelzchen)+&quot; Hölzchen vorhanden&quot;)\n  amZug = 1 - amZug\n  if amZug == 0:\n    nehme = int(input(&quot;Wie viele Hölzchen willst Du nehmen?&quot;))\n  else:\n    nehme = randint(1,3)\n    print(&quot;Ich nehme &quot;+str(nehme)+&quot; Hölzchen.&quot;)\n  anzahlHoelzchen = anzahlHoelzchen - nehme\n\nif amZug == 0:\n  print(&quot;Ich habe gewonnen.&quot;)\nelse:\n  print(&quot;Du hast gewonnen.&quot;)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-olympische_ringe",
+      "slug": "olympische_ringe",
+      "titel": "Olympische Ringe",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"olympische_ringe_e1\" src=\"RessourcenOinf/05.aufgaben/olympische_ringe/olympische_ringe_e1.png\" title=\"olympische_ringe_e1\" /></p>\n<p>Hinweis: Nutzen Sie <code>circle(40,60)</code> um von einem Kreis mit Radius 40 nur einen 60°-Kreisbogen zu zeichnen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/olympische_ringe/olympische_ringe.png",
+      "aufgabe": "<p><img alt=\"olympische_ringe\" src=\"RessourcenOinf/05.aufgaben/olympische_ringe/olympische_ringe.png\" title=\"olympische_ringe\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nScreen().bgcolor(&quot;#EEE&quot;)\npensize(5)\npenup()\ngoto(-80,0)\npendown()\ncolor(&quot;blue&quot;)\ncircle(35)\npenup()\ngoto(-40,-40)\npendown()\ncolor(&quot;yellow&quot;)\ncircle(35)\npenup()\ngoto(0,0)\npendown()\ncolor(&quot;black&quot;)\ncircle(35)\npenup()\ngoto(40,-40)\npendown()\ncolor(&quot;green&quot;)\ncircle(35)\npenup()\ngoto(80,0)\npendown()\ncolor(&quot;red&quot;)\ncircle(35)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": true
+    },
+    {
+      "id": "aufgabe-potenz",
+      "slug": "potenz",
+      "titel": "Potenz",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Funktionen",
+        "Rückgabewerte"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"potenz_e1\" src=\"RessourcenOinf/05.aufgaben/potenz/potenz_e1.png\" title=\"potenz_e1\" /></p>\n<p>Verwenden Sie die Funktion in einer Schleife, um das Resultat in obiger Abbildung zu erhalten.</p>",
+        "<p>Sie wissen: 3<sup>0</sup>= 1 und 3<sup>-5</sup> = 1/3<sup>5</sup>.<br />\nVerwenden Sie dieses Wissen, um eine allgemeinere Funktion <code>potenz()</code> zu erstellen, welche die Funktion <code>potenzNE()</code> nutzt, der man aber auch negative ganzzahlige Exponenten übergeben kann.<br />\nDer Aufruf <code>print(potenz(2,-3))</code> sollte den Wert 0.125 in die Konsole schreiben.<br />\nDer Aufruf <code>print(potenz(2,0))</code> sollte den Wert 1 in die Konsole schreiben.  <br />\nDer Aufruf <code>print(potenz(2,3))</code> sollte den Wert 8 in die Konsole schreiben.</p>",
+        "<p>Verwenden Sie die eben erstellte Funktion in einer Schleife, um das Resultat in untenstehender Abbildung zu erhalten.</p>",
+        "<p>Erstellen Sie eine neue Funktion <code>exponent(basis, zahl)</code>, welche den grössten Exponenten zurückgibt, so dass die entsprechende Potenz der angegebenen Basis die übergebene Zahl nicht überschreitet.<br />\nDer Aufruf <code>print(exponent(2,7))</code> sollte den Wert 2 in die Konsole schreiben.<br />\nDer Aufruf <code>print(exponent(3,81))</code> sollte den Wert 4 in die Konsole schreiben.<br />\nDer Aufruf <code>print(exponent(5,3))</code> sollte den Wert 0 in die Konsole schreiben.  </p>\n<p><img alt=\"potenz_e3\" src=\"RessourcenOinf/05.aufgaben/potenz/potenz_e3.png\" title=\"potenz_e3\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/potenz/potenz.png",
+      "aufgabe": "<p><img alt=\"potenz\" src=\"RessourcenOinf/05.aufgaben/potenz/potenz.png\" title=\"potenz\" /></p>\n<p>Erstellen Sie eine Funktion <code>potenzNE(basis, exponent)</code>, welche die gewünschte Potenz mit einer Schleife berechnet und danach zurückgibt.<br />\nSie dürfen voraussetzen, dass der Exponent eine natürliche Zahl ist.</p>\n<p>Der Aufruf  </p>\n<pre><code class=\"language-python\">\np = potenzNE(3,4)\nprint(&quot;3 hoch 4 ist &quot;+str(p)+&quot;.&quot;)\nprint(&quot;&quot;)\np = potenzNE(5,3)\nprint(&quot;5 hoch 3 ist &quot;+str(p)+&quot;.&quot;)\n\n</code></pre>\n<p>sollte dann die in der Abbildung oben dargestellte Ausgabe liefern.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\ndef potenzNE(basis, exponent):\n  potenz = 1\n  for i in range(exponent):\n    potenz *= basis\n  return potenz\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-quadrat",
+      "slug": "quadrat",
+      "titel": "Quadrat",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"quadrat_e1\" src=\"RessourcenOinf/05.aufgaben/quadrat/quadrat_e1.png\" title=\"quadrat_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/quadrat/quadrat.png",
+      "aufgabe": "<p><img alt=\"quadrat\" src=\"RessourcenOinf/05.aufgaben/quadrat/quadrat.png\" title=\"quadrat\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(5)\ncolor(&quot;black&quot;) \nforward(100)\nright(90)\ncolor(&quot;red&quot;)\nforward(100)\ncolor(&quot;green&quot;)\nright(90)\nforward(100)\ncolor(&quot;blue&quot;)\nright(90)\nforward(100)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": true
+    },
+    {
+      "id": "aufgabe-rainbowbenzen",
+      "slug": "rainbowbenzen",
+      "titel": "RainbowBenzen",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Modulo",
+        "Listen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass immer zwischen den zwei Farben rot und violett abgewechselt wird.</p>",
+        "<p>Jetzt wieder Regenbogenfarben, aber von innen nach aussen</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/rainbowbenzen/rainbowbenzen.png",
+      "aufgabe": "<p><img alt=\"rainbowbenzen\" src=\"RessourcenOinf/05.aufgaben/rainbowbenzen/rainbowbenzen.png\" title=\"rainbowbenzen\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\ncolors = ['red', 'purple', 'blue', 'green', 'orange', 'yellow'] \nspeed()\ngetscreen().bgcolor('black') \nfor x in range(360): \n    color(colors[x%6]) \n    pensize(x//100 + 1) \n    forward(x/2) \n    left(59) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomdots_1",
+      "slug": "randomdots_1",
+      "titel": "Randomdots_1",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Nur der Rot-Kanal soll einen zufälligen Wert (zwischen 0 und 255) zugewiesen bekommen, Grün und Blau bleiben fix (Wert selbst wählen)</p>",
+        "<p>Der Radius soll nicht mehr zufällig gewählt werden, sondern bei 500 beginnen und dann immer um 2 Pixel kleiner werden.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomdots_1/randomdots_1.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/randomdots_1/randomdots_1.png\" title=\"randomdots_1\" /></p>\n<p><em>Hinweis: Farben und Radien der Punkte sollen zufällig gewählt sein</em></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed(3)\n\nwhile True:\n  dot(randint(0, 500), '#%06x' % randint(0, 2**24 - 1))\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomdots_2",
+      "slug": "randomdots_2",
+      "titel": "Randomdots_2",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Verändern Sie den Code so, dass die Punkte nur innerhalb eines definierten Kreises gezeichnet werden.</p>",
+        "<p>Lassen Sie die Punkte langsamer erscheinen, indem Sie eine kurze Pause zwischen den Iterationen einbauen (z.B. mit <code>time.sleep()</code>).</p>",
+        "<p>Wählen Sie eine begrenzte Anzahl an Farben und lassen Sie die Punkte diese Farben abwechselnd verwenden.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomdots_2/randomdots_2.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/randomdots_2/randomdots_2.png\" title=\"randomdots_2\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\n#penup()\n\nwhile True:\n  goto(randint(-200, 200), randint(-200, 200))\n  dot(randint(0, 200), (randint(0, 255), randint(0, 255), randint(0, 255), 0.5))\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomdots_3",
+      "slug": "randomdots_3",
+      "titel": "Randomdots_3",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie die Farbgebung der Punkte so, dass nur ein Farbkanal zufällig ist, die anderen beiden aber von der Position (x- bzw. y-Koordinate) abhängen.</p>",
+        "<p>Können sie die Grösse der Dots so anpassen, dass der Radius kleiner ist, je weiter ein Punkt von der Diagonalen entfernt ist?</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomdots_3/randomdots_3.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/randomdots_3/randomdots_3.png\" title=\"randomdots_3\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed(10)\npenup()\ngetscreen().bgcolor(&quot;black&quot;)\n\nwhile True:\n  r = randint(-200, 200)\n  goto(r + randint(-40, 40), r)\n  dot(randint(10, 30), (0, randint(100, 255), randint(100, 255)))\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomdots_4",
+      "slug": "randomdots_4",
+      "titel": "Randomdots_4",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Passen Sie die Transparenz der Punkte an, sodass sie sich je nach Entfernung vom Ursprung ändern.</p>",
+        "<p>Die Punkte sollen nicht auf der Diagonalen platziert werden, sondern auf eine Wellenform. Nutzen sie dafür eine Sinus- oder Cosinusrechnung.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomdots_4/randomdots_4.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/randomdots_4/randomdots_4.png\" title=\"randomdots_4\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\npenup()\ngetscreen().bgcolor(&quot;white&quot;)\n\nwhile True:\n  pos = randint(-200, 200)\n  dev = randint(-100, 100)\n  rad = 200 / (abs(dev) + 1) + 1\n  goto(pos + dev, -pos - dev)\n  dot(rad, (0, randint(100, 255), randint(100, 255), (abs(dev) / 100) + 0.1))\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomdots_5",
+      "slug": "randomdots_5",
+      "titel": "Randomdots_5",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Bereich, aus dem die Farben für die Punkte zufällig ausgewählt werden, um einen wärmeren oder kühleren Farbton zu erzeugen.</p>",
+        "<p>Lassen Sie die Punkte mit einer allmählichen Farbveränderung erscheinen: die Farbe soll heller oder transparenter sein, je näher sich ein Punkt am Ursprung befindet.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomdots_5/randomdots_5.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/randomdots_5/randomdots_5.png\" title=\"randomdots_5\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\npenup()\ngetscreen().bgcolor(&quot;white&quot;)\n\nwhile True:\n  dev = randint(-100, 100)\n  rad = 200 / (abs(dev) + 1) + 1\n  goto(randint(-20, 20) + randint(-100, 100), randint(-20, 20) - randint(-100, 100))\n  dot(rad, (randint(100, 160), 0, randint(150, 255), (abs(dev) / 100) + 0.1))\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomdots_6",
+      "slug": "randomdots_6",
+      "titel": "Randomdots_6",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Andern sie den Code so, dass die zufälligen Punkte auf einer Spirale zu liegen kommen anstatt auf einem Kreis.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomdots_6/randomdots_6.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/randomdots_6/randomdots_6.png\" title=\"randomdots_6\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\nspeed()\npenup()\ngetscreen().bgcolor(&quot;white&quot;)\n\nwhile True:\n  home()\n  right(randint(0, 360))\n  forward(150)  # + randint(-30, 30)\n  dot(randint(10, 25), (randint(10, 60), 0, randint(150, 255), random() + 0.1))\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-randomwalk_in-kreis",
+      "slug": "randomwalk_in-kreis",
+      "titel": "Randomwalk in Kreis",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Variablen",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"randomwalk_in_kreis_e1\" src=\"RessourcenOinf/05.aufgaben/randomwalk_in-kreis/randomwalk_in_kreis_e1.png\" title=\"randomwalk_in_kreis_e1\" /></p>\n<p>Lassen Sie den Versuch 10 Mal durchführen.<br />\nVerwenden Sie für jede Durchführung eine andere, zufällig gewählte Farbe.<br />\nAm Schluss geben Sie an, wie viele Schritte im Durchschnitt pro Versuch benötigt wurden.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/randomwalk_in-kreis/randomwalk_in_kreis.png",
+      "aufgabe": "<p><img alt=\"randomwalk_in_kreis\" src=\"RessourcenOinf/05.aufgaben/randomwalk_in-kreis/randomwalk_in_kreis.png\" title=\"randomwalk_in_kreis\" /></p>\n<p>Lassen Sie die Turtle bei jedem Schritt um 5 Pixel in eine beliebige Richtung gehen. Dies aber nur solange die Turtle sich nicht weiter als 100 Pixel vom Startpunkt befindet.<br />\nAm Schluss soll die Anzahl Schritte ausgegeben werden.<br />\nZur Verdeutlichung der Grenze können Sie diese zu Beginn in einem hellen Grau zeichnen lassen.<br />\nHinweis: Nutzen Sie für den Abstand vom Startpunkt (0|0) den Satz von Pythagoras.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import randint\n\nhideturtle()\nspeed(0)\npenup()\ngoto(0,-100)\npendown()\ncolor(&quot;#eeeeee&quot;)\ncircle(100)\n\npenup()\ngoto(0,0)\npendown()\n\ncolor('#%06x' % randint(0, 2**24 - 1))  # zufällige Farbe\nanzahlSchritte = 0\nwhile xcor()**2+ycor()**2&lt;100**2:\n  right(randint(0,365))\n  forward(5)\n  anzahlSchritte += 1\nprint(anzahlSchritte)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-reaktionstest",
+      "slug": "reaktionstest",
+      "titel": "Reaktionstest",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Ein Durchgang soll über mehrere Runden gehen (z.B. 5 Zahlen). Zwischen jeder Runde eine zufällige Zeitdauer warten (Wartezeit nicht messen).</p>",
+        "<p>Die Zahlen farbig ins Grafikfenster schreiben. Rote Zahlen verdoppeln, grüne Zahlen halbieren, ... (Vor jedem Durchgang die Regeln bekanntgeben.)</p>",
+        "<p>Weitere Grafik-Elemente anzeigen: Wenn alle Elemente die gleichen Farben haben, dann die Zahl um eins vergrössern, wenn ...</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/reaktionstest/reaktionstest.png",
+      "aufgabe": "<p>Folgender Code wartet zunächst 1.5 Sekunden, startet die Zeitmessung, gibt ein \"Hallo\" aus, beendet die Zeitmessung und gibt die vergangene Zeitdauer in Sekunden aus:</p>\n<pre><code class=\"language-python\">\nimport time\ntime.sleep(1.5)\nstart = time.time()\nprint(&quot;Hallo&quot;)\nend = time.time()\nprint(end - start)\n\n\n</code></pre>\n<p>Geben Sie nach einer zufälligen Wartezeit von 2 bis 4 Sekunden eine zufällige Zahl zwischen 10 und 40 aus. \nFalls die Zahl gerade ist, soll der Nutzer die Hälfte der Zahl eingeben, ansonsten das Doppelte.\nMessen Sie die Zeit, die bis zur richtigen Antwort vergeht. (Bei jeder falschen Antwort wird die Zahl erneut ausgegeben und auf eine neue Antwort gewartet.)</p>\n<p><img alt=\"reaktionstest\" src=\"RessourcenOinf/05.aufgaben/reaktionstest/reaktionstest.png\" title=\"reaktionstest\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nimport time\nfrom random import randint\n\nprint(2*&quot;\\n&quot;)\nprint(&quot;Gib möglichst schnell ein:&quot;)\nprint(&quot;- bei einer ungeraden Zahl: das Doppelte&quot;)\nprint(&quot;- bei einer geraden Zahl:   die Hälfte&quot;)\nprint(&quot;&quot;)\n\nwartezeit = randint(2000,4000)\ntime.sleep(wartezeit/1000)\n\nwert = randint(10,40)\nif wert%2 == 0:\n  loesung = wert / 2\nelse:\n  loesung = wert * 2\n\nstart = time.time()\na = loesung - 1 \nwhile a != loesung:\n  a = int(input(wert))\n\nend = time.time()\nprint(end - start)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-rechentrainer",
+      "slug": "rechentrainer",
+      "titel": "Rechentrainer",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p>Bei falschen Antworten soll ein Punkt abgezogen werden. Antwortet man mit \"kA\", so gilt das als \"keine Antwort\" ohne Veränderung der Punktzahl.</p>",
+        "<p>Auch der Aufgabentyp (Addition, Subtraktion, Multiplikation, Division) soll für jede Aufgabe zufällig gewählt werden.</p>",
+        "<p>Bei steigender Punktzahl soll der benutzte Zahlenbereich grösser werden (also z.B. Zahlen aus 1 bis 100, statt nur 1 bis 10.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/rechentrainer/rechentrainer.png",
+      "aufgabe": "<p>Lassen Sie pro Runde jeweils zwei zufällige Zahlen mit einem +-Zeichen dazwischen ausgeben und verlangen Sie vom Nutzer die Eingabe des Resultates. Prüfen Sie anschliessend die Nutzereingabe und geben Sie eine passende Rückmeldung. \nNach insgesamt 5 Runden geben Sie aus, wieviele Punkte (Anzahl richtige Antworten) erreicht wurden.</p>\n<p><img alt=\"rechentrainer\" src=\"RessourcenOinf/05.aufgaben/rechentrainer/rechentrainer.png\" title=\"rechentrainer\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom random import randint\n\npunktzahl = 0\nanzahlRunden = 5\n\nprint(&quot;\\nGib jeweils das richtige Resultat an.\\n&quot;)\n\nfor runde in range(1,anzahlRunden+1):\n  z1 = randint(1,10)\n  z2 = randint(1,10)\n  resultat = z1 + z2\n  a = input(&quot;Aufgabe &quot;+str(runde)+&quot;: &quot;+str(z1)+&quot; + &quot;+str(z2)+&quot; = &quot;)\n  if int(a) == resultat:\n    print(&quot;richtig&quot;)\n    punktzahl += 1\n  else:\n    print(&quot;falsch, &quot;+str(z1)+&quot; + &quot;+str(z2)+&quot; = &quot;+str(resultat))\nprint(&quot;\\nDu hast in &quot;+str(anzahlRunden)+&quot; Runden insgesamt &quot;+str(punktzahl)+&quot; Punkte erreicht.&quot;)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-rechteckerechner",
+      "slug": "rechteckerechner",
+      "titel": "Rechteckerechner",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben"
+      ],
+      "erweiterungen": [
+        "<p>Lassen Sie von einem Dreieck zwei Seiten und den dazwischenliegenden Winkel eingeben. Zeichnen Sie das Dreieck (Tipp: Merken Sie sich die Koordinaten der Eckpunkte und die Ausrichtung während des Zeichnens, <code>towards(0,0)</code> gibt den Drehwinkel zurück, um zum Nullpunkt zu schauen), bestimmen Sie die beiden anderen Winkel, die dritte Seitenlänge, den Flächeninhalt und den Umfang des Dreiecks und fügen Sie die relevanten Grössen (auf ganze Zahlen gerundet) geeignet ins Bild ein.</p>",
+        "<p>Analog, aber mit zwei Winkeln und der dazwischenliegenden Seite. (Tipp: Sich auf der zweiten zu zeichnenden Seite so weit bewegen, bis der Winkel stimmt.)</p>",
+        "<p>Analog, aber mit drei Seiten. (Hier geht es wohl nicht ohne etwas Trigonometrie).</p>",
+        "<p>Lassen Sie den Nutzer eingangs wählen, was er angeben möchte.</p>\n<p><img alt=\"rechteckerechner_e1\" src=\"RessourcenOinf/05.aufgaben/rechteckerechner/rechteckerechner_e1.png\" title=\"rechteckerechner_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/rechteckerechner/rechteckerechner.png",
+      "aufgabe": "<p>Lassen Sie vom Nutzer die Breite und die Höhe eines Rechtecks eingeben. \nDanach zeichnen Sie das Rechteck und schreiben an jeweils geeigneten Stellen die Breite, die Höhe, den Flächeninhalt und den Umfang hin.</p>\n<p><img alt=\"rechteckerechner\" src=\"RessourcenOinf/05.aufgaben/rechteckerechner/rechteckerechner.png\" title=\"rechteckerechner\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nprint(&quot;&quot;)\nprint(&quot;Gib Breite und Höhe des Rechtecks ein:&quot;)\nb = int(input(&quot;Breite:&quot;))\nh = int(input(&quot;Höhe:  &quot;))\n\numfang = 2*(b+h)\nflaeche = b*h\n\nmaxxy = max(b,h)+50\n\nScreen().setworldcoordinates(-30,-30,maxxy,maxxy)\n\nfor i in range(2):\n  forward(b)\n  left(90)\n  forward(h)\n  left(90)\n\npenup() \ncolor(&quot;blue&quot;)\ngoto(b/2,-15)\nwrite(str(b), font=(&quot;Arial&quot;, 10), align=&quot;center&quot;)\ngoto(b+5,h/2-5) \nwrite(str(h), font=(&quot;Arial&quot;, 10), align=&quot;left&quot;)\ngoto(b/2,h/2-5) \ncolor(&quot;green&quot;)\nwrite(str(flaeche),font=(&quot;Arial&quot;, 10), align=&quot;center&quot;)\ngoto(b+5,-15) \ncolor(&quot;black&quot;)\nwrite(str(umfang),font=(&quot;Arial&quot;, 10), align=&quot;left&quot;)\nhideturtle()\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spiralblume_11",
+      "slug": "spiralblume_11",
+      "titel": "Spiralblume_11",
+      "entwurf": false,
+      "stufe": "4",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben",
+        "Zufall",
+        "Listen",
+        "Funktionen",
+        "Instanzen"
+      ],
+      "erweiterungen": [],
+      "bild": "RessourcenOinf/05.aufgaben/spiralblume_11/Spiralblume_11.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/spiralblume_11/Spiralblume_11.png\" title=\"spiralblume\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nimport turtle\nimport random\n\ndef main():\n    tList = []\n    head = 0\n    numTurtles = 10\n    for i in range(numTurtles):\n        nt = turtle.Turtle()   # Make a new turtle, initialize values\n        nt.setheading(head)\n        nt.pensize(2)\n        nt.color(random.randrange(256),random.randrange(256),random.randrange(256))\n        nt.speed(10)\n        nt.tracer(30,0)\n        tList.append(nt)       # Add the new turtle to the list\n        head = head + 360/numTurtles\n\n    for i in range(100):\n        moveTurtles(tList,14,i)\n\ndef moveTurtles(turtleList,dist,angle):\n    for turtle in turtleList:   # Make every turtle on the list do the same actions.\n        turtle.forward(dist)\n        turtle.right(angle)\n\nmain()\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spirale_1",
+      "slug": "spirale_1",
+      "titel": "Spirale_1",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"spirale_1_e2\" src=\"RessourcenOinf/05.aufgaben/spirale_1/spirale_1_e2.png\" title=\"spirale_1_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/spirale_1/spirale_1.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/spirale_1/spirale_1.png\" title=\"spirale_1\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(3)\nspeed(0)\ncolor(&quot;blue&quot;)\nfor i in range(17): \n    forward(i*10) \n    left(90) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spirale_2",
+      "slug": "spirale_2",
+      "titel": "Spirale_2",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"spirale_2_e1\" src=\"RessourcenOinf/05.aufgaben/spirale_2/spirale_2_e1.png\" title=\"spirale_2_e1\" /></p>\n<p>Ändern Sie den Code, damit er obiges Bild liefert.</p>",
+        "<p>Was liefert wohl nachstehender Code? Zuerst überlegen, dann ausprobieren.</p>\n<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(3)\nspeed(0)\nblue = 255\n\nfor i in range(126): \n  color((0,0,blue))\n  blue = blue - 3\n  forward(i*5 % 35) # % ist der Modulo-Operator\n  left(100) \n\n</code></pre>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/spirale_2/spirale_2.png",
+      "aufgabe": "<p><img alt=\"spirale_2\" src=\"RessourcenOinf/05.aufgaben/spirale_2/spirale_2.png\" title=\"spirale_2\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(3)\nspeed(0)\nblue = 255\n\nfor i in range(60): \n  color((0,0,blue))\n  blue = blue - 3\n  forward(i*5) \n  left(120) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spirale_3",
+      "slug": "spirale_3",
+      "titel": "Spirale_3",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"spirale_3_e1\" src=\"RessourcenOinf/05.aufgaben/spirale_3/spirale_3_e1.png\" title=\"spirale_3_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/spirale_3/spirale_3.png",
+      "aufgabe": "<p><img alt=\"spirale_3\" src=\"RessourcenOinf/05.aufgaben/spirale_3/spirale_3.png\" title=\"spirale_3\" /></p>\n<p>Hinweis: Zeichnen Sie die Punkte von innen nach aussen, nicht pro \"Spiralarm\".</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(3)\nspeed(0)\nblue = 255\npenup()\n\nfor i in range(60): \n  blue = blue - 3\n  forward(i*3.5) \n  dot(i,(0,0,blue))\n  left(70) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spirale_4",
+      "slug": "spirale_4",
+      "titel": "Spirale_4",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"spirale_4_e1\" src=\"RessourcenOinf/05.aufgaben/spirale_4/spirale_4_e1.png\" title=\"spirale_4_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/spirale_4/spirale_4.png",
+      "aufgabe": "<p><img alt=\"spirale_4\" src=\"RessourcenOinf/05.aufgaben/spirale_4/spirale_4.png\" title=\"spirale_4\" /></p>\n<p>Hinweis: Zeichnen Sie die Punkte von innen nach aussen, nicht pro \"Spiralarm\".</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(3)\nspeed(0)\nred = 255\n\nfor i in range(60):\n  color((red,0,0))\n  red = red - 3\n  penup()\n  forward(i*3.5) \n  pendown()\n  circle(i)\n  left(70) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spirale_5",
+      "slug": "spirale_5",
+      "titel": "Spirale_5",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"spirale_5_e1\" src=\"RessourcenOinf/05.aufgaben/spirale_5/spirale_5_e1.png\" title=\"spirale_5_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/spirale_5/spirale_5.png",
+      "aufgabe": "<p><img alt=\"spirale_5\" src=\"RessourcenOinf/05.aufgaben/spirale_5/spirale_5.png\" title=\"spirale_5\" /></p>\n<p>Vorgehen:\n1. Überlegen Sie sich, wie drei letzten, dicken dunkelgrünen Linien (links unten im Bild) gezeichnet werden: Starten Sie in der Mitte, zeichnen Sie die erste dieser Linien, gehen Sie dann zurück zur Mitte, ...\n2. Erstellen Sie (noch ohne Schleife) einen Code, der diese drei Linien zeichnet.\n3. Wie ändern sich die Parameter der Befehle (wenn überhaupt)?\n4. Packen Sie alles in eine Schleife.\n5. Wählen Sie die Startwerte und Anzahl Iterationen geeignet.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(5)\nspeed(0)\ng = 255\n\nfor i in range(60):\n  color((0,g,0))\n  g = g - 3\n  pensize(10)\n  left(10*i) \n  penup()\n  forward(i*2)\n  right(65)\n  pendown()\n  forward(100)\n  pensize(2)\n  home()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-spirale_6",
+      "slug": "spirale_6",
+      "titel": "Spirale_6",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"spirale_6_e1\" src=\"RessourcenOinf/05.aufgaben/spirale_6/spirale_6_e1.png\" title=\"spirale_6_e1\" /></p>\n<p>Hinweis: <code>getscreen().tracer(x)</code> beschleunigt Zeichnung, weil pro update x Striche auf einmal gezeichnet werden</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/spirale_6/spirale_6.png",
+      "aufgabe": "<p><img alt=\"spirale_6\" src=\"RessourcenOinf/05.aufgaben/spirale_6/spirale_6.png\" title=\"spirale_6\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(3)\nspeed(0)\nred = 255\n\nfor i in range(60):\n  color(red,0,red)\n  red = red - 3\n  for j in range(4):\n    forward(i*2.5) \n    right(90)\n  left(10) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-stern",
+      "slug": "stern",
+      "titel": "Stern",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"stern_e1\" src=\"RessourcenOinf/05.aufgaben/stern/stern_e1.png\" title=\"stern_e1\" /></p>",
+        "<p><img alt=\"stern_e2\" src=\"RessourcenOinf/05.aufgaben/stern/stern_e2.png\" title=\"stern_e2\" /></p>",
+        "<p><img alt=\"stern_e3\" src=\"RessourcenOinf/05.aufgaben/stern/stern_e3.png\" title=\"stern_e3\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/stern/stern.png",
+      "aufgabe": "<p><img alt=\"stern\" src=\"RessourcenOinf/05.aufgaben/stern/stern.png\" title=\"stern\" /></p>\n<p>Tipp: Lassen Sie zunächst per Schleife die richtige Anzahl Linien zeichnen und drehen Sie die Turtle zwischen jeder Linie um einen zunächst geschätzten Winkel. Ändern Sie den Winkel für die folgenden Versuche, bis Sie eine geschlossene Figur erhalten.<br />\n(Man könnte diesen Winkel auch berechnen...)</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nspeed()\npensize(5)\nfor count in range(5):\n    forward(200)\n    right(144)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": true
+    },
+    {
+      "id": "aufgabe-struktogramm_1",
+      "slug": "struktogramm_1",
+      "titel": "Struktogramm_1",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass der Algorithmus für alle natürlichen Zahlen a von 1 bis und mit 20 jedesmal mit b = 4 ausgeführt wird.</p>",
+        "<p>Erstellen Sie eine Methode (Funktion) mit einem passenden Namen, welcher man die Werte für a und b übergeben kann. Verwenden Sie diese Methode, um die Aufgabe von Erweiterung 1 zu lösen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/struktogramm_1/struktogramm_1.png",
+      "aufgabe": "<p><img alt=\"struktogramm_1\" src=\"RessourcenOinf/05.aufgaben/struktogramm_1/struktogramm_1.png\" title=\"struktogramm_1\" /></p>\n<p>Lassen Sie den Computer für die Startwerte a = 14 und b = 4 den im Struktogramm vorgegebenen Algorithmus durchführen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\na = 14\nb = 4\nc = 0\nwhile a &gt;= b:\n  a -= b\n  c += 1\nprint(c)\nprint(a)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-struktogramm_2",
+      "slug": "struktogramm_2",
+      "titel": "Struktogramm_2",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass der Algorithmus für alle natürlichen Zahlen n von 10 bis und mit 20 ausgeführt wird.</p>",
+        "<p>Erstellen Sie eine Methode (Funktion) mit einem passenden Namen, welcher man den Wert für n übergeben kann. Verwenden Sie diese Methode, um die Aufgabe von Erweiterung 1 zu lösen.</p>",
+        "<p>Passen Sie die Methode so an, dass das Resultat nicht in die Konsole geschrieben wird sondern als Rückgabewert verwendet werden kann. Passen Sie den restlichen Code so an, dass wiederum die Aufgabe von Erweiterung 1 gelöst wird.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/struktogramm_2/struktogramm_2.png",
+      "aufgabe": "<p><img alt=\"struktogramm_2\" src=\"RessourcenOinf/05.aufgaben/struktogramm_2/struktogramm_2.png\" title=\"struktogramm_2\" /></p>\n<p>Lassen Sie den Computer für den Wert n = 7 den im Struktogramm vorgegebenen Algorithmus durchführen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nn = 7\nsumme = 0\nzahl = 0\nwhile zahl &lt; n:\n  zahl += 1\n  summe += zahl\nprint(summe)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-struktogramm_3",
+      "slug": "struktogramm_3",
+      "titel": "Struktogramm_3",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass der Algorithmus für alle natürlichen Zahlen n von 10 bis und mit 20 ausgeführt wird.</p>",
+        "<p>Erstellen Sie eine Methode (Funktion) mit einem passenden Namen, welcher man den Wert für n übergeben kann. Verwenden Sie diese Methode, um die Aufgabe von Erweiterung 1 zu lösen.</p>",
+        "<p>Passen Sie die Methode so an, dass das Resultat nicht in die Konsole geschrieben wird sondern als Rückgabewert verwendet werden kann. Passen Sie den restlichen Code so an, dass wiederum die Aufgabe von Erweiterung 1 gelöst wird.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/struktogramm_3/struktogramm_3.png",
+      "aufgabe": "<p><img alt=\"struktogramm_3\" src=\"RessourcenOinf/05.aufgaben/struktogramm_3/struktogramm_3.png\" title=\"struktogramm_3\" /></p>\n<p>Lassen Sie den Computer für den Wert n = 9 den im Struktogramm vorgegebenen Algorithmus durchführen.<br />\nAchtung: Es gibt in Python keine fussgesteuerte While-Schleife, Sie müssen also den Algorithmus etwas anpassen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nn = 9\nzahl = 0\nquadrat = -1\nwhile quadrat &lt; n:\n  zahl += 1\n  quadrat = zahl * zahl\nprint(zahl)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-struktogramm_4",
+      "slug": "struktogramm_4",
+      "titel": "Struktogramm_4",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass der Algorithmus für alle natürlichen Zahlen a von 10 bis und mit 20 jedesmal mit b = 6 ausgeführt wird.</p>",
+        "<p>Erstellen Sie eine Methode (Funktion) mit einem passenden Namen, welcher man die Werte für a und b übergeben kann. Verwenden Sie diese Methode, um die Aufgabe von Erweiterung 1 zu lösen.</p>",
+        "<p>Passen Sie die Methode so an, dass das Resultat nicht in die Konsole geschrieben wird sondern als Rückgabewert verwendet werden kann. Passen Sie den restlichen Code so an, dass wiederum die Aufgabe von Erweiterung 1 gelöst wird.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/struktogramm_4/struktogramm_4.png",
+      "aufgabe": "<p><img alt=\"struktogramm_4\" src=\"RessourcenOinf/05.aufgaben/struktogramm_4/struktogramm_4.png\" title=\"struktogramm_4\" /></p>\n<p>Lassen Sie den Computer für die Startwerte a = 18 und b = 30 den im Struktogramm vorgegebenen Algorithmus durchführen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\na = 18\nb = 30\nwhile a &gt; 0 and b &gt; 0:\n  if a &gt; b:\n    a = a-b\n  else:\n    b = b-a\nif b == 0:\n  print(a)\nelse:\n  print(b)\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-summe-natuerlicher-zahlen",
+      "slug": "summe-natuerlicher-zahlen",
+      "titel": "Summe natürlicher Zahlen",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Funktionen",
+        "Rückgabewerte"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"summe_natuerlicher_zahlen_e1\" src=\"RessourcenOinf/05.aufgaben/summe-natuerlicher-zahlen/summe_natuerlicher_zahlen_e1.png\" title=\"summe_natuerlicher_zahlen_e1\" /></p>\n<p>Verwenden Sie die Funktion in einer Schleife, um das Resultat in obiger Abbildung zu erhalten.</p>",
+        "<p>Sie wissen: Die Summe aller natürlichen Zahlen von 34 bis und mit 53 ist die Summe aller natürlichen Zahlen bis und mit 53 abzüglich der Summe der natürlichen Zahlen bis und mit 33.<br />\nVerwenden Sie dieses Wissen, um eine (etwas umständliche) Funktion <code>summeMBisN()</code> zu erstellen, welche die Funktion <code>summe1BisN()</code> nutzt.<br />\nDer Aufruf <code>print(summeMBisN(12,14))</code> sollte den Wert 39 in die Konsole schreiben.</p>",
+        "<p>Erstellen Sie eine Funktion <code>summeUngeraderZahlenbisN()</code> mit passender Ausgabe.<br />\nNutzen Sie diese wie in Erweiterung 1 in einer Schleife, um diese Summe für die Grenzen 1, 3, 5, ... 9 auszugeben. Was fällt auf?</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/summe-natuerlicher-zahlen/summe_natuerlicher_zahlen.png",
+      "aufgabe": "<p><img alt=\"summe_natuerlicher_zahlen\" src=\"RessourcenOinf/05.aufgaben/summe-natuerlicher-zahlen/summe_natuerlicher_zahlen.png\" title=\"summe_natuerlicher_zahlen\" /></p>\n<p>Erstellen Sie eine Funktion <code>summe1BisN(n)</code>, welche die Summe der Zahlen 1, 2, 3, ..., n berechnet und zurückgibt. </p>\n<p>Der Aufruf  </p>\n<pre><code class=\"language-python\">\ns = summe1BisN(10)\nprint(&quot;Die Summe der natürlichen Zahlen bis 10 beträgt &quot;+str(s)+&quot;.&quot;)\nprint(&quot;&quot;)\ns = summe1BisN(1000)\nprint(&quot;Die Summe der natürlichen Zahlen bis 1000 beträgt &quot;+str(s)+&quot;.&quot;)\n\n</code></pre>\n<p>sollte dann die abgebildete Ausgabe liefern.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\ndef summe1BisN(n):\n  summe = 0\n  for i in range(1,n+1):\n    summe += i\n  return summe\n\nprint(summe1BisN(10))\n\n</code></pre>\n<p>Hinweis: Setzt man in Zeile 2 <code>summe = n</code>, so kann man in der Schleife als Obergrenze direkt n nehmen.</p>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-superhelix",
+      "slug": "superhelix",
+      "titel": "Superhelix",
+      "entwurf": false,
+      "stufe": "3",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"superhelix_e1\" src=\"RessourcenOinf/05.aufgaben/superhelix/superhelix_e1.png\" title=\"superhelix_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/superhelix/superhelix.png",
+      "aufgabe": "<p><img alt=\"superhelix\" src=\"RessourcenOinf/05.aufgaben/superhelix/superhelix.png\" title=\"superhelix\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nspeed(0)\npensize(1)\ncolor('white')\nScreen().bgcolor('black')\nfor i in range(10):\n    right(36)\n    for j in range(10):\n        circle(j*5+50)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-teilerliste",
+      "slug": "teilerliste",
+      "titel": "Teilerliste",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Listen"
+      ],
+      "erweiterungen": [
+        "<p>Sie wissen: Eine Primzahl hat genau zwei Teiler. Geben Sie nach Ausgabe der Teilerliste auch aus, ob die Zahl prim ist oder nicht.</p>",
+        "<p>Man nennt eine Zahl „perfekt“ (auch „vollkommen“), wenn sie gleich der Summe ihrer echten Teiler ist. <br />\nZ.B. sind die echten Teiler von 6 die Zahlen 1, 2 und 3. (6 ist auch ein Teiler, aber kein „echter“).<br />\nDa 1+2+3 = 6, ist die Zahl 6 perfekt.<br />\nGeben Sie zum Schluss noch aus, ob die Zahl perfekt ist.</p>",
+        "<p>Erstellen Sie aus dem bisherigen Code eine Funktion \"perfekt\", die zurückgibt, ob eine Zahl perfekt ist oder nicht.<br />\nBenutzen Sie diese Funktion in einer Schleife, um alle natürlichen Zahlen unter 500 zu überprüfen.\nGeben Sie zum Schluss nur die perfekten Zahlen aus.<br />\n(Zur Kontrolle: Die Summe aller perfekten Zahlen unter 500 ist gleich 530.)</p>\n<p><img alt=\"teilerliste_e1\" src=\"RessourcenOinf/05.aufgaben/teilerliste/teilerliste_e1.png\" title=\"teilerliste_e1\" /></p>\n<p><img alt=\"teilerliste_e2\" src=\"RessourcenOinf/05.aufgaben/teilerliste/teilerliste_e2.png\" title=\"teilerliste_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/teilerliste/teilerliste.png",
+      "aufgabe": "<p>Bestimmen Sie die Liste aller Teiler einer natürlichen Zahl.  </p>\n<p>Vorgehen:\n* Speichern Sie sich zu Beginn eine beliebige natürliche Zahl. \n* Überprüfen Sie dann jede nicht grössere natürliche Zahl darauf, ob sie Teiler der gedachten Zahl ist. Falls ja, schreiben Sie sie in die Teilerliste.\n* Geben Sie die Teilerliste aus. </p>\n<p><img alt=\"teilerliste\" src=\"RessourcenOinf/05.aufgaben/teilerliste/teilerliste.png\" title=\"teilerliste\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nzahl = 70\nteilerliste = []\n\nfor i in range(1,zahl+1):\n  if zahl % i == 0:\n    teilerliste.append(i)\n\nprint(&quot;Liste der Teiler von &quot;+str(zahl)+&quot;:&quot;)\nprint(teilerliste)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-test",
+      "slug": "test",
+      "titel": "Test",
+      "entwurf": true,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass ein schwarzes Siebeneck gezeichnet wird. (Wie lautet die einfache Rechnung für die Drehung?)</p>",
+        "<p>Können Sie auch ein Sechseck daraus machen?</p>",
+        "<p>Sorgen Sie dafür, dass alle Linien 5 Pixel breit sind und blau</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/test/test.png",
+      "aufgabe": "<p><em>Das ursprüngliche interaktive Beispiel ist nicht verfügbar.</em></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<p><em>Das ursprüngliche interaktive Beispiel ist nicht verfügbar.</em></p>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-test-copy",
+      "slug": "test-copy",
+      "titel": "Test (Copy)",
+      "entwurf": true,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie den Code so ab, dass ein schwarzes Siebeneck gezeichnet wird. (Wie lautet die einfache Rechnung für die Drehung?)</p>",
+        "<p>Können Sie auch ein Sechseck daraus machen?</p>",
+        "<p>Sorgen Sie dafür, dass alle Linien 5 Pixel breit sind und blau</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/test-copy/test.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/test-copy/test.png\" title=\"test\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import *\npensize(4)\nfor count in range(8):\n  color('#%06x' % randint(0, 2\\*\\*24 - 1))  #muss man nicht im Detail verstehen\n  forward(100)\n  right(45)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-treppe",
+      "slug": "treppe",
+      "titel": "Treppe",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"treppe_e1\" src=\"RessourcenOinf/05.aufgaben/treppe/treppe_e1.png\" title=\"treppe_e1\" /></p>",
+        "<p><img alt=\"treppe_e2\" src=\"RessourcenOinf/05.aufgaben/treppe/treppe_e2.png\" title=\"treppe_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/treppe/treppe.png",
+      "aufgabe": "<p><img alt=\"treppe\" src=\"RessourcenOinf/05.aufgaben/treppe/treppe.png\" title=\"treppe\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npensize(3) \n\nfor i in range(8): \n  forward(20) \n  left(90) \n  forward(10) \n  right(90) \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": true
+    },
+    {
+      "id": "aufgabe-treppe_2",
+      "slug": "treppe_2",
+      "titel": "Treppe_2",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"treppe_2_e1\" src=\"RessourcenOinf/05.aufgaben/treppe_2/treppe_2_e1.png\" title=\"treppe_2_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/treppe_2/treppe_2.png",
+      "aufgabe": "<p><img alt=\"treppe_2\" src=\"RessourcenOinf/05.aufgaben/treppe_2/treppe_2.png\" title=\"treppe_2\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npensize(3) \n\nfor i in range(5): \n  forward(10 * i + 10) \n  left(90) \n  forward(10 * i + 10) \n  right(90)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-viertelkreise_1",
+      "slug": "viertelkreise_1",
+      "titel": "Viertelkreise_1",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"viertelkreise_1_e1\" src=\"RessourcenOinf/05.aufgaben/viertelkreise_1/viertelkreise_1_e1.png\" title=\"viertelkreise_1_e1\" /></p>",
+        "<p><img alt=\"viertelkreise_1_e2\" src=\"RessourcenOinf/05.aufgaben/viertelkreise_1/viertelkreise_1_e2.png\" title=\"viertelkreise_1_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/viertelkreise_1/viertelkreise_1.png",
+      "aufgabe": "<p><img alt=\"viertelkreise_1\" src=\"RessourcenOinf/05.aufgaben/viertelkreise_1/viertelkreise_1.png\" title=\"viertelkreise_1\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(1) \n\nradius=20 \n\nfor i in range(12): \n  circle(radius,90) \n  radius = radius+10  \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-viertelkreise_2",
+      "slug": "viertelkreise_2",
+      "titel": "Viertelkreise_2",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"viertelkreise_2_e1\" src=\"RessourcenOinf/05.aufgaben/viertelkreise_2/viertelkreise_2_e1.png\" title=\"viertelkreise_2_e1\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/viertelkreise_2/viertelkreise_2.png",
+      "aufgabe": "<p><img alt=\"viertelkreise_2\" src=\"RessourcenOinf/05.aufgaben/viertelkreise_2/viertelkreise_2.png\" title=\"viertelkreise_2\" /></p>\n<p>Hilfreicher Befehl: <code>circle(10,180)</code> lässt die Turtle einen Halbkreis mit Radius 60 zeichnen; <code>circle(-10,180)</code> ebenfalls, aber mit anderer Drehung.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \n\npensize(1) \n\nradius=20 \n\nfor i in range(8): \n  circle(radius,90) \n  radius = -radius \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-wuerfel",
+      "slug": "wuerfel",
+      "titel": "Würfel",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"wuerfel_e1\" src=\"RessourcenOinf/05.aufgaben/wuerfel/wuerfel_e1.png\" title=\"wuerfel_e1\" /></p>\n<p>Fügen Sie Punkte auf den Flächen hinzu, um den Würfel wie einen Würfel mit Augen zu gestalten.</p>",
+        "<p>Verwenden Sie nicht parallele Linien, um einen besseren 3D-Effekt zu erhalten.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/wuerfel/wuerfel.png",
+      "aufgabe": "<p><img alt=\"wuerfel\" src=\"RessourcenOinf/05.aufgaben/wuerfel/wuerfel.png\" title=\"wuerfel\" /></p>\n<p>Verwenden Sie <code>fillcolor(\"green\")</code> und <code>begin_fill() ...  end_fill()</code>, um den dazwischen gezeichneten Inhalt mit der gewählten Füllfarbe (hier grün) zu füllen.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(1) \n\nfillcolor(&quot;red&quot;)\nbegin_fill()\nright(90)\nforward(100)\nright(90)\nforward(100)\nright(90)\nforward(100)\nright(90)\nforward(100)\nend_fill()\n\nfillcolor(&quot;blue&quot;)\nbegin_fill()\nright(90)\nforward(100)\nleft(120)\nforward(60)\nleft(60)\nforward(100)\nleft(120)\nforward(60)\nend_fill()\n\nfillcolor(&quot;green&quot;)\nbegin_fill()\nright(30)\nforward(100)\nright(150)\nforward(60)\nright(30)\nforward(100)\nright(150)\nforward(60)\nend_fill()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-wuerfeln_bis_zur_6",
+      "slug": "wuerfeln_bis_zur_6",
+      "titel": "Würfeln bis zur 6",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Schleifen",
+        "Befehle",
+        "Variablen",
+        "Zufall"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"wuerfeln_bis_zur_6\" src=\"RessourcenOinf/05.aufgaben/wuerfeln_bis_zur_6/wuerfeln_bis_zur_6_e1.png\" title=\"wuerfeln_bis_zur_6_e1\" /></p>\n<p>Lassen Sie den Versuch 20 Mal durchführen.<br />\nBeginnen Sie dabei für jede Durchführung eine neue Zeile.<br />\nAm Schluss geben Sie an, wie viele Würfe im Durchschnitt pro Versuch benötigt wurden.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/wuerfeln_bis_zur_6/wuerfeln_bis_zur_6.png",
+      "aufgabe": "<p><img alt=\"wuerfeln_bis_zur_6\" src=\"RessourcenOinf/05.aufgaben/wuerfeln_bis_zur_6/wuerfeln_bis_zur_6.png\" title=\"wuerfeln_bis_zur_6\" /></p>\n<p>Erstellen Sie ein Programm, das solange eine ganze Zufallszahl aus {1, 2, 3, 4, 5, 6} bestimmt (\"würfelt\"), bis das erste Mal eine 6 kommt.<br />\nLassen Sie die Turtle während des Würfelns einen Punkt für jeden Wurf zeichnen.<br />\nAm Schluss soll die Anzahl Würfe ausgegeben werden.</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nfrom random import randint \n\nspeed(0) \npenup() \n\nanzahlWuerfe = 0 \n\nwhile(randint(1,6)!=6): \n  dot(5) \n  anzahlWuerfe += 1 \n  forward(10) \n\ndot(5) \nanzahlWuerfe += 1 \n\nprint(anzahlWuerfe) \nhideturtle() \n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_1",
+      "slug": "zeichnung_1",
+      "titel": "Zeichnung_1",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Ändern Sie die Stiftfarbe zufällig bei jedem Richtungswechsel.</p>",
+        "<p>Zeichnen Sie das Quadrat, indem Sie die Farbe nach jeder Seite ändern und die Seitenlänge zufällig anpassen.</p>",
+        "<p>Fügen Sie eine Schleife hinzu, die das Muster mehrfach wiederholt und eine spiralförmige Wirkung erzeugt.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_1/zeichnung_1.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_1/zeichnung_1.png\" title=\"zeichnung_1\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(5)\ncolor(&quot;black&quot;) \nforward(100)\nright(90)\ncolor(&quot;red&quot;)\nforward(100)\ncolor(&quot;green&quot;)\nright(90)\nforward(100)\ncolor(&quot;blue&quot;)\nright(90)\nforward(100)\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(5)\ncolor(&quot;black&quot;)\nright(45)\nforward(50)\nright(45) \nforward(50)\ncolor(&quot;red&quot;)\nright(45)\nforward(50)\nright(45) \nforward(50)\ncolor(&quot;green&quot;)\nright(45)\nforward(50)\nright(45) \nforward(50)\ncolor(&quot;blue&quot;)\nright(45)\nforward(50)\nright(45) \nforward(50)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_2",
+      "slug": "zeichnung_2",
+      "titel": "Zeichnung_2",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Experimentieren Sie mit verschiedenen Füllfarben, um ein farbenfroheres Bild zu erstellen.</p>",
+        "<p>Verwenden Sie <code>begin_fill()</code> und <code>end_fill()</code> für mehrere kleinere Formen, um ein Mosaikmuster zu erzeugen.</p>",
+        "<p>Erstellen Sie eine Funktion, die ein Quadrat mit zufälliger Füllfarbe zeichnet, und verwenden Sie sie, um ein buntes Gitter zu zeichnen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_2/zeichnung_2.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_2/zeichnung_2.png\" title=\"zeichnung_2\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npenup()\n\nfillcolor(&quot;red&quot;) \nbegin_fill()\nforward(100)\nleft(90)\nforward(100)\nleft(90)\nforward(100)\nleft(90)\nforward(100)\nleft(90)\nend_fill()\n\nfillcolor(&quot;white&quot;)\ngoto(10,35)\nbegin_fill()\nforward(25)\nright(90)\nforward(25)\nleft(90)\nforward(30)\nleft(90)\nforward(25)\nright(90)\nforward(25)\nleft(90)\nforward(30)\nleft(90)\nforward(25)\nright(90)\nforward(25)\nleft(90)\nforward(30)\nleft(90)\nend_fill()\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npenup()\n\nfillcolor(&quot;gold&quot;)\nbegin_fill()\nforward(100)\nleft(90)\nforward(20)\nleft(90)\nforward(100)\nleft(90)\nforward(20)\nleft(90)\nend_fill()\n\ngoto(0,20)\nfillcolor(&quot;red&quot;)\nbegin_fill()\nforward(100)\nleft(90)\nforward(20)\nleft(90)\nforward(100)\nleft(90)\nforward(20)\nleft(90)\nend_fill()\n\ngoto(0,40)\nfillcolor(&quot;black&quot;)\nbegin_fill()\nforward(100)\nleft(90)\nforward(20)\nleft(90)\nforward(100)\nleft(90)\nforward(20)\nleft(90)\nend_fill()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_3",
+      "slug": "zeichnung_3",
+      "titel": "Zeichnung_3",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Verwenden Sie unterschiedliche Stiftdicken für jeden Kreis, um das Bild interessanter zu gestalten.</p>",
+        "<p>Ändern Sie die Position der Kreise so, dass sie sich leicht überlappen und ein neues Muster erzeugen.</p>",
+        "<p>Experimentieren Sie mit verschiedenen Kreisgrößen und Farben, um eine einzigartige Variante des Bildes zu erstellen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_3/zeichnung_3.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_3/zeichnung_3.png\" title=\"zeichnung_3\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nScreen().bgcolor(&quot;#EEE&quot;)\npensize(5)\npenup()\ngoto(-80,0)\npendown()\ncolor(&quot;blue&quot;)\ncircle(35)\npenup()\ngoto(-40,-40)\npendown()\ncolor(&quot;yellow&quot;)\ncircle(35)\npenup()\ngoto(0,0)\npendown()\ncolor(&quot;black&quot;)\ncircle(35)\npenup()\ngoto(40,-40)\npendown()\ncolor(&quot;green&quot;)\ncircle(35)\npenup()\ngoto(80,0)\npendown()\ncolor(&quot;red&quot;)\ncircle(35)\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö Vertiefung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nScreen().bgcolor(&quot;#EEE&quot;)\npensize(5)\npenup()\ngoto(-80,0)\npendown()\ncolor(&quot;blue&quot;)\ncircle(35)\npenup()\ngoto(-40,-40)\npendown()\ncolor(&quot;yellow&quot;)\ncircle(35,180)\npenup()\ncircle(35,20)\npendown()\ncircle(35,160)\npenup()\ngoto(0,0)\npendown()\ncolor(&quot;black&quot;)\ncircle(35,270)\npenup()\ncircle(35,20)\npendown()\ncircle(35,70)\npenup()\ngoto(40,-40)\npendown()\ncolor(&quot;green&quot;)\ncircle(35,180)\npenup()\ncircle(35,20)\npendown()\ncircle(35,160)\npenup()\ngoto(80,0)\npendown()\ncolor(&quot;red&quot;)\ncircle(35,270)\npenup()\ncircle(35,20)\npendown()\ncircle(35,70)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_4",
+      "slug": "zeichnung_4",
+      "titel": "Zeichnung_4",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle"
+      ],
+      "erweiterungen": [
+        "<p>Erstellen Sie eine symmetrische Version des Bildes, indem Sie Spiegelungen hinzufügen.</p>",
+        "<p>Fügen Sie weitere Kreisbögen hinzu, um das Bild komplexer zu gestalten.</p>",
+        "<p>Experimentieren Sie mit verschiedenen Winkeln und Bogenlängen für die Kreisbögen, um neue Formen zu erzeugen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_4/zeichnung_4.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_4/zeichnung_4.png\" title=\"zeichnung_4\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(3)\nleft(90)\ncircle(-30,60)\nforward(40)\nright(120)\ncircle(30,540)\ncircle(-10,180)\ncircle(30,540)\nleft(120)\nforward(40)\ncircle(30,60)\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö Vertiefung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\npensize(3) \n\nforward(69)\nright(110)\nforward(100)\nright(140)\nforward(100)\ncircle(-25,220)\ncircle(-25,-70)\nleft(50)\ncircle(-24,120)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_6",
+      "slug": "zeichnung_6",
+      "titel": "Zeichnung_6",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Schleifen"
+      ],
+      "erweiterungen": [
+        "<p>Verwenden Sie <code>begin_fill()</code> und <code>end_fill()</code>, um die gezeichnete Figur vollständig zu füllen.</p>",
+        "<p>Erhöhen Sie den Radius des Kreises und beobachten Sie, wie sich die Form verändert.</p>",
+        "<p>Experimentieren Sie mit verschiedenen Winkeln und Radiusgrößen für die Kreisbögen, um eine neue Form zu erzeugen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_6/zeichnung_6.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_6/zeichnung_6.png\" title=\"zeichnung_6\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nforward(80)\nleft(90)\ncircle(80,60)\nright(90)\nbackward(80)\nleft(60)\n\nforward(80)\nleft(90)\ncircle(80,60)\nright(90)\nbackward(80)\nleft(60)\n\nforward(80)\nleft(90)\ncircle(80,60)\nright(90)\nbackward(80)\nleft(60)\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö Vertiefung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nbegin_fill()\nfor i in range(10):\n  forward(80)\n  left(90)\n  circle(80,18)\n  right(90)\n  backward(80)\n  left(18)\nend_fill()\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_7",
+      "slug": "zeichnung_7",
+      "titel": "Zeichnung_7",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Erhöhen Sie den Abstand zwischen den Kreisen, um ein breiteres Zielscheibenmuster zu erstellen.</p>",
+        "<p>Experimentieren Sie mit verschiedenen Farben für die Ringe und erstellen Sie ein mehrfarbiges Zielscheibenmuster.</p>",
+        "<p>Ändern Sie die Größe des kleinsten Kreises und arbeiten Sie sich nach außen, um eine umgekehrte Zielscheibe zu erstellen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_7/zeichnung_7.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_7/zeichnung_7.png\" title=\"zeichnung_7\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\ncolor(&quot;red&quot;)\ndot(120)\n\ncolor(&quot;white&quot;)\ndot(100)\n\ncolor(&quot;red&quot;)\ndot(80)\n\ncolor(&quot;white&quot;)\ndot(60)\n\ncolor(&quot;red&quot;)\ndot(40)\n\ncolor(&quot;white&quot;)\ndot(20)\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö Vertiefung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\nradius = 240\nwhile radius &gt; 0:\n  color(&quot;red&quot;)\n  dot(radius)\n  radius = radius - 10\n  color(&quot;white&quot;)\n  dot(radius)\n  radius = radius - 10\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zeichnung_9",
+      "slug": "zeichnung_9",
+      "titel": "Zeichnung_9",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p>Fügen Sie weitere Punkte auf den Flächen hinzu, um den Würfel wie einen Würfel mit Augen zu gestalten.</p>",
+        "<p>Ändern Sie die Farben der Flächen, um unterschiedliche Farbkombinationen zu testen.</p>",
+        "<p>Erhöhen Sie die Linienstärke und experimentieren Sie mit unterschiedlichen Stiftgrößen für den Würfel.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zeichnung_9/zeichnung_9.png",
+      "aufgabe": "<p><img alt=\"test\" src=\"RessourcenOinf/05.aufgaben/zeichnung_9/zeichnung_9.png\" title=\"zeichnung_9\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \npensize(1) \n\nfillcolor(&quot;red&quot;)\nbegin_fill()\nright(90)\nforward(100)\nright(90)\nforward(100)\nright(90)\nforward(100)\nright(90)\nforward(100)\nend_fill()\n\nfillcolor(&quot;blue&quot;)\nbegin_fill()\nright(90)\nforward(100)\nleft(120)\nforward(60)\nleft(60)\nforward(100)\nleft(120)\nforward(60)\nend_fill()\n\nfillcolor(&quot;green&quot;)\nbegin_fill()\nright(30)\nforward(100)\nright(150)\nforward(60)\nright(30)\nforward(100)\nright(150)\nforward(60)\nend_fill()\n\n</code></pre>"
+        },
+        {
+          "titel": "MuLö Vertiefung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import * \nspeed()\npensize(1) \n\nfillcolor(&quot;red&quot;)\nbegin_fill()\nright(90)\nforward(100)\nright(90)\nforward(100)\nright(90)\nforward(100)\nright(90)\nforward(100)\nend_fill()\n\nfillcolor(&quot;blue&quot;)\nbegin_fill()\nright(90)\nforward(100)\nleft(120)\nforward(60)\nleft(60)\nforward(100)\nleft(120)\nforward(60)\nend_fill()\n\nfillcolor(&quot;green&quot;)\nbegin_fill()\nright(30)\nforward(100)\nright(150)\nforward(60)\nright(30)\nforward(100)\nright(150)\nforward(60)\nend_fill()\n\npenup()\ngoto(-25,-25)\ndot(20)\ngoto(-75,-25)\ndot(20)\ngoto(-25,-75)\ndot(20)\ngoto(-75,-75)\ndot(20)\n\nright(200)\ngoto(-60,10)\ndot(10)\nforward(2)\ndot(12)\nforward(2)\ndot(13)\nforward(2)\ndot(12)\nforward(2)\ndot(10)\n\ngoto(5,20)\ndot(10)\nforward(2)\ndot(12)\nforward(2)\ndot(13)\nforward(2)\ndot(12)\nforward(2)\ndot(10)\n\nleft(60)\ngoto(25,-40)\ndot(10)\nforward(2)\ndot(12)\nforward(2)\ndot(13)\nforward(2)\ndot(12)\nforward(2)\ndot(10)\n\ngoto(100,50)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zielscheibe",
+      "slug": "zielscheibe",
+      "titel": "Zielscheibe",
+      "entwurf": false,
+      "stufe": "1",
+      "tags": [
+        "Befehle",
+        "Farben"
+      ],
+      "erweiterungen": [
+        "<p><img alt=\"zielscheibe_e1\" src=\"RessourcenOinf/05.aufgaben/zielscheibe/zielscheibe_e1.png\" title=\"zielscheibe_e1\" /></p>\n<p>Verwenden Sie eine Schleife, um die Punkte zu zeichnen und dabei den Radius zu variieren.</p>",
+        "<p>Lassen Sie die Farbe der Punkte zufällig wählen.</p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zielscheibe/zielscheibe.png",
+      "aufgabe": "<p><img alt=\"zielscheibe\" src=\"RessourcenOinf/05.aufgaben/zielscheibe/zielscheibe.png\" title=\"zielscheibe\" /></p>\n<p>Hinweis: Beginnen Sie mit einem grossen roten Punkt und lassen Sie anschliessend an gleicher Stelle einen kleineren weissen Punkt zeichnen...</p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\n\ncolor(&quot;red&quot;)\ndot(120)\n\ncolor(&quot;white&quot;)\ndot(100)\n\ncolor(&quot;red&quot;)\ndot(80)\n\ncolor(&quot;white&quot;)\ndot(60)\n\ncolor(&quot;red&quot;)\ndot(40)\n\ncolor(&quot;white&quot;)\ndot(20)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zinseszinsrechner",
+      "slug": "zinseszinsrechner",
+      "titel": "Zinseszinsrechner",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Verzweigungen",
+        "Text",
+        "Eingaben"
+      ],
+      "erweiterungen": [
+        "<p>Lassen Sie zusätzlich eingeben:</p>\n<p>Die Kontokosten pro Jahr absolut (d.h. in Franken)</p>",
+        "<p>Die Kontokosten pro Jahr relativ (als Prozentsatz)</p>\n<p>Wird beides angegeben, so wird zuerst der Protzentsatz abgezogen und danach noch der Absolutwert.</p>\n<p>Stellen Sie die Entwicklung zudem auch grafisch dar.</p>\n<p><img alt=\"zinseszinsrechner_e1\" src=\"RessourcenOinf/05.aufgaben/zinseszinsrechner/zinseszinsrechner_e1.png\" title=\"zinseszinsrechner_e1\" /></p>\n<p><img alt=\"zinseszinsrechner_e2\" src=\"RessourcenOinf/05.aufgaben/zinseszinsrechner/zinseszinsrechner_e2.png\" title=\"zinseszinsrechner_e2\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zinseszinsrechner/zinseszinsrechner.png",
+      "aufgabe": "<p>Lassen Sie vom Nutzer das Anfangskapital, den Jahreszinssatz und die Laufzeit in Jahren eingeben. <br />\nGeben Sie dann aus, wie sich das Kapital über die Zeit einwickelt.</p>\n<p><img alt=\"zinseszinsrechner\" src=\"RessourcenOinf/05.aufgaben/zinseszinsrechner/zinseszinsrechner.png\" title=\"zinseszinsrechner\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nprint(&quot;&quot;)\nk = float(input(&quot;Anfangskapital:     &quot;))\np = float(input(&quot;Jahreszinssatz:     &quot;))\nt = int(input(&quot;Laufzeit in Jahren: &quot;))\n\n\nfor i in range(1,t+1):\n  k = k*(1+p/100)\n  print(&quot;Kapital nach &quot;+str(i)+&quot; J.: &quot;+str(round(k,2)))\n\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    },
+    {
+      "id": "aufgabe-zufallsreihenfolge",
+      "slug": "zufallsreihenfolge",
+      "titel": "Zufallsreihenfolge",
+      "entwurf": false,
+      "stufe": "2",
+      "tags": [
+        "Schleifen",
+        "Listen"
+      ],
+      "erweiterungen": [
+        "<p>Lassen Sie ebenfalls in zufälliger Reihenfolge auch an den Orten (0,100), (10,100), (20,100), ..., (100,100) jeweils einen Punkt zeichnen.</p>",
+        "<p>Verbinden Sie die Punkte in dieser Reihenfolge (erster Punkt unten mit erstem Punkt oben, zweiter Punkt unten mit zweitem Punkt oben, ...)</p>",
+        "<p>Falls es zueinander parallele Linien gibt, so lassen Sie diese rot zeichnen.</p>\n<p><img alt=\"zufallsreihenfolge_e2\" src=\"RessourcenOinf/05.aufgaben/zufallsreihenfolge/zufallsreihenfolge_e2.png\" title=\"zufallsreihenfolge_e2\" /></p>\n<p><img alt=\"zufallsreihenfolge_e3\" src=\"RessourcenOinf/05.aufgaben/zufallsreihenfolge/zufallsreihenfolge_e3.png\" title=\"zufallsreihenfolge_e3\" /></p>"
+      ],
+      "bild": "RessourcenOinf/05.aufgaben/zufallsreihenfolge/zufallsreihenfolge.png",
+      "aufgabe": "<p>Lassen Sie in zufälliger Reihenfolge an den Orten (0,0), (10,0), (20,0), ..., (100,0) jeweils einen Punkt zeichnen.<br />\nVorgehen\n1. Füllen Sie eine Liste mit den x-Koordinaten dieser Punkte (aufsteigend).\n2. Lassen Sie diese Liste in zufällige Reihenfolge setzen (verwenden Sie <code>shuffle(liste)</code> aus dem random-Modul).\n3. Zeichen Sie die Punkte in der neuen Reihenfolge (gehen Sie dazu die durchmischte Liste durch).</p>\n<p><img alt=\"zufallsreihenfolge\" src=\"RessourcenOinf/05.aufgaben/zufallsreihenfolge/zufallsreihenfolge.png\" title=\"zufallsreihenfolge\" /></p>",
+      "loesungen": [
+        {
+          "titel": "Musterlösung",
+          "inhalt": "<pre><code class=\"language-python\">\nfrom turtle import *\nfrom random import shuffle\n\nlisteUnten = []\nfor i in range(11):\n  listeUnten.append(i*10)\n\nshuffle(listeUnten)\n\npenup()\nhideturtle()\nfor i in range(11):\n  goto(listeUnten[i],0)\n  dot(10)\n\n</code></pre>"
+        }
+      ],
+      "pruefbar": false
+    }
+  ]
+}

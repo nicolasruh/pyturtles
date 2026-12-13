@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turtle · RUN</title>
+  <link rel="stylesheet" href="kurs.css?v=7">
+  <link rel="stylesheet" href="turtle/assets/designs.css?v=5">
+</head>
+<body class="detailseite">
+<main class="seite">
+  <nav class="navigation" id="navigation" aria-label="Navigation"></nav>
+  <header class="kopf">
+    <p class="eyebrow" id="einheitArt"></p>
+    <h1 id="einheitTitel">Turtle · RUN</h1>
+    <p id="einheitText"></p>
+    <div class="tags" id="einheitTags"></div>
+    <p class="design-status" id="designStatus" role="status" aria-live="polite"></p>
+  </header>
+
+  <p class="ladefehler" id="ladefehler" role="alert" hidden></p>
+
+  <section class="infobereich" id="infobereich" aria-label="Informationen"></section>
+
+  <section class="editorbereich" aria-labelledby="editorTitel">
+    <h2 id="editorTitel" class="visuell-versteckt">Editor</h2>
+    <iframe class="editor" id="editor" title="Turtle-Editor" allowfullscreen></iframe>
+  </section>
+</main>
+<script src="turtle/assets/run-fortschritt.js"></script>
+<script src="turtle/vendor/codemirror.js"></script>
+<script src="turtle/vendor/python.js"></script>
+<script src="kurs-design.js"></script>
+<script src="demo-empfehlungen.js?v=4"></script>
+<script src="einheit.js?v=6"></script>
+</body>
+</html>

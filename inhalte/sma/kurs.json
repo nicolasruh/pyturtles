@@ -1,0 +1,4245 @@
+{
+ "format": 1,
+ "titel": "Programmieren mit der Turtle",
+ "untertitel": "Python mit der Turtle: vom ersten Strich bis zum eigenen Spiel, in 10 bis 12 Doppelstunden. Ihre Programme und Ihr Fortschritt bleiben nur in diesem Browser.",
+ "reihen": [
+  {
+   "id": "zeichnen",
+   "titel": "1 · Zeichnen",
+   "untertitel": "Befehle, Koordinaten, Kreise, Farben (1 Doppelstunde)",
+   "aufgaben": [
+    {
+     "id": "erste-striche",
+     "titel": "Erste Striche",
+     "abschnitt": "Einstieg",
+     "art": "ausprobieren",
+     "konzepte": [
+      "befehle",
+      "farben"
+     ],
+     "text": "Willkommen bei der Turtle! Links steht ein fertiges Programm. Drücken Sie «Start» und schauen Sie zu.\n\nVerändern Sie dann Zahlen und Befehle und starten Sie neu:\n- `right(90)` statt `right(45)`\n- `left` statt `right`\n- `color(\"blue\")` statt `color(\"red\")`, `pensize(10)` statt `pensize(4)`\n\nKaputt machen können Sie nichts: «Zurück zum Startcode» holt das Programm wieder.",
+     "startcode": "from turtle import *\n\ncolor(\"red\")\npensize(4)\n\nforward(100)\nback(100)\nright(45)\nforward(100)\nback(100)\nright(45)\nforward(100)\nback(100)\nright(45)\nforward(100)\nback(100)\n"
+    },
+    {
+     "id": "stern-acht",
+     "titel": "Stern mit 8 Strahlen",
+     "art": "nachbauen",
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Ergänzen Sie das Programm zu einem ganzen Stern mit 8 gleich langen Strahlen (je 100).\n\nNach «Start» vergleicht das Tool Ihre Zeichnung mit dem Zielbild. «Zielbild als Vorlage einblenden» (über dem Feld) zeigt, wohin die Linien sollen.",
+     "hinweise": [
+      "Bis jetzt sind es 4 Strahlen. Es fehlen noch 4 gleiche Blöcke aus `right`, `forward` und `back`."
+     ],
+     "startcode": "from turtle import *\n\ncolor(\"red\")\npensize(4)\n\nforward(100)\nback(100)\nright(45)\nforward(100)\nback(100)\nright(45)\nforward(100)\nback(100)\nright(45)\nforward(100)\nback(100)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [0, 0],
+         [70.7, -70.7],
+         [0, 0],
+         [0, -100],
+         [0, 0],
+         [-70.7, -70.7],
+         [0, 0],
+         [-100, 0],
+         [0, 0],
+         [-70.7, 70.7],
+         [0, 0],
+         [0, 100],
+         [0, 0],
+         [70.7, 70.7],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "welche-figur",
+     "titel": "Welche Figur?",
+     "art": "vorhersagen",
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Lesen Sie das Programm, ohne es zu starten. Was wird die Turtle zeichnen? Wählen Sie unten bei «Vorher» eine Antwort; erst dann geht «Start».\n\nDanach: Ergänzen Sie eine Zeile, sodass ein geschlossenes Rechteck entsteht (wird nicht geprüft).",
+     "startcode": "from turtle import *\n\nforward(100)\nleft(90)\nforward(50)\nleft(90)\nforward(100)\n",
+     "vorher": {
+      "text": "Was zeichnet dieses Programm? (Die Turtle startet in der Mitte und schaut nach rechts.)",
+      "antworten": [
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [100, 0],
+            [100, 50],
+            [0, 50],
+            [0, 0]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [100, 0],
+            [0, 0],
+            [0, 50],
+            [100, 50]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [100, 0],
+            [100, 50],
+            [0, 50]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [100, 0],
+            [100, 50]
+           ]
+          }
+         ]
+        }
+       }
+      ],
+      "richtig": "8104f160",
+      "erklaerung": "Die Turtle zeichnet nach rechts, dreht zweimal nach links und zeichnet dabei drei Seiten. Die vierte Seite fehlt, darum ist das Rechteck links offen."
+     }
+    },
+    {
+     "id": "haus-goto",
+     "titel": "Haus mit goto",
+     "abschnitt": "Üben",
+     "art": "nachbauen",
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Zeichnen Sie nur mit `goto` ein Haus: ein Quadrat von (0, 0) bis (100, 100) und darauf ein Dach mit der Spitze bei (50, 150).",
+     "startcode": "from turtle import *\n\ngoto(100, 0)\n",
+     "hinweise": [
+      "Gehen Sie die Ecken der Reihe nach ab: (100, 0), (100, 100), (0, 100), (0, 0) …",
+      "Für das Dach: von (0, 100) zur Spitze und weiter zu (100, 100)."
+     ],
+     "nachher": {
+      "text": "Wie hoch ist das Dach, also wie weit liegt die Spitze über der oberen Kante des Quadrats?",
+      "typ": "zahl",
+      "richtig": "2c4421d1",
+      "erklaerung": "Die obere Kante liegt bei y = 100, die Spitze bei y = 150: 150 − 100 = 50."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 100],
+         [50, 150],
+         [100, 100]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "fehler-finden",
+     "titel": "Drei Fehler",
+     "art": "fehler",
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Das Programm soll eine Linie nach rechts, eine Linie nach oben und dann einen Kreis zeichnen. Es enthält drei Fehler. Finden und korrigieren Sie sie; die Fehlermeldung hilft.",
+     "startcode": "from turtle import *\n\nforward(100\nLeft(90)\nforward 100\ncircle(50)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [97.6, 115.5],
+         [90.5, 129.4],
+         [79.4, 140.5],
+         [65.5, 147.6],
+         [50, 150],
+         [34.5, 147.6],
+         [20.6, 140.5],
+         [9.5, 129.4],
+         [2.4, 115.5],
+         [0, 100],
+         [2.4, 84.5],
+         [9.5, 70.6],
+         [20.6, 59.5],
+         [34.5, 52.4],
+         [50, 50],
+         [65.5, 52.4],
+         [79.4, 59.5],
+         [90.5, 70.6],
+         [97.6, 84.5],
+         [100, 100]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "schneemann",
+     "titel": "Schneemann",
+     "art": "nachbauen",
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Zeichnen Sie einen Schneemann: unten einen Kreis mit Radius 50, der im Startpunkt (0, 0) beginnt, darauf einen Kreis mit Radius 30, der bei (0, 100) beginnt. Dazu zwei Augen: Punkte mit Durchmesser 10 bei (−10, 140) und (10, 140).",
+     "startcode": "from turtle import *\n\npensize(2)\ncircle(50)\npenup()\ngoto(0, 100)\n",
+     "hinweise": [
+      "`circle(r)` zeichnet einen Kreis, der bei der Turtle beginnt. Die Mitte liegt r links von ihr; schaut die Turtle nach rechts, also r oberhalb.",
+      "Zwischen den Kreisen: `penup()`, `goto(…)`, `pendown()`. `dot(10)` zeichnet auch, wenn der Stift oben ist."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [15.5, 2.4],
+         [29.4, 9.5],
+         [40.5, 20.6],
+         [47.6, 34.5],
+         [50, 50],
+         [47.6, 65.5],
+         [40.5, 79.4],
+         [29.4, 90.5],
+         [15.5, 97.6],
+         [0, 100],
+         [-15.5, 97.6],
+         [-29.4, 90.5],
+         [-40.5, 79.4],
+         [-47.6, 65.5],
+         [-50, 50],
+         [-47.6, 34.5],
+         [-40.5, 20.6],
+         [-29.4, 9.5],
+         [-15.5, 2.4],
+         [0, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 100],
+         [10.8, 102],
+         [20.2, 107.8],
+         [26.9, 116.6],
+         [29.9, 127.2],
+         [28.9, 138.2],
+         [23.9, 148.1],
+         [15.8, 155.5],
+         [5.5, 159.5],
+         [-5.5, 159.5],
+         [-15.8, 155.5],
+         [-23.9, 148.1],
+         [-28.9, 138.2],
+         [-29.9, 127.2],
+         [-26.9, 116.6],
+         [-20.2, 107.8],
+         [-10.8, 102],
+         [0, 100]
+        ]
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, 140],
+        "groesse": 10
+       },
+       {
+        "art": "punkt",
+        "ort": [10, 140],
+        "groesse": 10
+       }
+      ]
+     }
+    },
+    {
+     "id": "mein-bild",
+     "titel": "Mein erstes Bild",
+     "abschnitt": "Werkstatt",
+     "art": "werkstatt",
+     "konzepte": [
+      "befehle",
+      "farben",
+      "text"
+     ],
+     "text": "Zeichnen Sie ein eigenes Bild mit den Befehlen, die Sie kennen: Linien, `goto`, Kreise, Punkte und Farben. Nehmen Sie sich Zeit und probieren Sie aus. Die Ideenkarten helfen, wenn Sie nicht wissen, was.\n\nZum Schluss: «Programm als Link kopieren» und das Bild teilen, wie es Ihre Lehrperson sagt.",
+     "checkliste": [
+      "Das Bild verwendet mindestens drei verschiedene Befehle (z. B. `goto`, `circle`, `dot`).",
+      "Es hat mindestens zwei Farben.",
+      "Ihre Initialen stehen im Bild, z. B. mit `write(\"AB\")`."
+     ],
+     "ideen": [
+      {
+       "titel": "Ampel",
+       "text": "Ein schwarzes Rechteck, darin drei Punkte: `dot(50, \"red\")`, dann gelb und grün.\n\nEin gefülltes Rechteck: `fillcolor(\"black\")`, `begin_fill()`, die vier Seiten, `end_fill()`."
+      },
+      {
+       "titel": "Haus mit Sonne",
+       "text": "Ein Haus mit `goto`, daneben eine Sonne: ein gelber Punkt und Strahlen mit `forward` und `back`."
+      },
+      {
+       "titel": "Gesicht",
+       "text": "Ein grosser Kreis, zwei Punkte als Augen und ein Halbkreis als Mund: `circle(40, 180)` zeichnet nur einen halben Kreis."
+      },
+      {
+       "titel": "Hut für den Schneemann",
+       "text": "Kopieren Sie Ihr Programm vom Schneemann hierher und setzen Sie ihm einen bunten Hut auf."
+      },
+      {
+       "titel": "Rakete",
+       "text": "Ein schmales Rechteck, ein Dreieck als Spitze, zwei kleine Dreiecke als Flügel und unten orange Punkte als Feuer."
+      }
+     ]
+    },
+    {
+     "id": "nikolaus",
+     "titel": "Haus vom Nikolaus",
+     "abschnitt": "Zusatz",
+     "art": "knobeln",
+     "zusatz": true,
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Zeichnen Sie das «Haus vom Nikolaus»: ein Quadrat von (0, 0) bis (100, 100), beide Diagonalen und ein Dach mit der Spitze bei (50, 150).\n\nKnobelaufgabe: Schaffen Sie es in einem Zug, also nur mit `goto` und ohne `penup()`?",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [0, 100],
+         [100, 100],
+         [0, 0],
+         [0, 100],
+         [50, 150],
+         [100, 100],
+         [100, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "gesicht",
+     "titel": "Smiley",
+     "kontrolle": true,
+     "zusatz": true,
+     "konzepte": [
+      "befehle"
+     ],
+     "text": "Zeichnen Sie einen Smiley: einen Kreis mit Radius 100 und Mitte (0, 0), zwei Augen als Punkte mit Durchmesser 20 bei (−35, 30) und (35, 30) und einen lachenden Mund: einen Halbkreis von (−40, −40) nach unten bis (40, −40). `circle(40, 180)` zeichnet einen Halbkreis; in welche Richtung er geht, hängt davon ab, wohin die Turtle schaut.",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -100],
+         [22.3, -97.5],
+         [43.4, -90.1],
+         [62.3, -78.2],
+         [78.2, -62.3],
+         [90.1, -43.4],
+         [97.5, -22.3],
+         [100, 0],
+         [97.5, 22.3],
+         [90.1, 43.4],
+         [78.2, 62.3],
+         [62.3, 78.2],
+         [43.4, 90.1],
+         [22.3, 97.5],
+         [0, 100],
+         [-22.3, 97.5],
+         [-43.4, 90.1],
+         [-62.3, 78.2],
+         [-78.2, 62.3],
+         [-90.1, 43.4],
+         [-97.5, 22.3],
+         [-100, 0],
+         [-97.5, -22.3],
+         [-90.1, -43.4],
+         [-78.2, -62.3],
+         [-62.3, -78.2],
+         [-43.4, -90.1],
+         [-22.3, -97.5],
+         [0, -100]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, -40],
+         [-37.6, -53.7],
+         [-30.6, -65.7],
+         [-20, -74.6],
+         [-6.9, -79.4],
+         [6.9, -79.4],
+         [20, -74.6],
+         [30.6, -65.7],
+         [37.6, -53.7],
+         [40, -40]
+        ]
+       },
+       {
+        "art": "punkt",
+        "ort": [-35, 30],
+        "groesse": 20
+       },
+       {
+        "art": "punkt",
+        "ort": [35, 30],
+        "groesse": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "wiederholen",
+   "titel": "2 · Wiederholen",
+   "untertitel": "for-Schleife, Einrückung, Vielecke (1 Doppelstunde)",
+   "aufgaben": [
+    {
+     "id": "sterne-schleife",
+     "titel": "Sterne aus einer Schleife",
+     "abschnitt": "Einstieg",
+     "art": "ausprobieren",
+     "konzepte": [
+      "schleifen"
+     ],
+     "text": "Eine Schleife wiederholt die eingerückten Zeilen: `range(5)` heisst fünfmal. Drücken Sie «Start».\n\nÄndern Sie dann die Zahlen 5, 150 und 144:\n- Finden Sie einen Stern mit 7 Zacken?\n- Was passiert mit `right(72)`?\n- Was passiert, wenn `right(144)` nicht mehr eingerückt ist?",
+     "startcode": "from turtle import *\n\npensize(3)\nfor i in range(5):\n    forward(150)\n    right(144)\n"
+    },
+    {
+     "id": "sechseck-oder-stern",
+     "titel": "Sechseck oder Stern?",
+     "art": "vorhersagen",
+     "konzepte": [
+      "schleifen"
+     ],
+     "text": "Lesen Sie das Programm. Was zeichnet es? Wählen Sie unten bei «Vorher» eine Antwort; erst dann geht «Start».\n\nDanach: Machen Sie daraus ein Achteck (wird nicht geprüft).",
+     "startcode": "from turtle import *\n\nfor i in range(6):\n    forward(80)\n    left(60)\n",
+     "vorher": {
+      "text": "Was zeichnet dieses Programm?",
+      "antworten": [
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [80, 0],
+            [40, 69.3],
+            [0, 0]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [80, 0],
+            [0, 0],
+            [40, 69.3],
+            [0, 0],
+            [-40, 69.3],
+            [0, 0],
+            [-80, 0],
+            [0, 0],
+            [-40, -69.3],
+            [0, 0],
+            [40, -69.3],
+            [0, 0]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [80, 0],
+            [120, 69.3],
+            [80, 138.6],
+            [0, 138.6],
+            [-40, 69.3],
+            [0, 0]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [80, 0],
+            [15.3, 47],
+            [40, -29.1],
+            [64.7, 47],
+            [0, 0],
+            [80, 0]
+           ]
+          }
+         ]
+        }
+       }
+      ],
+      "richtig": "c79416d9",
+      "erklaerung": "Sechsmal vorwärts und 60° nach links: zusammen 6 · 60 = 360°, eine ganze Drehung. So entstehen 6 gleiche Seiten, ein Sechseck."
+     }
+    },
+    {
+     "id": "drei-vielecke",
+     "titel": "Drei Vielecke",
+     "abschnitt": "Üben",
+     "art": "nachbauen",
+     "konzepte": [
+      "schleifen"
+     ],
+     "text": "Zeichnen Sie mit je einer Schleife drei Vielecke mit Seitenlänge 50, alle mit Drehung nach links: ein Dreieck ab (−200, 0), ein Sechseck ab (−60, 0) und ein Achteck ab (100, 0).\n\nZwischen den Figuren springt die Turtle ohne Spur: `penup()`, `goto(…)`, `pendown()`.",
+     "startcode": "from turtle import *\n\npenup()\ngoto(-200, 0)\npendown()\nfor i in range(3):\n    forward(50)\n    left(120)\n",
+     "hinweise": [
+      "Bei n Ecken dreht die Turtle jedes Mal um 360 : n Grad.",
+      "Den Winkel muss man nicht ausrechnen: `left(360 / 8)`."
+     ],
+     "nachher": {
+      "text": "Um wie viel Grad dreht sich die Turtle bei einem 12-Eck an jeder Ecke?",
+      "typ": "zahl",
+      "richtig": "fab2b441",
+      "erklaerung": "360 : 12 = 30. Bei jedem Vieleck dreht sich die Turtle zusammen einmal ganz herum."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-200, 0],
+         [-150, 0],
+         [-175, 43.3],
+         [-200, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-60, 0],
+         [-10, 0],
+         [15, 43.3],
+         [-10, 86.6],
+         [-60, 86.6],
+         [-85, 43.3],
+         [-60, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [100, 0],
+         [150, 0],
+         [185.4, 35.4],
+         [185.4, 85.4],
+         [150, 120.7],
+         [100, 120.7],
+         [64.6, 85.4],
+         [64.6, 35.4],
+         [100, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "sonne-ordnen",
+     "titel": "Die Sonne (Zeilen ordnen)",
+     "art": "ordnen",
+     "konzepte": [
+      "schleifen",
+      "farben"
+     ],
+     "text": "Alle Zeilen für die Sonne sind schon da, aber durcheinander und ohne Einrückung. Bringen Sie sie in die richtige Reihenfolge und rücken Sie ein, was wiederholt wird.\n\nDie Sonne: 18 Strahlen der Länge 80, die alle in (0, 0) beginnen, gleichmässig verteilt, und zuletzt in der Mitte ein oranger Punkt mit Durchmesser 40.\n\nTipp: Tab rückt eine Zeile ein, Shift + Tab wieder aus. Die feinen Striche im Editor zeigen die Einrückung.",
+     "startcode": "from turtle import *\n\nback(80)\ndot(40, \"orange\")\nfor i in range(18):\nright(20)\nforward(80)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [80, 0],
+         [0, 0],
+         [75.2, -27.4],
+         [0, 0],
+         [61.3, -51.4],
+         [0, 0],
+         [40, -69.3],
+         [0, 0],
+         [13.9, -78.8],
+         [0, 0],
+         [-13.9, -78.8],
+         [0, 0],
+         [-40, -69.3],
+         [0, 0],
+         [-61.3, -51.4],
+         [0, 0],
+         [-75.2, -27.4],
+         [0, 0],
+         [-80, 0],
+         [0, 0],
+         [-75.2, 27.4],
+         [0, 0],
+         [-61.3, 51.4],
+         [0, 0],
+         [-40, 69.3],
+         [0, 0],
+         [-13.9, 78.8],
+         [0, 0],
+         [13.9, 78.8],
+         [0, 0],
+         [40, 69.3],
+         [0, 0],
+         [61.3, 51.4],
+         [0, 0],
+         [75.2, 27.4],
+         [0, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, 0],
+        "groesse": 40,
+        "farbe": "#ffa500"
+       }
+      ]
+     }
+    },
+    {
+     "id": "einrueckung",
+     "titel": "Eine Zeile zu wenig",
+     "art": "fehler",
+     "konzepte": [
+      "schleifen"
+     ],
+     "text": "Das Programm soll ein Quadrat zeichnen, zeichnet aber nur eine Linie. Warum? Korrigieren Sie es.",
+     "startcode": "from turtle import *\n\nfor i in range(4):\n    forward(100)\nleft(90)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "es-schneit",
+     "titel": "Es schneit",
+     "art": "ausprobieren",
+     "konzepte": [
+      "schleifen",
+      "animation"
+     ],
+     "text": "Die Turtle kann auch selbst die Figur sein: Mit `shape(\"circle\")` wird sie zur Schneeflocke, und eine Schleife lässt sie fallen. Drücken Sie «Start» und stellen Sie das Tempo um.\n\nProbieren Sie dann:\n- Die Flocke fällt schräg (`setheading(250)`).\n- Sie fällt in kleineren Schritten (`forward(5)` und `range(80)`).\n- Drei Flocken fallen nacheinander an verschiedenen Orten: Kopieren Sie die Zeilen ab `goto` und ändern Sie den Ort.",
+     "startcode": "from turtle import *\n\nbgcolor(\"navy\")\nshape(\"circle\")\ncolor(\"white\")\npenup()\ngoto(0, 200)\nsetheading(270)\nfor i in range(40):\n    forward(10)\n"
+    },
+    {
+     "id": "rosette",
+     "titel": "Rosette",
+     "abschnitt": "Werkstatt",
+     "art": "werkstatt",
+     "konzepte": [
+      "schleifen",
+      "farben"
+     ],
+     "text": "Drehen Sie ein Vieleck mehrmals um den Startpunkt und erfinden Sie Ihr eigenes Muster. Die innere Schleife zeichnet das Vieleck, die äussere wiederholt es mit einer Drehung dazwischen.\n\nIm Moment zeichnet das Programm nur ein Quadrat. Ändern Sie `range(1)` und probieren Sie aus.",
+     "startcode": "from turtle import *\n\nspeed(0)\nfor k in range(1):\n    for i in range(4):\n        forward(100)\n        left(90)\n    right(30)\n",
+     "checkliste": [
+      "Das Muster verwendet eine Schleife in einer Schleife.",
+      "Es hat mindestens zwei Farben.",
+      "Sie können erklären, wie das Muster entsteht."
+     ],
+     "ideen": [
+      {
+       "titel": "Mehr Drehungen",
+       "text": "12 Quadrate mit `right(30)`, oder 36 mit `right(10)`. Was passiert mit `right(25)`?"
+      },
+      {
+       "titel": "Bunt",
+       "text": "Vor jedem Vieleck eine zufällige Farbe:\n\n```\nfrom random import *\n```\n\nund in der äusseren Schleife `color(random(), random(), random())`."
+      },
+      {
+       "titel": "Vieleck im Vieleck",
+       "text": "Zeichnen Sie in der äusseren Schleife zwei Vielecke nacheinander, ein grosses und ein kleines, vielleicht in zwei Farben."
+      },
+      {
+       "titel": "Kreise statt Vielecke",
+       "text": "`circle(60)` und danach `right(20)`, 18-mal wiederholt."
+      },
+      {
+       "titel": "Rosette als Schneeflocke",
+       "text": "Sechs Strahlen mit `forward(80)` und `back(80)`, und am Ende jedes Strahls ein kleiner Stern. Hintergrund: `bgcolor(\"navy\")`, Farbe weiss."
+      }
+     ]
+    },
+    {
+     "id": "stern-neun",
+     "titel": "Stern mit 9 Zacken",
+     "abschnitt": "Zusatz",
+     "art": "knobeln",
+     "zusatz": true,
+     "konzepte": [
+      "schleifen"
+     ],
+     "text": "Zeichnen Sie einen spitzen Stern mit 9 Zacken aus 9 Linien der Länge 200, ohne den Stift abzusetzen. Die Turtle dreht nach jeder Linie nach rechts und dreht sich dabei insgesamt viermal ganz herum.\n\nKnobelaufgabe: Ihr Programm hat nach `from turtle import *` höchstens 3 Zeilen (wird nicht geprüft).",
+     "hinweise": [
+      "Beim fünfzackigen Stern mit `right(144)` dreht sich die Turtle zweimal ganz herum: 5 · 144 = 720 = 2 · 360.",
+      "Viermal ganz herum sind 4 · 360°, verteilt auf 9 Drehungen."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [200, 0],
+         [12.1, -68.4],
+         [165.3, 60.2],
+         [65.3, -113.1],
+         [100, 83.9],
+         [134.7, -113.1],
+         [34.7, 60.2],
+         [187.9, -68.4],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "sechseck",
+     "titel": "Sechseck",
+     "kontrolle": true,
+     "zusatz": true,
+     "konzepte": [
+      "schleifen"
+     ],
+     "text": "Zeichnen Sie mit einer Schleife ein Sechseck mit Seitenlänge 80, Drehung nach links.",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [80, 0],
+         [120, 69.3],
+         [80, 138.6],
+         [0, 138.6],
+         [-40, 69.3],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "befehle",
+   "titel": "3 · Eigene Befehle",
+   "untertitel": "def, Aufrufe, Parameter (1,5 Doppelstunden)",
+   "aufgaben": [
+    {
+     "id": "sternenhimmel",
+     "titel": "Sternenhimmel",
+     "abschnitt": "Einstieg",
+     "art": "ausprobieren",
+     "konzepte": [
+      "funktionen",
+      "zufall"
+     ],
+     "text": "Mit `def` erklären Sie der Turtle einen neuen Befehl: `stern()` zeichnet einen kleinen Stern. Danach lässt er sich aufrufen wie `forward`. Drücken Sie «Start» mehrmals: Die Sterne landen an zufälligen Orten.\n\nProbieren Sie dann:\n- mehr Sterne und grössere Sterne\n- eine Farbe vor dem Aufruf `stern()`\n- Was passiert, wenn Sie den ganzen Befehl `stern()` (alle Zeilen ab `def`) ans Ende verschieben?",
+     "startcode": "from turtle import *\n\nfrom random import *\n\nspeed(0)\npensize(3)\n\ndef stern():\n    for i in range(6):\n        forward(20)\n        back(20)\n        right(60)\n\nfor k in range(5):\n    penup()\n    goto(randint(-200, 200), randint(-200, 200))\n    pendown()\n    stern()\n"
+    },
+    {
+     "id": "wie-oft",
+     "titel": "Wie oft?",
+     "art": "vorhersagen",
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Ein Befehl kann einen anderen aufrufen. Lesen Sie das Programm genau. Beantworten Sie unten die Frage «Vorher»; erst dann geht «Start».",
+     "startcode": "from turtle import *\n\ndef zacke():\n    forward(50)\n    back(50)\n    left(45)\n\ndef stern():\n    for i in range(8):\n        zacke()\n\nstern()\npenup()\ngoto(150, 0)\npendown()\nstern()\n",
+     "vorher": {
+      "text": "Wie oft wird `forward(50)` insgesamt ausgeführt?",
+      "typ": "zahl",
+      "richtig": "ad823ac0",
+      "erklaerung": "`stern()` ruft `zacke()` 8-mal auf, und `stern()` selbst wird zweimal aufgerufen: 2 · 8 = 16. Das Programm zeichnet zwei Sterne."
+     }
+    },
+    {
+     "id": "quadrat-seite",
+     "titel": "Quadrate jeder Grösse",
+     "abschnitt": "Üben",
+     "art": "nachbauen",
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Der Befehl `quadrat(seite)` hat einen Parameter: eine Zahl, die man beim Aufruf mitgibt. Im Moment zeichnet er aber immer ein Quadrat mit Seite 50.\n\nÄndern Sie den Befehl so, dass er die Seite verwendet, und zeichnen Sie damit vom Startpunkt aus fünf Quadrate mit den Seiten 20, 40, 60, 80 und 100. Alle haben die Ecke (0, 0) gemeinsam.",
+     "startcode": "from turtle import *\n\ndef quadrat(seite):\n    for i in range(4):\n        forward(50)\n        left(90)\n\nquadrat(20)\n",
+     "hinweise": [
+      "Im Befehl muss `seite` statt `50` stehen."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [20, 0],
+         [20, 20],
+         [0, 20],
+         [0, 0],
+         [40, 0],
+         [40, 40],
+         [0, 40],
+         [0, 0],
+         [60, 0],
+         [60, 60],
+         [0, 60],
+         [0, 0],
+         [80, 0],
+         [80, 80],
+         [0, 80],
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "reihenfolge",
+     "titel": "Zuerst erklären, dann aufrufen",
+     "art": "fehler",
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Das Programm soll ein Dreieck zeichnen, meldet aber einen Fehler. Warum? Korrigieren Sie es, ohne Zeilen zu löschen.",
+     "startcode": "from turtle import *\n\ndreieck()\n\ndef dreieck():\n    for i in range(3):\n        forward(100)\n        left(120)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [50, 86.6],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "haeuser-ordnen",
+     "titel": "Drei Häuser (Zeilen ordnen)",
+     "art": "ordnen",
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Der Befehl `haus(groesse)` soll ein Quadrat mit der Seite `groesse` zeichnen und darauf ein gleichseitiges Dreieck als Dach. Seine Zeilen sind alle da, aber durcheinander und ohne Einrückung. Ordnen Sie sie und rücken Sie richtig ein. `springe` und die Aufrufe unten stimmen schon.\n\nSo entsteht ein Haus: zuerst das Quadrat (nach links drehend), dann hinauf zur oberen linken Ecke, nach rechts schauen und das Dach als Dreieck.",
+     "startcode": "from turtle import *\n\ndef springe(x, y):\n    penup()\n    goto(x, y)\n    pendown()\n\n# Die Zeilen von haus(groesse) sind durcheinander:\nleft(120)\nfor i in range(4):\nforward(groesse)\nright(90)\ndef haus(groesse):\nleft(90)\nfor i in range(3):\nforward(groesse)\nleft(90)\nforward(groesse)\n\nspringe(-200, 0)\nhaus(40)\nspringe(-100, 0)\nhaus(60)\nspringe(20, 0)\nhaus(80)\n",
+     "hinweise": [
+      "Unter `def haus(groesse):` ist alles eingerückt, was zum Befehl gehört; was eine Schleife wiederholt, noch einmal mehr.",
+      "Nach dem Quadrat steht die Turtle wieder unten links und schaut nach rechts. Für das Dach muss sie zuerst hinauf (`left(90)`, `forward(groesse)`) und wieder nach rechts schauen (`right(90)`)."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-200, 0],
+         [-160, 0],
+         [-160, 40],
+         [-200, 40],
+         [-200, 0],
+         [-200, 40],
+         [-160, 40],
+         [-180, 74.6],
+         [-200, 40]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-100, 0],
+         [-40, 0],
+         [-40, 60],
+         [-100, 60],
+         [-100, 0],
+         [-100, 60],
+         [-40, 60],
+         [-70, 112],
+         [-100, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [20, 0],
+         [100, 0],
+         [100, 80],
+         [20, 80],
+         [20, 0],
+         [20, 80],
+         [100, 80],
+         [60, 149.3],
+         [20, 80]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "vieleck",
+     "titel": "vieleck(n, seite)",
+     "art": "nachbauen",
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Schreiben Sie einen Befehl `vieleck(n, seite)`, der ein Vieleck mit n Ecken zeichnet (Drehung nach links). Zeichnen Sie damit vom Startpunkt aus ein Dreieck, ein Viereck, ein Fünfeck und ein Sechseck, alle mit Seitenlänge 100.",
+     "hinweise": [
+      "Zwei Parameter: `def vieleck(n, seite):`",
+      "Aufruf: `vieleck(3, 100)`"
+     ],
+     "nachher": {
+      "text": "Sie rufen Ihren Befehl mit `vieleck(10, 30)` auf. Was zeichnet die Turtle?",
+      "antworten": [
+       "ein Zehneck mit Seitenlänge 30",
+       "ein Dreissigeck mit Seitenlänge 10",
+       "zehn Dreiecke"
+      ],
+      "richtig": "eba16774",
+      "erklaerung": "Die Werte kommen in der Reihenfolge der Parameter an: `n` wird 10 und `seite` wird 30."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [50, 86.6],
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0],
+         [100, 0],
+         [130.9, 95.1],
+         [50, 153.9],
+         [-30.9, 95.1],
+         [0, 0],
+         [100, 0],
+         [150, 86.6],
+         [100, 173.2],
+         [0, 173.2],
+         [-50, 86.6],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "blume-dreiecke",
+     "titel": "Blume aus Dreiecken",
+     "art": "nachbauen",
+     "konzepte": [
+      "funktionen",
+      "zufall"
+     ],
+     "text": "Schreiben Sie einen Befehl `dreieck(seite)` für ein gleichseitiges Dreieck (Drehung nach links). Zeichnen Sie damit eine Blume: 12 Dreiecke mit Seitenlänge 120, alle im Startpunkt; nach jedem Dreieck dreht die Turtle um 30° nach rechts. Jedes Dreieck bekommt eine zufällige Farbe; geprüft werden nur die Linien.",
+     "startcode": "from turtle import *\nfrom random import *\n\npensize(4)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [120, 0],
+         [60, 103.9],
+         [0, 0],
+         [103.9, -60],
+         [103.9, 60],
+         [0, 0],
+         [60, -103.9],
+         [120, 0],
+         [0, 0],
+         [0, -120],
+         [103.9, -60],
+         [0, 0],
+         [-60, -103.9],
+         [60, -103.9],
+         [0, 0],
+         [-103.9, -60],
+         [0, -120],
+         [0, 0],
+         [-120, 0],
+         [-60, -103.9],
+         [0, 0],
+         [-103.9, 60],
+         [-103.9, -60],
+         [0, 0],
+         [-60, 103.9],
+         [-120, 0],
+         [0, 0],
+         [0, 120],
+         [-103.9, 60],
+         [0, 0],
+         [60, 103.9],
+         [-60, 103.9],
+         [0, 0],
+         [103.9, 60],
+         [0, 120],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "schneeflocke-faellt",
+     "titel": "Die Schneeflocke fällt",
+     "art": "nachbauen",
+     "konzepte": [
+      "funktionen",
+      "animation"
+     ],
+     "text": "Jetzt fällt eine gezeichnete Schneeflocke. Die Animation ist schon da: In jedem Durchlauf löscht `clear()` das alte Bild, die Turtle springt etwas tiefer, zeichnet die Flocke neu, und `update()` zeigt das neue Bild.\n\nEs fehlt nur der Befehl `schneeflocke()`: 6 Strahlen der Länge 20, die alle in der Mitte beginnen, gleichmässig verteilt. Ersetzen Sie `pass` (heisst «nichts tun») durch Ihre Zeilen. Geprüft wird die Flocke, die am Schluss unten liegt.",
+     "startcode": "from turtle import *\n\ntracer(0)\nhideturtle()\n\ndef schneeflocke():\n    pass   # hier Ihre Schneeflocke\n\nfor y in range(200, -200, -4):\n    clear()\n    penup()\n    goto(0, y)\n    pendown()\n    schneeflocke()\n    update()\n",
+     "hinweise": [
+      "Ein Strahl: `forward(20)` und `back(20)`. Danach dreht die Turtle um 360 : 6 Grad.",
+      "Alle Zeilen der Schneeflocke stehen eingerückt unter `def schneeflocke():`, die Schleife darin noch einmal eingerückt."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -196],
+         [20, -196],
+         [0, -196],
+         [10, -178.7],
+         [0, -196],
+         [-10, -178.7],
+         [0, -196],
+         [-20, -196],
+         [0, -196],
+         [-10, -213.3],
+         [0, -196],
+         [10, -213.3],
+         [0, -196]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "garten",
+     "titel": "Mein Garten, meine Stadt",
+     "abschnitt": "Werkstatt",
+     "art": "werkstatt",
+     "konzepte": [
+      "funktionen",
+      "zufall"
+     ],
+     "text": "Bauen Sie aus eigenen Befehlen ein Bild: einen Garten mit Blumen, eine Stadt mit Häusern, einen Wald oder einen Winterhimmel. Jeder Gegenstand ist ein eigener Befehl mit Parametern, z. B. `blume(x, y, groesse)`.",
+     "startcode": "from turtle import *\n\nspeed(0)\n\ndef springe(x, y):\n    penup()\n    goto(x, y)\n    pendown()\n\n",
+     "checkliste": [
+      "Mindestens zwei eigene Befehle, einer davon mit Parametern.",
+      "Die Befehle werden mehrmals mit verschiedenen Werten aufgerufen.",
+      "Mindestens zwei Farben."
+     ],
+     "ideen": [
+      {
+       "titel": "Blume",
+       "text": "Blätter aus Kreisen im Kreis:\n\n```\nfor i in range(6):\n    circle(20)\n    left(60)\n```\n\nIn der Mitte ein gelber Punkt, darunter ein grüner Stiel."
+      },
+      {
+       "titel": "Häuserzeile",
+       "text": "Nehmen Sie `haus(groesse)` aus «Drei Häuser» und geben Sie jedem Haus Fenster mit `dot` und eine Tür."
+      },
+      {
+       "titel": "Baum",
+       "text": "Ein brauner Stamm (schmales Rechteck) und eine Krone aus grünen Punkten: `dot(60, \"green\")`."
+      },
+      {
+       "titel": "Schneefall",
+       "text": "`schneeflocke(x, y, groesse)` an zufälligen Orten:\n\n```\nfrom random import *\n```\n\nund `randint(-200, 200)` für x und y."
+      },
+      {
+       "titel": "Mehrere Flocken fallen",
+       "text": "In der Animation aus «Die Schneeflocke fällt» zeichnen Sie in jedem Durchlauf drei Flocken an verschiedenen x. Mit Wind: Auch x ändert sich mit y."
+      }
+     ]
+    },
+    {
+     "id": "blume-quadrate",
+     "titel": "Blume aus Quadraten",
+     "abschnitt": "Zusatz",
+     "art": "knobeln",
+     "zusatz": true,
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Eine Blume aus 9 «Blättern»: Jedes Blatt ist ein Quadrat mit Seite 100 und darin ein Quadrat mit Seite 40, beide mit der Ecke im Startpunkt. Nach jedem Blatt dreht die Turtle um 40° nach rechts.\n\nKnobelaufgabe: Verwenden Sie einen Befehl `quadrat(seite)` und schreiben Sie das Programm möglichst kurz.",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0],
+         [40, 0],
+         [40, 40],
+         [0, 40],
+         [0, 0],
+         [76.6, -64.3],
+         [140.9, 12.3],
+         [64.3, 76.6],
+         [0, 0],
+         [30.6, -25.7],
+         [56.4, 4.9],
+         [25.7, 30.6],
+         [0, 0],
+         [17.4, -98.5],
+         [115.8, -81.1],
+         [98.5, 17.4],
+         [0, 0],
+         [6.9, -39.4],
+         [46.3, -32.4],
+         [39.4, 6.9],
+         [0, 0],
+         [-50, -86.6],
+         [36.6, -136.6],
+         [86.6, -50],
+         [0, 0],
+         [-20, -34.6],
+         [14.6, -54.6],
+         [34.6, -20],
+         [0, 0],
+         [-94, -34.2],
+         [-59.8, -128.2],
+         [34.2, -94],
+         [0, 0],
+         [-37.6, -13.7],
+         [-23.9, -51.3],
+         [13.7, -37.6],
+         [0, 0],
+         [-94, 34.2],
+         [-128.2, -59.8],
+         [-34.2, -94],
+         [0, 0],
+         [-37.6, 13.7],
+         [-51.3, -23.9],
+         [-13.7, -37.6],
+         [0, 0],
+         [-50, 86.6],
+         [-136.6, 36.6],
+         [-86.6, -50],
+         [0, 0],
+         [-20, 34.6],
+         [-54.6, 14.6],
+         [-34.6, -20],
+         [0, 0],
+         [17.4, 98.5],
+         [-81.1, 115.8],
+         [-98.5, 17.4],
+         [0, 0],
+         [6.9, 39.4],
+         [-32.4, 46.3],
+         [-39.4, 6.9],
+         [0, 0],
+         [76.6, 64.3],
+         [12.3, 140.9],
+         [-64.3, 76.6],
+         [0, 0],
+         [30.6, 25.7],
+         [4.9, 56.4],
+         [-25.7, 30.6],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "stufen",
+     "titel": "Stufen",
+     "kontrolle": true,
+     "zusatz": true,
+     "konzepte": [
+      "funktionen"
+     ],
+     "text": "Schreiben Sie einen Befehl `stufe(groesse)`, der eine Stufe zeichnet: `groesse` nach oben, dann `groesse` nach rechts. Zeichnen Sie damit ab dem Startpunkt drei Stufen der Grösse 20 und danach zwei der Grösse 40.",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [0, 20],
+         [20, 20],
+         [20, 40],
+         [40, 40],
+         [40, 60],
+         [60, 60],
+         [60, 100],
+         [100, 100],
+         [100, 140],
+         [140, 140]
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "veraenderung",
+   "titel": "4 · Veränderung",
+   "untertitel": "Variablen verändern, Schleifenvariable, range (1,5 Doppelstunden)",
+   "aufgaben": [
+    {
+     "id": "schnecke",
+     "titel": "Schnecke",
+     "abschnitt": "Einstieg",
+     "art": "ausprobieren",
+     "konzepte": [
+      "variablen"
+     ],
+     "text": "Hier verändert sich eine Variable bei jedem Durchlauf: `l = l + 3` macht `l` um 3 grösser. Drücken Sie «Start».\n\nEntfernen Sie dann das `#` vor `print(l)`: In der Ausgabe sehen Sie, welche Werte `l` nacheinander hat. Probieren Sie andere Zahlen statt 10, 3 und 33.5.",
+     "startcode": "from turtle import *\n\nspeed(0)\npensize(2)\nl = 10\nfor i in range(50):\n    #print(l)\n    forward(l)\n    back(l)\n    l = l + 3\n    right(360 / 33.5)\n"
+    },
+    {
+     "id": "werte-verfolgen",
+     "titel": "Werte verfolgen",
+     "art": "vorhersagen",
+     "konzepte": [
+      "variablen"
+     ],
+     "text": "Verfolgen Sie, welche Werte `l` nacheinander hat. Beantworten Sie unten die Frage «Vorher»; erst dann geht «Start».\n\nÄndern Sie das Programm danach so: 6 Seiten, die erste ist 30 lang, jede weitere 30 länger. Diese Zeichnung wird geprüft.",
+     "startcode": "from turtle import *\n\nl = 20\nfor i in range(4):\n    forward(l)\n    left(90)\n    l = l + 20\n",
+     "vorher": {
+      "text": "Wie lang ist die letzte (vierte) Linie?",
+      "typ": "zahl",
+      "richtig": "93e0829a",
+      "erklaerung": "`l` hat nacheinander die Werte 20, 40, 60 und 80. Erst nach dem Zeichnen wird `l` grösser."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [30, 0],
+         [30, 60],
+         [-60, 60],
+         [-60, -60],
+         [90, -60],
+         [90, 120]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "spirale",
+     "titel": "Eckige Spirale",
+     "abschnitt": "Üben",
+     "art": "nachbauen",
+     "konzepte": [
+      "variablen"
+     ],
+     "text": "Zeichnen Sie eine eckige Spirale: Die erste Linie ist 10 lang, jede weitere 10 länger, nach jeder Linie `left(90)`. Insgesamt 30 Linien.",
+     "startcode": "from turtle import *\n\nlaenge = 10\nfor i in range(30):\n    forward(laenge)\n    left(90)\n",
+     "hinweise": [
+      "Die Variable muss in der Schleife wachsen: `laenge = laenge + 10`."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [10, 0],
+         [10, 20],
+         [-20, 20],
+         [-20, -20],
+         [30, -20],
+         [30, 40],
+         [-40, 40],
+         [-40, -40],
+         [50, -40],
+         [50, 60],
+         [-60, 60],
+         [-60, -60],
+         [70, -60],
+         [70, 80],
+         [-80, 80],
+         [-80, -80],
+         [90, -80],
+         [90, 100],
+         [-100, 100],
+         [-100, -100],
+         [110, -100],
+         [110, 120],
+         [-120, 120],
+         [-120, -120],
+         [130, -120],
+         [130, 140],
+         [-140, 140],
+         [-140, -140],
+         [150, -140],
+         [150, 160]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "spirale-fehler",
+     "titel": "Die Spirale wächst nicht",
+     "art": "fehler",
+     "konzepte": [
+      "variablen"
+     ],
+     "text": "Das Programm soll dieselbe Spirale zeichnen wie in der letzten Aufgabe (erste Linie 10, jede weitere 10 länger, 30 Linien), zeichnet aber nur ein kleines Quadrat. Finden Sie den Fehler. Sie müssen nichts neu schreiben, nur eine Zeile verschieben.",
+     "startcode": "from turtle import *\n\nfor i in range(30):\n    laenge = 10\n    forward(laenge)\n    left(90)\n    laenge = laenge + 10\n",
+     "hinweise": [
+      "Gehen Sie die Schleife zweimal von Hand durch: Welchen Wert hat `laenge` beim zweiten `forward`?"
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [10, 0],
+         [10, 20],
+         [-20, 20],
+         [-20, -20],
+         [30, -20],
+         [30, 40],
+         [-40, 40],
+         [-40, -40],
+         [50, -40],
+         [50, 60],
+         [-60, 60],
+         [-60, -60],
+         [70, -60],
+         [70, 80],
+         [-80, 80],
+         [-80, -80],
+         [90, -80],
+         [90, 100],
+         [-100, 100],
+         [-100, -100],
+         [110, -100],
+         [110, 120],
+         [-120, 120],
+         [-120, -120],
+         [130, -120],
+         [130, 140],
+         [-140, 140],
+         [-140, -140],
+         [150, -140],
+         [150, 160]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "quadrate-ordnen",
+     "titel": "Wachsende Quadrate (Zeilen ordnen)",
+     "art": "ordnen",
+     "konzepte": [
+      "schleifen",
+      "funktionen"
+     ],
+     "text": "Zeichnen Sie Quadrate mit den Seiten 20, 40, … bis 200, alle ab dem Startpunkt. Die Zeilen sind alle da, aber durcheinander und ohne Einrückung.\n\nHier ist die Schleifenvariable `s` selbst die Seitenlänge: `range(20, 201, 20)` zählt von 20 in Schritten von 20 bis 200 (die 201 selbst ist nicht dabei).",
+     "startcode": "from turtle import *\n\nforward(seite)\nfor s in range(20, 201, 20):\nleft(90)\nquadrat(s)\ndef quadrat(seite):\nfor i in range(4):\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [20, 0],
+         [20, 20],
+         [0, 20],
+         [0, 0],
+         [40, 0],
+         [40, 40],
+         [0, 40],
+         [0, 0],
+         [60, 0],
+         [60, 60],
+         [0, 60],
+         [0, 0],
+         [80, 0],
+         [80, 80],
+         [0, 80],
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0],
+         [120, 0],
+         [120, 120],
+         [0, 120],
+         [0, 0],
+         [140, 0],
+         [140, 140],
+         [0, 140],
+         [0, 0],
+         [160, 0],
+         [160, 160],
+         [0, 160],
+         [0, 0],
+         [180, 0],
+         [180, 180],
+         [0, 180],
+         [0, 0],
+         [200, 0],
+         [200, 200],
+         [0, 200],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "faecher",
+     "titel": "Fächer",
+     "art": "nachbauen",
+     "konzepte": [
+      "variablen"
+     ],
+     "text": "Zeichnen Sie 10 Strahlen ab dem Startpunkt. Der erste ist 50 lang und zeigt nach rechts, jeder weitere ist 10 länger und um 9° weiter nach links gedreht.",
+     "hinweise": [
+      "Eine Variable für die Länge, die nach jedem Strahl wächst. Nach jedem Strahl: `back`, dann drehen."
+     ],
+     "nachher": {
+      "text": "Wie lang ist der letzte (zehnte) Strahl?",
+      "typ": "zahl",
+      "richtig": "78b6654e",
+      "erklaerung": "Der erste Strahl ist 50 lang, danach wird er noch 9-mal um 10 länger: 50 + 9 · 10 = 140."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [50, 0],
+         [0, 0],
+         [59.3, 9.4],
+         [0, 0],
+         [66.6, 21.6],
+         [0, 0],
+         [71.3, 36.3],
+         [0, 0],
+         [72.8, 52.9],
+         [0, 0],
+         [70.7, 70.7],
+         [0, 0],
+         [64.7, 89],
+         [0, 0],
+         [54.5, 106.9],
+         [0, 0],
+         [40.2, 123.6],
+         [0, 0],
+         [21.9, 138.3],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "verlauf",
+     "titel": "Farbverlauf",
+     "art": "nachbauen",
+     "konzepte": [
+      "variablen",
+      "farben"
+     ],
+     "text": "Zeichnen Sie 10 Punkte mit Durchmesser 40 in einer Reihe, je 40 auseinander, der erste bei (−180, 0). Die Farbe geht von Blau nach Rot: Mit der Schleifenvariable i ist sie `color(25 * i, 0, 255 - 25 * i)`.\n\nGeprüft werden die Orte; schauen Sie selbst, ob der Verlauf stimmt.",
+     "startcode": "from turtle import *\n\npenup()\ngoto(-180, 0)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "punkt",
+        "ort": [-180, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [-140, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [-100, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [-60, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [-20, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [20, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [60, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [100, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [140, 0],
+        "groesse": 40
+       },
+       {
+        "art": "punkt",
+        "ort": [180, 0],
+        "groesse": 40
+       }
+      ]
+     }
+    },
+    {
+     "id": "spiralen",
+     "titel": "Spiralen",
+     "abschnitt": "Werkstatt",
+     "art": "werkstatt",
+     "konzepte": [
+      "variablen",
+      "farben"
+     ],
+     "text": "Spiralen entstehen, wenn sich bei jedem Durchlauf etwas verändert: die Länge, der Winkel, die Farbe. Erfinden Sie Ihre eigene Spirale. Das Programm links ist ein Anfang.",
+     "startcode": "from turtle import *\n\nspeed(0)\nlaenge = 5\nfor i in range(100):\n    forward(laenge)\n    left(91)\n    laenge = laenge + 3\n",
+     "checkliste": [
+      "Mindestens eine Variable verändert sich in der Schleife.",
+      "Die Farbe ändert sich während des Zeichnens.",
+      "Sie können erklären, welche Zahl was bewirkt."
+     ],
+     "ideen": [
+      {
+       "titel": "Drehende Spirale",
+       "text": "Probieren Sie `left(89)`, `left(121)` oder `left(144)`. Kleine Änderungen am Winkel verändern alles."
+      },
+      {
+       "titel": "Kreishelix",
+       "text": "36 Kreise `circle(60)`, nach jedem Kreis `right(10)`."
+      },
+      {
+       "titel": "Farbverlauf",
+       "text": "Die Farbe aus der Schleifenvariable berechnen: `color(2 * i, 0, 255 - 2 * i)` geht bei 100 Durchläufen von Blau nach Rot."
+      },
+      {
+       "titel": "Wachsender Stift",
+       "text": "`pensize(1 + i / 10)` in der Schleife: Die Linie wird immer dicker."
+      },
+      {
+       "titel": "Spirale aus Punkten",
+       "text": "Statt Linien: `penup()` und nach jedem Schritt `dot(…)` mit einer Grösse, die mitwächst."
+      }
+     ]
+    },
+    {
+     "id": "farbquadrat",
+     "titel": "Farbquadrat",
+     "abschnitt": "Zusatz",
+     "art": "knobeln",
+     "zusatz": true,
+     "konzepte": [
+      "schleifen",
+      "farben"
+     ],
+     "text": "Eine Schleife in der Schleife: Zeichnen Sie 10 × 10 Punkte mit Durchmesser 18, je 20 auseinander, von (−90, −90) bis (90, 90). Die Farbe hängt von der Spalte i und der Zeile j ab: `color(25 * i, 25 * j, 0)`.",
+     "hinweise": [
+      "`for i in range(10):` und darin eingerückt `for j in range(10):`",
+      "Ort des Punkts: `goto(-90 + 20 * i, -90 + 20 * j)`"
+     ],
+     "nachher": {
+      "text": "Welche Farbe hat der Punkt oben rechts?",
+      "antworten": [
+       "Rot",
+       "Grün",
+       "Gelb",
+       "Schwarz"
+      ],
+      "richtig": "9dca588a",
+      "erklaerung": "Oben rechts ist i = 9 und j = 9: `color(225, 225, 0)`, viel Rot und viel Grün ergibt Gelb."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "punkt",
+        "ort": [-90, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-90, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-70, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-30, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [-10, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [10, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [30, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [50, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [70, 90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, -90],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, -70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, -50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, -30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, -10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, 10],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, 30],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, 50],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, 70],
+        "groesse": 18
+       },
+       {
+        "art": "punkt",
+        "ort": [90, 90],
+        "groesse": 18
+       }
+      ]
+     }
+    },
+    {
+     "id": "dreiecksspirale",
+     "titel": "Dreiecksspirale",
+     "kontrolle": true,
+     "zusatz": true,
+     "konzepte": [
+      "variablen"
+     ],
+     "text": "Zeichnen Sie 30 Linien: Die erste ist 10 lang, jede weitere 8 länger, nach jeder Linie dreht die Turtle um 120° nach links.",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [10, 0],
+         [1, 15.6],
+         [-12, -6.9],
+         [22, -6.9],
+         [1, 29.4],
+         [-24, -13.9],
+         [34, -13.9],
+         [1, 43.3],
+         [-36, -20.8],
+         [46, -20.8],
+         [1, 57.2],
+         [-48, -27.7],
+         [58, -27.7],
+         [1, 71],
+         [-60, -34.6],
+         [70, -34.6],
+         [1, 84.9],
+         [-72, -41.6],
+         [82, -41.6],
+         [1, 98.7],
+         [-84, -48.5],
+         [94, -48.5],
+         [1, 112.6],
+         [-96, -55.4],
+         [106, -55.4],
+         [1, 126.4],
+         [-108, -62.4],
+         [118, -62.4],
+         [1, 140.3],
+         [-120, -69.3]
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "entscheiden",
+   "titel": "5 · Entscheiden und Zufall",
+   "untertitel": "if und else, Vergleiche, Modulo, Zufall (1 Doppelstunde)",
+   "aufgaben": [
+    {
+     "id": "zufallsweg",
+     "titel": "Zufallsweg",
+     "abschnitt": "Einstieg",
+     "art": "ausprobieren",
+     "konzepte": [
+      "zufall",
+      "verzweigungen"
+     ],
+     "text": "Die Turtle läuft ziellos herum: `randint(-90, 90)` liefert jedes Mal eine andere Zahl. Das `if` prüft bei jedem Schritt, ob die Turtle zu weit draussen ist. Starten Sie mehrmals.\n\nProbieren Sie dann:\n- Was passiert ohne die drei Zeilen unter `if`?\n- Statt eines Strichs zeichnet die Turtle bei jedem Schritt einen Punkt: `dot(10)`.\n- Jeder Punkt hat eine zufällige Farbe.",
+     "startcode": "from turtle import *\nfrom random import *\n\nspeed(0)\nfor i in range(300):\n    forward(10)\n    left(randint(-90, 90))\n    if abs(xcor()) > 240 or abs(ycor()) > 240:\n        penup()\n        goto(0, 0)\n        pendown()\n"
+    },
+    {
+     "id": "treppe-lesen",
+     "titel": "Treppe mit if",
+     "art": "vorhersagen",
+     "konzepte": [
+      "verzweigungen",
+      "modulo"
+     ],
+     "text": "Hier entscheidet das Programm bei jedem Durchlauf, ob die Turtle nach rechts oder nach links dreht. `i % 2` ist der Rest beim Teilen durch 2.\n\nLesen Sie das Programm, wählen Sie unten bei «Vorher» eine Antwort; erst dann geht «Start».",
+     "startcode": "from turtle import *\n\npensize(5)\nfor i in range(10):\n    if i % 2 == 0:\n        right(90)\n    else:\n        left(90)\n    forward(30)\n",
+     "vorher": {
+      "text": "Was zeichnet dieses Programm?",
+      "antworten": [
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [0, 30],
+            [30, 30],
+            [30, 60],
+            [60, 60],
+            [60, 90],
+            [90, 90],
+            [90, 120],
+            [120, 120],
+            [120, 150],
+            [150, 150]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [0, -30],
+            [30, -30],
+            [30, -60],
+            [60, -60],
+            [60, -90],
+            [90, -90],
+            [90, -120],
+            [120, -120],
+            [120, -150],
+            [150, -150]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [-21.2, -21.2],
+            [0, -42.4],
+            [-21.2, -63.6],
+            [0, -84.9],
+            [-21.2, -106.1],
+            [0, -127.3],
+            [-21.2, -148.5],
+            [0, -169.7],
+            [-21.2, -190.9],
+            [0, -212.1]
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "bild": {
+         "elemente": [
+          {
+           "art": "linienzug",
+           "punkte": [
+            [0, 0],
+            [0, -30],
+            [-30, -30],
+            [-30, 0],
+            [0, 0]
+           ]
+          }
+         ]
+        }
+       }
+      ],
+      "richtig": "4aeac37d",
+      "erklaerung": "`i % 2` ist abwechselnd 0 und 1. Die Turtle dreht also abwechselnd nach rechts (nach unten) und nach links (wieder nach rechts): eine Treppe nach rechts unten."
+     }
+    },
+    {
+     "id": "treppe-farben",
+     "titel": "Waagrecht und senkrecht",
+     "abschnitt": "Üben",
+     "art": "nachbauen",
+     "konzepte": [
+      "verzweigungen",
+      "farben"
+     ],
+     "text": "Ändern Sie die Treppe so, dass alle waagrechten Striche blau (`\"blue\"`) und alle senkrechten rot (`\"red\"`) sind.",
+     "startcode": "from turtle import *\n\npensize(5)\nfor i in range(10):\n    if i % 2 == 0:\n        right(90)\n    else:\n        left(90)\n    forward(30)\n",
+     "hinweise": [
+      "Die Farbe hängt auch von `i` ab. Sie lässt sich gleich im `if` bzw. `else` setzen."
+     ],
+     "nachher": {
+      "text": "Welche Farbe hat der Strich, den die Turtle bei `i = 7` zeichnet?",
+      "antworten": [
+       "rot",
+       "blau"
+      ],
+      "richtig": "5c783f3b",
+      "erklaerung": "7 % 2 ist 1, also gilt `else`: Die Turtle dreht nach links, zeichnet waagrecht, also blau."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [0, -30]
+        ],
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -30],
+         [30, -30]
+        ],
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [30, -30],
+         [30, -60]
+        ],
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [30, -60],
+         [60, -60]
+        ],
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [60, -60],
+         [60, -90]
+        ],
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [60, -90],
+         [90, -90]
+        ],
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [90, -90],
+         [90, -120]
+        ],
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [90, -120],
+         [120, -120]
+        ],
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, -120],
+         [120, -150]
+        ],
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, -150],
+         [150, -150]
+        ],
+        "farbe": "#0000ff"
+       }
+      ]
+     }
+    },
+    {
+     "id": "gleich",
+     "titel": "= oder ==",
+     "art": "fehler",
+     "konzepte": [
+      "verzweigungen",
+      "modulo"
+     ],
+     "text": "Das Programm soll eine gestrichelte Linie zeichnen: abwechselnd 20 mit Stift unten und 20 mit Stift oben, insgesamt 10 Stücke. Es enthält einen Fehler. Korrigieren Sie ihn.",
+     "startcode": "from turtle import *\n\nfor i in range(10):\n    if i % 2 = 0:\n        pendown()\n    else:\n        penup()\n    forward(20)\n",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [20, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, 0],
+         [60, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, 0],
+         [100, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, 0],
+         [140, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [160, 0],
+         [180, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "strahlen-ordnen",
+     "titel": "Jeder dritte Strahl (Zeilen ordnen)",
+     "art": "ordnen",
+     "konzepte": [
+      "verzweigungen",
+      "modulo"
+     ],
+     "text": "Zeichnen Sie 12 Strahlen ab dem Startpunkt, gleichmässig verteilt (nach jedem Strahl `right(30)`). Jeder dritte Strahl, beginnend mit dem ersten, ist 100 lang, die anderen 50. Die Zeilen sind alle da, aber durcheinander und ohne Einrückung.",
+     "startcode": "from turtle import *\n\nback(50)\nelse:\nforward(100)\nright(30)\nfor i in range(12):\nback(100)\nif i % 3 == 0:\nforward(50)\n",
+     "hinweise": [
+      "`i % 3` hat nacheinander die Werte 0, 1, 2, 0, 1, 2 … Bei 0 ist der Strahl lang.",
+      "`right(30)` gilt für jeden Strahl, steht also nicht im `if` und nicht im `else`."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [0, 0],
+         [43.3, -25],
+         [0, 0],
+         [25, -43.3],
+         [0, 0],
+         [0, -100],
+         [0, 0],
+         [-25, -43.3],
+         [0, 0],
+         [-43.3, -25],
+         [0, 0],
+         [-100, 0],
+         [0, 0],
+         [-43.3, 25],
+         [0, 0],
+         [-25, 43.3],
+         [0, 0],
+         [0, 100],
+         [0, 0],
+         [25, 43.3],
+         [0, 0],
+         [43.3, 25],
+         [0, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "links-rechts",
+     "titel": "Links rot, rechts blau",
+     "art": "nachbauen",
+     "konzepte": [
+      "verzweigungen"
+     ],
+     "text": "Zeichnen Sie 11 Punkte mit Durchmesser 20 bei x = −200, −160, … bis 200 (y = 0). Punkte links der Mitte (x < 0) sind rot, der Punkt in der Mitte schwarz, Punkte rechts blau. Verwenden Sie `\"red\"`, `\"black\"` und `\"blue\"`.",
+     "startcode": "from turtle import *\n\npenup()\nfor i in range(11):\n    x = -200 + 40 * i\n    goto(x, 0)\n    dot(20)\n",
+     "hinweise": [
+      "`if x < 0:` … `elif x == 0:` … `else:`"
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "punkt",
+        "ort": [-200, 0],
+        "groesse": 20,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [-160, 0],
+        "groesse": 20,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [-120, 0],
+        "groesse": 20,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [-80, 0],
+        "groesse": 20,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [-40, 0],
+        "groesse": 20,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, 0],
+        "groesse": 20,
+        "farbe": "#000000"
+       },
+       {
+        "art": "punkt",
+        "ort": [40, 0],
+        "groesse": 20,
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "punkt",
+        "ort": [80, 0],
+        "groesse": 20,
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "punkt",
+        "ort": [120, 0],
+        "groesse": 20,
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "punkt",
+        "ort": [160, 0],
+        "groesse": 20,
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "punkt",
+        "ort": [200, 0],
+        "groesse": 20,
+        "farbe": "#0000ff"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zufallsbilder",
+     "titel": "Zufallsbilder",
+     "abschnitt": "Werkstatt",
+     "art": "werkstatt",
+     "konzepte": [
+      "zufall",
+      "verzweigungen"
+     ],
+     "text": "Zufall macht jedes Bild einzigartig. Erfinden Sie ein Bild, das bei jedem Start anders aussieht. Ein `if` soll mitentscheiden, z. B. über die Farbe, die Grösse oder den Ort.",
+     "startcode": "from turtle import *\n\nfrom random import *\n\nspeed(0)\npenup()\nfor i in range(50):\n    x = randint(-240, 240)\n    y = randint(-240, 240)\n    goto(x, y)\n    dot(10)\n",
+     "checkliste": [
+      "Das Bild sieht bei jedem Start anders aus.",
+      "Ein `if` entscheidet mit.",
+      "Mindestens 50 Dinge werden gezeichnet."
+     ],
+     "ideen": [
+      {
+       "titel": "Oben hell, unten dunkel",
+       "text": "`if y > 0:` eine helle Farbe, sonst eine dunkle."
+      },
+      {
+       "titel": "Konfetti",
+       "text": "Zufällige Farbe mit `color(random(), random(), random())` und zufällige Grösse mit `dot(randint(5, 30))`."
+      },
+      {
+       "titel": "Sternenhimmel",
+       "text": "`bgcolor(\"navy\")`, viele kleine gelbe Punkte und nur selten ein grosser: `if randint(1, 10) == 1:`."
+      },
+      {
+       "titel": "Kreis in der Mitte",
+       "text": "`distance(0, 0)` ist der Abstand zur Mitte. Punkte mit Abstand unter 150 bekommen eine andere Farbe."
+      },
+      {
+       "titel": "Wald",
+       "text": "Bäume an zufälligen Orten. Je weiter oben (grösseres y), desto kleiner: Dann wirkt der Wald tief."
+      },
+      {
+       "titel": "Regen",
+       "text": "Kurze schräge Striche an zufälligen Orten: `goto(x, y)`, `pendown()`, `goto(x - 5, y - 15)`, `penup()`."
+      }
+     ]
+    },
+    {
+     "id": "schachbrett",
+     "titel": "Schachbrett",
+     "abschnitt": "Zusatz",
+     "art": "knobeln",
+     "zusatz": true,
+     "konzepte": [
+      "verzweigungen",
+      "modulo"
+     ],
+     "text": "Zeichnen Sie ein Schachbrett mit 8 × 8 Feldern zu 40 von (−160, −160) bis (160, 160). Ein Feld ist schwarz gefüllt (`\"black\"`), wenn Zeile plus Spalte gerade ist; die anderen bleiben weiss.",
+     "hinweise": [
+      "Zwei Schleifen ineinander: Spalte i und Zeile j.",
+      "Ecke des Felds: (−160 + 40 · i, −160 + 40 · j). Schwarz, wenn `(i + j) % 2 == 0`."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, -160],
+         [-120, -160],
+         [-120, -120],
+         [-160, -120],
+         [-160, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, -120],
+         [-120, -120],
+         [-120, -80],
+         [-160, -80],
+         [-160, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, -80],
+         [-120, -80],
+         [-120, -40],
+         [-160, -40],
+         [-160, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, -40],
+         [-160, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, 0],
+         [-120, 0],
+         [-120, 40],
+         [-160, 40],
+         [-160, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, 40],
+         [-120, 40],
+         [-120, 80],
+         [-160, 80],
+         [-160, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, 80],
+         [-120, 80],
+         [-120, 120],
+         [-160, 120],
+         [-160, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, 120],
+         [-120, 120],
+         [-120, 160],
+         [-160, 160],
+         [-160, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, -160],
+         [-80, -160],
+         [-80, -120],
+         [-120, -120],
+         [-120, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, -120],
+         [-120, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, -80],
+         [-80, -80],
+         [-80, -40],
+         [-120, -40],
+         [-120, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, -40],
+         [-80, -40],
+         [-80, 0],
+         [-120, 0],
+         [-120, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, 0],
+         [-80, 0],
+         [-80, 40],
+         [-120, 40],
+         [-120, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, 40],
+         [-120, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, 80],
+         [-120, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, 120],
+         [-120, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, -160],
+         [-80, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, -120],
+         [-80, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, -80],
+         [-80, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, -40],
+         [-40, -40],
+         [-40, 0],
+         [-80, 0],
+         [-80, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, 0],
+         [-40, 0],
+         [-40, 40],
+         [-80, 40],
+         [-80, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, 40],
+         [-40, 40],
+         [-40, 80],
+         [-80, 80],
+         [-80, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, 80],
+         [-40, 80],
+         [-40, 120],
+         [-80, 120],
+         [-80, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, 120],
+         [-80, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, -160],
+         [-40, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, -120],
+         [-40, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, -80],
+         [-40, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, -40],
+         [0, -40],
+         [0, 0],
+         [-40, 0],
+         [-40, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, 0],
+         [0, 0],
+         [0, 40],
+         [-40, 40],
+         [-40, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, 40],
+         [0, 40],
+         [0, 80],
+         [-40, 80],
+         [-40, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, 80],
+         [0, 80],
+         [0, 120],
+         [-40, 120],
+         [-40, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, 120],
+         [-40, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -160],
+         [40, -160],
+         [40, -120],
+         [0, -120],
+         [0, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -120],
+         [40, -120],
+         [40, -80],
+         [0, -80],
+         [0, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -80],
+         [40, -80],
+         [40, -40],
+         [0, -40],
+         [0, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, -40],
+         [40, -40],
+         [40, 0],
+         [0, 0],
+         [0, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [40, 0],
+         [40, 40],
+         [0, 40],
+         [0, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 40],
+         [40, 40],
+         [40, 80],
+         [0, 80],
+         [0, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 80],
+         [40, 80],
+         [40, 120],
+         [0, 120],
+         [0, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 120],
+         [40, 120],
+         [40, 160],
+         [0, 160],
+         [0, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, -160],
+         [40, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, -120],
+         [40, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, -80],
+         [40, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, -40],
+         [80, -40],
+         [80, 0],
+         [40, 0],
+         [40, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, 0],
+         [80, 0],
+         [80, 40],
+         [40, 40],
+         [40, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, 40],
+         [80, 40],
+         [80, 80],
+         [40, 80],
+         [40, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, 80],
+         [80, 80],
+         [80, 120],
+         [40, 120],
+         [40, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, 120],
+         [40, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, -160],
+         [80, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, -120],
+         [80, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, -80],
+         [80, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, -40],
+         [120, -40],
+         [120, 0],
+         [80, 0],
+         [80, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, 0],
+         [120, 0],
+         [120, 40],
+         [80, 40],
+         [80, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, 40],
+         [120, 40],
+         [120, 80],
+         [80, 80],
+         [80, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, 80],
+         [120, 80],
+         [120, 120],
+         [80, 120],
+         [80, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, 120],
+         [80, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, -160],
+         [160, -160],
+         [160, -120],
+         [120, -120],
+         [120, -160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, -120],
+         [120, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, -80],
+         [160, -80],
+         [160, -40],
+         [120, -40],
+         [120, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, -40],
+         [160, -40],
+         [160, 0],
+         [120, 0],
+         [120, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, 0],
+         [160, 0],
+         [160, 40],
+         [120, 40],
+         [120, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, 40],
+         [120, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, 80],
+         [120, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, 120],
+         [120, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-160, -160],
+         [-120, -160],
+         [-120, -120],
+         [-160, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-160, -80],
+         [-120, -80],
+         [-120, -40],
+         [-160, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-160, 0],
+         [-120, 0],
+         [-120, 40],
+         [-160, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-160, 80],
+         [-120, 80],
+         [-120, 120],
+         [-160, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-120, -120],
+         [-80, -120],
+         [-80, -80],
+         [-120, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-120, -40],
+         [-80, -40],
+         [-80, 0],
+         [-120, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-120, 40],
+         [-80, 40],
+         [-80, 80],
+         [-120, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-120, 120],
+         [-80, 120],
+         [-80, 160],
+         [-120, 160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-80, -160],
+         [-40, -160],
+         [-40, -120],
+         [-80, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-80, -80],
+         [-40, -80],
+         [-40, -40],
+         [-80, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-80, 0],
+         [-40, 0],
+         [-40, 40],
+         [-80, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-80, 80],
+         [-40, 80],
+         [-40, 120],
+         [-80, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-40, -120],
+         [0, -120],
+         [0, -80],
+         [-40, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-40, -40],
+         [0, -40],
+         [0, 0],
+         [-40, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-40, 40],
+         [0, 40],
+         [0, 80],
+         [-40, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [-40, 120],
+         [0, 120],
+         [0, 160],
+         [-40, 160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [0, -160],
+         [40, -160],
+         [40, -120],
+         [0, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [0, -80],
+         [40, -80],
+         [40, -40],
+         [0, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [0, 0],
+         [40, 0],
+         [40, 40],
+         [0, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [0, 80],
+         [40, 80],
+         [40, 120],
+         [0, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [40, -120],
+         [80, -120],
+         [80, -80],
+         [40, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [40, -40],
+         [80, -40],
+         [80, 0],
+         [40, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [40, 40],
+         [80, 40],
+         [80, 80],
+         [40, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [40, 120],
+         [80, 120],
+         [80, 160],
+         [40, 160]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [80, -160],
+         [120, -160],
+         [120, -120],
+         [80, -120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [80, -80],
+         [120, -80],
+         [120, -40],
+         [80, -40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [80, 0],
+         [120, 0],
+         [120, 40],
+         [80, 40]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [80, 80],
+         [120, 80],
+         [120, 120],
+         [80, 120]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [120, -120],
+         [160, -120],
+         [160, -80],
+         [120, -80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [120, -40],
+         [160, -40],
+         [160, 0],
+         [120, 0]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [120, 40],
+         [160, 40],
+         [160, 80],
+         [120, 80]
+        ],
+        "farbe": "#000000"
+       },
+       {
+        "art": "flaeche",
+        "punkte": [
+         [120, 120],
+         [160, 120],
+         [160, 160],
+         [120, 160]
+        ],
+        "farbe": "#000000"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zaun",
+     "titel": "Gartenzaun",
+     "kontrolle": true,
+     "zusatz": true,
+     "konzepte": [
+      "verzweigungen",
+      "modulo"
+     ],
+     "text": "Zeichnen Sie einen Zaun aus 11 senkrechten Latten, die bei y = 0 beginnen: bei x = −200, −160, … bis 200. Jede Latte ist 60 hoch, jede fünfte (die erste, sechste, elfte) 90.",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-200, 0],
+         [-200, 90]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-160, 0],
+         [-160, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-120, 0],
+         [-120, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-80, 0],
+         [-80, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-40, 0],
+         [-40, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [0, 90]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [40, 0],
+         [40, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [80, 0],
+         [80, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [120, 0],
+         [120, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [160, 0],
+         [160, 60]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [200, 0],
+         [200, 90]
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "interaktion",
+   "titel": "6 · Interaktion",
+   "untertitel": "Mehrere Turtles, Tasten, Timer, Listen (1 Doppelstunde)",
+   "aufgaben": [
+    {
+     "id": "tasten",
+     "titel": "Mit Tasten steuern",
+     "abschnitt": "Einstieg",
+     "art": "ausprobieren",
+     "konzepte": [
+      "ereignisse"
+     ],
+     "text": "Starten Sie das Programm und steuern Sie die Turtle mit den Pfeiltasten. Das Programm ist nach dem Start schon «fertig», wartet aber auf Tasten (siehe Zeile unter «Start»). Während es wartet, hält «Pause» es an; «Zurücksetzen» beendet es.\n\nErweitern Sie es: Mit «Down» geht die Turtle 20 zurück, mit der Leertaste (`\"space\"`) wechselt sie die Farbe.",
+     "startcode": "from turtle import *\n\nshape(\"turtle\")\n\ndef nach_links():\n    left(30)\n\ndef nach_rechts():\n    right(30)\n\ndef vor():\n    forward(20)\n\nonkey(nach_links, \"Left\")\nonkey(nach_rechts, \"Right\")\nonkey(vor, \"Up\")\nlisten()\n"
+    },
+    {
+     "id": "zwei-turtles",
+     "titel": "Zwei Turtles",
+     "art": "vorhersagen",
+     "konzepte": [
+      "objekte"
+     ],
+     "text": "Bisher gab es nur eine Turtle. Mit `Turtle()` entstehen weitere, jede mit eigenem Namen: `anna.forward(80)` bewegt nur Anna. Lesen Sie das Programm, beantworten Sie unten die Frage «Vorher»; erst dann geht «Start».\n\nDanach: Fügen Sie eine dritte Turtle `cleo` hinzu, die einen Kreis zeichnet.",
+     "startcode": "from turtle import *\n\nanna = Turtle()\nben = Turtle()\nanna.color(\"red\")\nben.color(\"blue\")\nanna.shape(\"turtle\")\nben.shape(\"turtle\")\n\nben.penup()\nben.goto(0, -100)\nben.pendown()\n\nfor i in range(4):\n    anna.forward(80)\n    anna.left(90)\n    ben.forward(80)\n    ben.right(90)\n\nprint(anna.pos(), ben.pos())\nprint(anna.distance(ben))\n",
+     "vorher": {
+      "text": "Welche Zahl gibt die letzte Zeile, `print(anna.distance(ben))`, aus?",
+      "typ": "zahl",
+      "richtig": "a63af0be",
+      "erklaerung": "Nach vier Seiten und vier Drehungen steht jede Turtle wieder an ihrem Anfang: Anna bei (0, 0), Ben bei (0, −100). Sie sind 100 voneinander entfernt."
+     }
+    },
+    {
+     "id": "zwei-stifte",
+     "titel": "Zwei Stifte",
+     "abschnitt": "Üben",
+     "art": "nachbauen",
+     "konzepte": [
+      "objekte"
+     ],
+     "text": "Erzeugen Sie zwei Turtles. Die erste zeichnet ab (0, 0) ein Quadrat mit Seite 100 nach links drehend, die zweite ab (−150, 0) ein Dreieck mit Seite 100 nach links drehend. Zwischen den Figuren gibt es keine Linie.",
+     "hinweise": [
+      "`b = Turtle()`, `b.penup()`, `b.goto(-150, 0)`, `b.pendown()`"
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [100, 0],
+         [100, 100],
+         [0, 100],
+         [0, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-150, 0],
+         [-50, 0],
+         [-100, 86.6],
+         [-150, 0]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "farbliste",
+     "titel": "Farben aus einer Liste",
+     "art": "nachbauen",
+     "konzepte": [
+      "listen"
+     ],
+     "text": "Eine Liste speichert mehrere Werte. Zeichnen Sie für jede Farbe der Liste einen Punkt mit Durchmesser 40, in einer Reihe nach rechts, je 50 auseinander, ab (−150, 0). Die Reihenfolge ist die der Liste.",
+     "startcode": "from turtle import *\n\nfarben = [\"red\", \"orange\", \"yellow\", \"green\", \"blue\", \"purple\", \"pink\"]\n\npenup()\ngoto(-150, 0)\nprint(farben[0], len(farben))\n",
+     "hinweise": [
+      "`for f in farben:` – f ist der Reihe nach jede Farbe.",
+      "`dot(40, f)`"
+     ],
+     "nachher": {
+      "text": "Was gibt `print(farben[2])` aus?",
+      "antworten": [
+       "orange",
+       "yellow",
+       "green"
+      ],
+      "richtig": "405e4916",
+      "erklaerung": "Die Nummern beginnen bei 0: `farben[0]` ist \"red\", `farben[1]` \"orange\" und `farben[2]` \"yellow\"."
+     },
+     "ziel": {
+      "elemente": [
+       {
+        "art": "punkt",
+        "ort": [-150, 0],
+        "groesse": 40,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [-100, 0],
+        "groesse": 40,
+        "farbe": "#ffa500"
+       },
+       {
+        "art": "punkt",
+        "ort": [-50, 0],
+        "groesse": 40,
+        "farbe": "#ffff00"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, 0],
+        "groesse": 40,
+        "farbe": "#008000"
+       },
+       {
+        "art": "punkt",
+        "ort": [50, 0],
+        "groesse": 40,
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "punkt",
+        "ort": [100, 0],
+        "groesse": 40,
+        "farbe": "#800080"
+       },
+       {
+        "art": "punkt",
+        "ort": [150, 0],
+        "groesse": 40,
+        "farbe": "#ffc0cb"
+       }
+      ]
+     }
+    },
+    {
+     "id": "im-takt",
+     "titel": "Im Takt",
+     "art": "ausprobieren",
+     "konzepte": [
+      "ereignisse"
+     ],
+     "text": "Hier ruft sich `schritt()` über `ontimer` alle 50 Millisekunden selbst wieder auf. So bewegt sich die Turtle von allein. Starten Sie das Programm.\n\nProbieren Sie dann:\n- 200 statt 50 Millisekunden\n- Verlässt die Turtle das Feld rechts (`xcor() > 250`), erscheint sie links wieder (`setx(-250)`).\n- Zusätzlich lenken mit den Pfeiltasten wie in «Mit Tasten steuern».",
+     "startcode": "from turtle import *\n\nshape(\"turtle\")\npenup()\n\ndef schritt():\n    forward(5)\n    ontimer(schritt, 50)\n\nschritt()\n"
+    },
+    {
+     "id": "zeichenmaschine",
+     "titel": "Zeichenmaschine",
+     "abschnitt": "Werkstatt",
+     "art": "werkstatt",
+     "konzepte": [
+      "ereignisse"
+     ],
+     "text": "Bauen Sie eine Zeichenmaschine: Die Turtle wird mit Tasten gesteuert und zeichnet dabei. Weitere Tasten ändern die Farbe, die Dicke oder heben den Stift. Zeichnen Sie damit zum Schluss ein kleines Bild.",
+     "startcode": "from turtle import *\n\nshape(\"turtle\")\nspeed(0)\n\ndef vor():\n    forward(10)\n\ndef links():\n    left(15)\n\ndef rechts():\n    right(15)\n\nonkey(vor, \"Up\")\nonkey(links, \"Left\")\nonkey(rechts, \"Right\")\nlisten()\n",
+     "checkliste": [
+      "Mindestens fünf Tasten haben eine Wirkung.",
+      "Man kann ohne Spur fahren (Stift hoch und wieder unten).",
+      "Sie haben damit ein kleines Bild gezeichnet."
+     ],
+     "ideen": [
+      {
+       "titel": "Farben",
+       "text": "Tasten \"r\", \"g\" und \"b\" für Rot, Grün und Blau: je ein eigener Befehl mit `color(…)`."
+      },
+      {
+       "titel": "Stift hoch und unten",
+       "text": "Taste \"u\" für `penup()`, Taste \"d\" für `pendown()`."
+      },
+      {
+       "titel": "Stempel",
+       "text": "Leertaste: `stamp()` druckt die Turtle als Bild ab, oder `dot(20)`."
+      },
+      {
+       "titel": "Löschen",
+       "text": "Taste \"c\": `clear()` löscht die Zeichnung, die Turtle bleibt stehen."
+      },
+      {
+       "titel": "Dicker und dünner",
+       "text": "Taste \"a\": `pensize(pensize() + 1)`, Taste \"s\": eins dünner (aber nicht unter 1)."
+      },
+      {
+       "titel": "Mit der Maus",
+       "text": "Ein Klick ins Feld schickt die Turtle dorthin:\n\n```\ndef hin(x, y):\n    goto(x, y)\n\nonscreenclick(hin)\n```"
+      }
+     ]
+    },
+    {
+     "id": "regenbogen",
+     "titel": "Regenbogen",
+     "abschnitt": "Zusatz",
+     "art": "knobeln",
+     "zusatz": true,
+     "konzepte": [
+      "listen"
+     ],
+     "text": "Zeichnen Sie einen Regenbogen aus Punkten, alle mit der Mitte bei (0, −200): zuerst ein roter mit Durchmesser 640, dann jeder weitere 40 kleiner in den Farben `\"red\"`, `\"orange\"`, `\"yellow\"`, `\"green\"`, `\"blue\"`, `\"indigo\"`, `\"violet\"` und zuletzt ein weisser (`\"white\"`).",
+     "hinweise": [
+      "Die Farben in eine Liste, dann eine Schleife. Der Durchmesser lässt sich mit dem Index berechnen: `640 - 40 * i`."
+     ],
+     "ziel": {
+      "elemente": [
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 640,
+        "farbe": "#ff0000"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 600,
+        "farbe": "#ffa500"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 560,
+        "farbe": "#ffff00"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 520,
+        "farbe": "#008000"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 480,
+        "farbe": "#0000ff"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 440,
+        "farbe": "#4b0082"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 400,
+        "farbe": "#ee82ee"
+       },
+       {
+        "art": "punkt",
+        "ort": [0, -200],
+        "groesse": 360,
+        "farbe": "#ffffff"
+       }
+      ]
+     }
+    },
+    {
+     "id": "groessen",
+     "titel": "Quadrate aus einer Liste",
+     "kontrolle": true,
+     "zusatz": true,
+     "konzepte": [
+      "listen"
+     ],
+     "text": "`groessen = [20, 50, 30, 80, 40]`. Zeichnen Sie für jede Grösse ein Quadrat (Drehung nach links). Die linken unteren Ecken liegen bei (−200, 0), (−100, 0), (0, 0), (100, 0) und (200, 0).",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-200, 0],
+         [-180, 0],
+         [-180, 20],
+         [-200, 20],
+         [-200, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-100, 0],
+         [-50, 0],
+         [-50, 50],
+         [-100, 50],
+         [-100, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [0, 0],
+         [30, 0],
+         [30, 30],
+         [0, 30],
+         [0, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [100, 0],
+         [180, 0],
+         [180, 80],
+         [100, 80],
+         [100, 0]
+        ]
+       },
+       {
+        "art": "linienzug",
+        "punkte": [
+         [200, 0],
+         [240, 0],
+         [240, 40],
+         [200, 40],
+         [200, 0]
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "snake",
+   "kurz": "S",
+   "titel": "Projekt Snake",
+   "untertitel": "Ein eigenes Spiel in sechs Schritten (2–3 Doppelstunden)",
+   "aufgaben": [
+    {
+     "id": "snake-feld",
+     "titel": "1 · Spielfeld",
+     "abschnitt": "Meilensteine",
+     "konzepte": [
+      "objekte",
+      "befehle"
+     ],
+     "text": "Sie bauen das Spiel «Snake» Schritt für Schritt. Jeder Schritt baut auf Ihrem Programm aus dem letzten auf, und nach jedem Schritt läuft das Spiel.\n\nZeichnen Sie zuerst das Spielfeld: einen Rahmen mit Strichdicke 3 von (−200, −200) bis (200, 200). Der Kopf der Schlange ist eine eigene Turtle `kopf`, ein grünes Quadrat in der Mitte.",
+     "startcode": "from turtle import *\n\ntracer(0)       # nicht jeden Schritt einzeln zeigen\nhideturtle()\n\n# Rahmen\n\nkopf = Turtle()\nkopf.shape(\"square\")\nkopf.color(\"green\")\nkopf.penup()\n\nupdate()        # jetzt alles zeigen\n",
+     "hinweise": [
+      "Den Rahmen zeichnet die gewöhnliche Turtle, bevor `kopf` entsteht. Wie kommt sie ohne Spur in die Ecke (−200, −200)?",
+      "`penup()`, `goto(-200, -200)`, `pendown()`, `pensize(3)` und dann mit `goto` die anderen drei Ecken und zurück."
+     ],
+     "art": "nachbauen",
+     "ziel": {
+      "elemente": [
+       {
+        "art": "linienzug",
+        "punkte": [
+         [-200, -200],
+         [200, -200],
+         [200, 200],
+         [-200, 200],
+         [-200, -200]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "snake-bewegen",
+     "titel": "2 · Bewegen",
+     "weiterVon": "snake-feld",
+     "konzepte": [
+      "ereignisse"
+     ],
+     "text": "Der Kopf soll sich im Takt bewegen: alle 150 Millisekunden 20 vorwärts.\n\nSchreiben Sie dazu einen Befehl `schritt()`, der den Kopf bewegt, `update()` aufruft und sich mit `ontimer` selbst wieder anmeldet. Rufen Sie ihn am Ende einmal auf.",
+     "hinweise": [
+      "Was muss bei jedem Schritt passieren? Schreiben Sie es zuerst als Kommentare in den Befehl `schritt()`: Kopf bewegen, Bild zeigen, nächsten Schritt anmelden.",
+      "In «Im Takt» (Einheit 6) ruft sich `schritt()` mit `ontimer` selbst wieder auf. Hier ist es gleich, nur bewegt sich `kopf` mit `kopf.forward(20)`, und danach braucht es `update()`.",
+      "Der Kopf läuft noch aus dem Feld hinaus; das kommt später."
+     ],
+     "checkliste": [
+      "Der Kopf bewegt sich von allein in gleichmässigem Takt.",
+      "Das Programm meldet keinen Fehler."
+     ]
+    },
+    {
+     "id": "snake-steuern",
+     "titel": "3 · Steuern",
+     "weiterVon": "snake-bewegen",
+     "konzepte": [
+      "ereignisse",
+      "funktionen"
+     ],
+     "text": "Steuern Sie den Kopf mit den vier Pfeiltasten. Jede Taste setzt nur die Richtung (`kopf.setheading(…)`), bewegt wird weiterhin im Takt.\n\nKlicken Sie ins Feld, falls die Tasten nicht wirken.",
+     "hinweise": [
+      "Wie in «Mit Tasten steuern»: ein eigener Befehl pro Taste, angemeldet mit `onkey`, dazu einmal `listen()`.",
+      "Ein Befehl für eine Taste setzt nur die Richtung: `kopf.setheading(90)` schaut nach oben (0 = rechts, 180 = links, 270 = unten)."
+     ],
+     "fragen": [
+      "Was passiert, wenn man direkt in die Gegenrichtung lenkt? Wie lässt sich das verhindern (`kopf.heading()`)?"
+     ],
+     "checkliste": [
+      "Alle vier Pfeiltasten lenken.",
+      "★ Direkt umkehren ist nicht möglich."
+     ]
+    },
+    {
+     "id": "snake-futter",
+     "titel": "4 · Futter",
+     "weiterVon": "snake-steuern",
+     "konzepte": [
+      "zufall",
+      "verzweigungen",
+      "ereignisse",
+      "text"
+     ],
+     "text": "Auf dem Feld liegt Futter: eine rote, runde Turtle `futter` an einem zufälligen Ort. Berührt der Kopf das Futter, springt es an einen neuen zufälligen Ort, und die Punktzahl steigt um 1. Zeigen Sie die Punktzahl an.",
+     "hinweise": [
+      "Das Futter ist eine weitere Turtle wie der Kopf. Wie hat der Kopf seine Form und Farbe bekommen?",
+      "Damit Kopf und Futter sich genau treffen, liegt das Futter auf dem 20er-Raster: `randint(-9, 9) * 20` für x und für y.",
+      "Berührt? `kopf.distance(futter)` ist der Abstand. Für die Punktzahl braucht `schritt()` die Zeile `global punkte` (Konzept «Tasten, Klicks, Timer», Abschnitt «Variablen ändern: global»)."
+     ],
+     "checkliste": [
+      "Futter erscheint an zufälligen Orten im Feld.",
+      "Fressen zählt einen Punkt.",
+      "Die Punktzahl ist zu sehen."
+     ]
+    },
+    {
+     "id": "snake-wand",
+     "titel": "5 · Game over",
+     "weiterVon": "snake-futter",
+     "konzepte": [
+      "verzweigungen",
+      "text"
+     ],
+     "text": "Stösst der Kopf an den Rahmen, ist das Spiel vorbei: Es erscheint «Game over» in der Mitte, und die Schlange bleibt stehen.",
+     "hinweise": [
+      "Wo prüfen Sie, ob der Kopf an der Wand ist: vor oder nach dem Bewegen?",
+      "An der Wand ist der Kopf, wenn `abs(kopf.xcor()) > 190` (ebenso für y).",
+      "Das Spiel hält an, wenn `schritt()` sich nicht mehr mit `ontimer` anmeldet. `return` beendet einen Befehl sofort. «Game over» schreibt `write(\"Game over\", align=\"center\", font=(\"Arial\", 24, \"bold\"))` dort, wo die Turtle steht."
+     ],
+     "checkliste": [
+      "An der Wand: «Game over».",
+      "Danach bewegt sich nichts mehr.",
+      "«Zurücksetzen» und dann «Start» beginnen ein neues Spiel."
+     ]
+    },
+    {
+     "id": "snake-koerper",
+     "titel": "6 · Die Schlange wächst",
+     "weiterVon": "snake-wand",
+     "konzepte": [
+      "listen",
+      "objekte"
+     ],
+     "text": "Jetzt bekommt die Schlange einen Körper: eine Liste `koerper` mit Turtles. Bei jedem Fressen kommt ein neues Glied dazu. Bei jedem Schritt rückt jedes Glied an die Stelle des Glieds davor, das erste an die alte Stelle des Kopfs. Berührt der Kopf den eigenen Körper, ist das Spiel vorbei.",
+     "hinweise": [
+      "Zeichnen Sie auf Papier den Kopf und drei Glieder. Wohin rückt jedes Glied, wenn der Kopf einen Schritt macht?",
+      "Merken Sie sich vor dem Bewegen die alte Stelle des Kopfs: `alt = kopf.pos()`. Das erste Glied geht dorthin, das zweite an die alte Stelle des ersten usw.",
+      "Die Glieder kommen in eine Liste `koerper = []`; ein neues Glied hängen Sie mit `koerper.append(glied)` an (Konzept «Listen»). Für den Zusammenstoss gehen Sie die Liste mit `for glied in koerper:` durch."
+     ],
+     "checkliste": [
+      "Die Schlange wird beim Fressen länger.",
+      "Der Körper folgt dem Kopf.",
+      "Zusammenstoss mit sich selbst: «Game over»."
+     ]
+    },
+    {
+     "id": "snake-mehr",
+     "titel": "Erweiterungen",
+     "zusatz": true,
+     "weiterVon": "snake-koerper",
+     "konzepte": [
+      "ereignisse",
+      "variablen"
+     ],
+     "text": "Machen Sie das Spiel zu Ihrem eigenen. Die Ideenkarten zeigen, was möglich ist.",
+     "checkliste": [
+      "Mindestens eine Erweiterung funktioniert.",
+      "Das Programm ist mit Kommentaren verständlich."
+     ],
+     "art": "werkstatt",
+     "ideen": [
+      {
+       "titel": "Schneller",
+       "text": "Die Schlange wird mit jedem Punkt etwas schneller: Die Zeit bei `ontimer` hängt von `punkte` ab."
+      },
+      {
+       "titel": "Highscore",
+       "text": "Die beste Punktzahl über mehrere Spiele merken; ein neues Spiel startet mit einer Taste statt mit «Start»."
+      },
+      {
+       "titel": "Hindernisse",
+       "text": "Mauerstücke im Feld, die man nicht berühren darf (eine Liste von Turtles wie beim Körper)."
+      },
+      {
+       "titel": "Zu zweit",
+       "text": "Zwei Schlangen an einer Tastatur: Pfeiltasten und W-A-S-D."
+      },
+      {
+       "titel": "Goldenes Futter",
+       "text": "Selten erscheint goldenes Futter, das mehr Punkte gibt und nach einer Weile wieder verschwindet (`ontimer`)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

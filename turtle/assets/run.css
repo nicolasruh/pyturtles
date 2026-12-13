@@ -1,0 +1,53 @@
+/* Blaue Variante von Klassisch; die übrigen Designs bleiben unverändert. */
+html:root[data-design="blau"] {
+  --accent: #245eaa;
+  --accent-soft: #dceafb;
+  --tok-def: #245eaa;
+  --sel: #d8e8fa;
+}
+@media (prefers-color-scheme: dark) {
+  html:root[data-design="blau"]:not([data-theme="light"]) {
+    --accent: #87b9f5;
+    --accent-soft: #1d3048;
+    --tok-def: #87b9f5;
+    --sel: #24405e;
+  }
+}
+html:root[data-design="blau"][data-theme="dark"] {
+  --accent: #87b9f5;
+  --accent-soft: #1d3048;
+  --tok-def: #87b9f5;
+  --sel: #24405e;
+}
+
+.run-einbettung .bk { padding: 0 0 24px; gap: 8px; }
+.run-einbettung .bk-kopf-seite,
+.run-einbettung .design-knopf,
+.run-einbettung .design-musik { display: none !important; }
+.run-einbettung .bk-kopf-seite > .eyebrow,
+.run-einbettung .bk-kopf-seite > h1,
+.run-einbettung .bk-kopf-seite > .lead,
+.run-einbettung .bk-kopf-seite > .pixelrule,
+.run-einbettung #knopfUebersicht,
+.run-einbettung #knopfKonzepte,
+.run-einbettung #knopfMenue,
+.run-einbettung #pfad,
+.run-einbettung #aufgabe { display: none !important; }
+.im-kurs.run-einbettung .tu-kopf { display: flex; }
+.run-einbettung .tu-kopf { flex-wrap: nowrap; }
+.run-einbettung .tu-kopf #knopfProgramme { flex: none; white-space: nowrap; padding: 8px 10px; font-size: .85rem; }
+.run-einbettung .tu-name { cursor: pointer; }
+.im-kurs.run-einbettung #knopfProgramme { display: inline-block; }
+.im-kurs.run-einbettung:not(.run-demo) #knopfNeu { display: inline-block; }
+.run-einbettung .bk-leiste-knoepfe .bk-knopf { padding-left: 10px; padding-right: 10px; font-size: .85rem; }
+.run-einbettung .bk-leiste-knoepfe { flex-wrap: nowrap; gap: 6px; }
+.run-einbettung .bk-leiste-knoepfe .bk-knopf { white-space: nowrap; }
+@media (max-width:560px) {
+  .run-einbettung .tu-editor .CodeMirror { height: min(50vh, 560px); }
+}
+.run-einbettung #beispiele { display: none; }
+.im-kurs:not(.run-einbettung) #knopfSpeichernUnter { display: none; }
+@media (max-width:899px) {
+  .run-einbettung .bk-leiste-knoepfe { gap: 4px; }
+  .run-einbettung .bk-leiste-knoepfe .bk-knopf { padding-left: 6px; padding-right: 6px; font-size: .78rem; }
+}

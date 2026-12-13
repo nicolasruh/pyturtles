@@ -1,0 +1,931 @@
+{
+  "format": 1,
+  "titel": "Turtle · RUN",
+  "reihen": [
+    {
+      "id": "demos",
+      "titel": "Demos",
+      "aufgaben": [
+        {
+          "id": "demo-stern",
+          "titel": "Stern",
+          "text": "Dieses Demo ist ein erster Einstieg ins Programmieren mit Python-Turtles.",
+          "startcode": "from turtle import *\n#from random import *\n#shape(\"square\")\ncolor(\"red\")\npensize(4)\nfor count in range(8):\n  #color('#%06x' % randint(0, 2**24 - 1))  #muss man nicht im Detail verstehen\n  forward(100)\n  #penup()\n  back(100)\n  right(45)\n  #pendown()\n"
+        },
+        {
+          "id": "demo-schneemann",
+          "titel": "Schneemann",
+          "text": "Dieses Demo zeigt, wie man Striche, Kreise, Punkte (und Shapes) zeichnet.",
+          "startcode": "from turtle import *\n\npensize(2)\n#hideturtle()\ncircle(50)\npenup()\ngoto(0,100)\npendown()\ncircle(30)\npenup()\ngoto(10,140)\ndot(10)  #dots werden auch gezeichnet, wenn der pen oben ist\ngoto(-10,140)\ndot(10)\n#goto(0,130)\n#dot(15,\"orange\")\ngoto(0,50)\nleft(30)\nforward(50)\npendown()\nforward(40)\nleft(25)\nforward(20)\nbackward(20)\nright(25)\nforward(20)\nbackward(20)\nright(25)\nforward(20)\n'''\npenup()\nhome()\npendown()\ncircle(-70)\n'''\n"
+        },
+        {
+          "id": "demo-schnecke",
+          "titel": "Schnecke",
+          "text": "Dieses Demo führt ein in den Umgang mit Variablen.",
+          "startcode": "from turtle import *\n\nspeed()\npensize(2)\nl = 10\na = 360/33.5\n\nfor count in range(50):\n  forward(l)\n  back(l)\n  #home()\n  l = l + 3\n  right(a)\n  #print(count)\n  #print(heading())\n  #setheading(count*a)\n  #right(count*a)\n"
+        },
+        {
+          "id": "demo-farbquadrat",
+          "titel": "Farbquadrat",
+          "text": "Dieses Demo zeigt den Einsatz von RGB-Farben (und einer doppelten Schleife).",
+          "startcode": "from turtle import *\nfrom random import *\n \n#Screen().setworldcoordinates(-10,-10,160,160)\nScreen().bgcolor(\"white\")\npensize(5)\nspeed(2)\npenup()\n\nfor i in range(16):\n  for j in range(16):\n    goto(j*10,i*10)\n    #print(i*10,j*10)\n    color(i*17,j*17,0)\n    #color(i*17,randint(0,255),0,0.5)\n    #dot(50)\n    dot(10)\n"
+        },
+        {
+          "id": "demo-fadenbild",
+          "titel": "Fadenbild",
+          "text": "Dieses Demo zeigt den Umgang mit verschachtelten Schleifen",
+          "startcode": "from turtle import *\n\nfor x1 in range(3):\n  for x2 in range(6): #for x2 in range(x1,6):\n    penup()\n    goto(x1*20,0)\n    #color(40*x1,40*x2,100)\n    pendown()\n    #if (x1+x2) % 2 == 1:\n    goto(x2*20,100)\n"
+        },
+        {
+          "id": "demo-treppe",
+          "titel": "Treppe",
+          "text": "Dieses Demo zeigt den Umgang mit Verzweigungen sowie die in vielerlei Hinsicht sehr nützliche Modulo-Operation.",
+          "startcode": "from turtle import *\n\npensize(5)\n#left(45)\nfor i in range(10):\n  if i == 3:\n    color(\"red\")\n  '''\n  if i%2==0:\n    right(90)\n  else:\n    left(90)\n  '''\n  forward(20)\n\n"
+        },
+        {
+          "id": "demo-drunkenturtle",
+          "titel": "DrunkenTurtle",
+          "text": "Dieses Demo zeigt den Einsatz von Zufallszahlen.",
+          "startcode": "from turtle import *\nfrom random import *\n \nScreen().bgcolor(\"white\")\nspeed(0)\nbreite = 5\n\nfor i in range (5000):\n  #breite = breite + randint(-1,1)\n  pensize(breite)\n  #color(0,0,i%255,0.7)\n  #print(i%255)\n  right(randint(0,3)*90)\n  print(randint(0,3))\n  #right(randint(0,7)*45)\n  forward(10)\n  #forward(randint(5,20))\n  \n  '''\n  if xcor() < -200 or xcor() > 200:\n    setx(0)\n  if ycor() < -200 or ycor() > 200:\n    sety(0)\n  '''\n"
+        },
+        {
+          "id": "demo-sternenhimmel",
+          "titel": "Sternenhimmel",
+          "text": "Dieses Demo führt ein in selbst definierte Funktionen.",
+          "startcode": "from turtle import *\nfrom random import *\n \nScreen().bgcolor(\"white\")\nspeed(0)\npensize(3)\nsize = 33\n\n'''\ndef stern():\n  for i in range(6):\n    forward(size)\n    backward(size)\n    right(360/6)\n'''\n  \nfor e in range (100):\n  penup()\n  goto(randint(-200,200),randint(-200,200))\n  pendown()\n  color(randint(150,220),randint(150,255),randint(150,255),0.6)\n  #right(randint(0,360))\n  #size = randint(10,50)\n\n  for i in range(6):\n    forward(size)\n    backward(size)\n    right(360/6)\n \n  #stern()\n"
+        },
+        {
+          "id": "demo-polygone",
+          "titel": "Polygone",
+          "text": "Dieses Demo vertieft das Arbeiten mit Funktionen, insb. solcher mit Übergabewerten.",
+          "startcode": "from turtle import *\n  \ndef polygon(edges):\n  for i in range(edges):\n    forward(100)\n    right(360/edges)\n    \ndef teleport(x,y):\n  penup()\n  goto(x,y)\n  pendown()\n\npensize(3) \nspeed(5)\nteleport(-100,150)\nfor e in range(3,9):\n  polygon(e)\n"
+        },
+        {
+          "id": "demo-farblisten",
+          "titel": "Farblisten",
+          "text": "Dieses Demo führt ein in den Umgang mit Listen (bzw. Arrays).",
+          "startcode": "from turtle import *\nfrom random import *\n \nspeed(2)\npenup()\nScreen().bgcolor(\"#222222\")\n \nfarben = [\"green\", \"red\", \"blue\"]\n#farben.extend([\"yellow\", \"white\"])\n#farben.append(\"violet\")\nprint(farben)\n\nfarben.sort()\n#shuffle(farben)\n#print(farben)\n\n#radien = [40, 10, 30]\n\ngoto(-150,0)\nfor i in range(len(farben)):\n  color(farben[i])\n  dot(50)\n  #dot(radien[i])\n  forward(70)\n\n'''  \ngoto(-150,-70)\nfarbenKopie = list(farben)\nwhile (len(farbenKopie) > 0):\n  color(farbenKopie.pop())\n  dot(30)\n  forward(70)\n  print(farbenKopie)\n'''  \n\n"
+        },
+        {
+          "id": "demo-zahlenraten",
+          "titel": "Zahlenraten",
+          "text": "Dieses Demo führt ein in Eingaben sowie Textausgabe (in die Konsole bzw. Zeichnungsfläche).",
+          "startcode": "from turtle import * \nfrom random import randint\n\nScreen().setworldcoordinates(-50,-200,200,50)\npenup()\nmerkzahl = randint(1, 10)\nwrite(\"Erraten Sie die von mir ausgewählte Zahl!\")\ngoto(0,-30)\n\neingabe = 0\nwhile eingabe != merkzahl:\n  eingabe = int(input(\"Ihr Tipp: \"))\n  write(eingabe)\n  forward(15)\n  \ngoto(0,-60) \ncolor(\"green\")\nwrite(\"Richtig: \" + str(eingabe), font=(\"Arial\", 15))\n"
+        },
+        {
+          "id": "demo-sternenhimmel-ohne-uebergabewerte",
+          "titel": "Sternenhimmel ohne Übergabewerte",
+          "text": "Dieses Demo führt ein in selbst definierte Funktionen.",
+          "startcode": "from turtle import *\nfrom random import *\n \nScreen().bgcolor(\"white\")\nspeed(0)\npensize(3)\nsize = 33\n\n'''\ndef stern():\n  for i in range(6):\n    forward(size)\n    backward(size)\n    right(360/6)\n'''\n  \nfor e in range (100):\n  penup()\n  goto(randint(-200,200),randint(-200,200))\n  pendown()\n  color(randint(150,220),randint(150,255),randint(150,255),0.6)\n  #right(randint(0,360))\n  #size = randint(10,50)\n\n  for i in range(6):\n    forward(size)\n    backward(size)\n    right(360/6)\n \n  #stern()\n"
+        }
+      ]
+    },
+    {
+      "id": "aufgaben",
+      "titel": "Aufgaben",
+      "aufgaben": [
+        {
+          "id": "aufgabe-additionstrainer",
+          "titel": "Additionstrainer",
+          "text": "Additionstrainer",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-blitz",
+          "titel": "Blitz",
+          "text": "Blitz",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-blume_1",
+          "titel": "Blume_1",
+          "text": "Blume_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-blume_2",
+          "titel": "Blume_2",
+          "text": "Blume_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-blume_3",
+          "titel": "Blume_3",
+          "text": "Blume_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-blume_4",
+          "titel": "Blume_4",
+          "text": "Blume_4",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-blume_5",
+          "titel": "Blume_5",
+          "text": "Blume_5",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-brille",
+          "titel": "Brille",
+          "text": "Brille",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-dashdot",
+          "titel": "DashDot",
+          "text": "DashDot",
+          "startcode": "from turtle import *\n\n",
+          "ziel": {
+            "elemente": [
+              {
+                "art": "strecke",
+                "von": [
+                  -40,
+                  0
+                ],
+                "bis": [
+                  -30,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  -20,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  -10,
+                  0
+                ],
+                "bis": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  10,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  20,
+                  0
+                ],
+                "bis": [
+                  30,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  40,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  50,
+                  0
+                ],
+                "bis": [
+                  60,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  70,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  80,
+                  0
+                ],
+                "bis": [
+                  90,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  100,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  110,
+                  0
+                ],
+                "bis": [
+                  120,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  130,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  140,
+                  0
+                ],
+                "bis": [
+                  150,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  160,
+                  0
+                ],
+                "groesse": 3
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  170,
+                  0
+                ],
+                "bis": [
+                  180,
+                  0
+                ]
+              },
+              {
+                "art": "punkt",
+                "ort": [
+                  190,
+                  0
+                ],
+                "groesse": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "aufgabe-derspringendepunkt",
+          "titel": "DerSpringendePunkt",
+          "text": "DerSpringendePunkt",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-eratosthenes-sieb",
+          "titel": "Eratosthenes Sieb",
+          "text": "Eratosthenes Sieb",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-faeden_1",
+          "titel": "Fäden_1",
+          "text": "Fäden_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-faeden_2",
+          "titel": "Fäden_2",
+          "text": "Fäden_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-faeden_3",
+          "titel": "Fäden_3",
+          "text": "Fäden_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-faeden_4",
+          "titel": "Fäden_4",
+          "text": "Fäden_4",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-flagge",
+          "titel": "Flagge",
+          "text": "Flagge",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-flappyturtle",
+          "titel": "FlappyTurtle",
+          "text": "FlappyTurtle",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-fluegelrad",
+          "titel": "Flügelrad",
+          "text": "Flügelrad",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-gatter",
+          "titel": "Gatter",
+          "text": "Gatter",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-gedaechtnistrainer",
+          "titel": "Gedächtnistrainer",
+          "text": "Gedächtnistrainer",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-gesicht",
+          "titel": "Gesicht",
+          "text": "Gesicht",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-halbkreise_1",
+          "titel": "Halbkreise_1",
+          "text": "Halbkreise_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-halbkreise_2",
+          "titel": "Halbkreise_2",
+          "text": "Halbkreise_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-halbkreise_3",
+          "titel": "Halbkreise_3",
+          "text": "Halbkreise_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-herz",
+          "titel": "Herz",
+          "text": "Herz",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-inputpoly",
+          "titel": "InputPoly",
+          "text": "InputPoly",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-kreishelix",
+          "titel": "Kreishelix",
+          "text": "Kreishelix",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-magische_wand",
+          "titel": "Magische Wand",
+          "text": "Magische Wand",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-minigolfspiel",
+          "titel": "MiniGolfSpiel",
+          "text": "MiniGolfSpiel",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-modulospirale",
+          "titel": "Modulospirale",
+          "text": "Modulospirale",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-montecarlo",
+          "titel": "MonteCarlo",
+          "text": "MonteCarlo",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-nim-spiel",
+          "titel": "Nim-Spiel",
+          "text": "Nim-Spiel",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-olympische_ringe",
+          "titel": "Olympische Ringe",
+          "text": "Olympische Ringe",
+          "startcode": "from turtle import *\n\n",
+          "ziel": {
+            "elemente": [
+              {
+                "art": "kreis",
+                "mitte": [
+                  -80,
+                  35
+                ],
+                "radius": 35,
+                "farbe": "blue"
+              },
+              {
+                "art": "kreis",
+                "mitte": [
+                  -40,
+                  -5
+                ],
+                "radius": 35,
+                "farbe": "yellow"
+              },
+              {
+                "art": "kreis",
+                "mitte": [
+                  0,
+                  35
+                ],
+                "radius": 35,
+                "farbe": "black"
+              },
+              {
+                "art": "kreis",
+                "mitte": [
+                  40,
+                  -5
+                ],
+                "radius": 35,
+                "farbe": "green"
+              },
+              {
+                "art": "kreis",
+                "mitte": [
+                  80,
+                  35
+                ],
+                "radius": 35,
+                "farbe": "red"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aufgabe-potenz",
+          "titel": "Potenz",
+          "text": "Potenz",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-quadrat",
+          "titel": "Quadrat",
+          "text": "Zeichnen Sie das abgebildete Quadrat.",
+          "startcode": "from turtle import *\n\n",
+          "ziel": {
+            "elemente": [
+              {
+                "art": "strecke",
+                "von": [
+                  0,
+                  0
+                ],
+                "bis": [
+                  100,
+                  0
+                ],
+                "farbe": "black"
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  100,
+                  0
+                ],
+                "bis": [
+                  100,
+                  -100
+                ],
+                "farbe": "red"
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  100,
+                  -100
+                ],
+                "bis": [
+                  0,
+                  -100
+                ],
+                "farbe": "green"
+              },
+              {
+                "art": "strecke",
+                "von": [
+                  0,
+                  -100
+                ],
+                "bis": [
+                  0,
+                  0
+                ],
+                "farbe": "blue"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aufgabe-rainbowbenzen",
+          "titel": "RainbowBenzen",
+          "text": "RainbowBenzen",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomdots_1",
+          "titel": "Randomdots_1",
+          "text": "Randomdots_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomdots_2",
+          "titel": "Randomdots_2",
+          "text": "Randomdots_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomdots_3",
+          "titel": "Randomdots_3",
+          "text": "Randomdots_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomdots_4",
+          "titel": "Randomdots_4",
+          "text": "Randomdots_4",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomdots_5",
+          "titel": "Randomdots_5",
+          "text": "Randomdots_5",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomdots_6",
+          "titel": "Randomdots_6",
+          "text": "Randomdots_6",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-randomwalk_in-kreis",
+          "titel": "Randomwalk in Kreis",
+          "text": "Randomwalk in Kreis",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-reaktionstest",
+          "titel": "Reaktionstest",
+          "text": "Reaktionstest",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-rechentrainer",
+          "titel": "Rechentrainer",
+          "text": "Rechentrainer",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-rechteckerechner",
+          "titel": "Rechteckerechner",
+          "text": "Rechteckerechner",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spiralblume_11",
+          "titel": "Spiralblume_11",
+          "text": "Spiralblume_11",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spirale_1",
+          "titel": "Spirale_1",
+          "text": "Spirale_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spirale_2",
+          "titel": "Spirale_2",
+          "text": "Spirale_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spirale_3",
+          "titel": "Spirale_3",
+          "text": "Spirale_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spirale_4",
+          "titel": "Spirale_4",
+          "text": "Spirale_4",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spirale_5",
+          "titel": "Spirale_5",
+          "text": "Spirale_5",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-spirale_6",
+          "titel": "Spirale_6",
+          "text": "Spirale_6",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-stern",
+          "titel": "Stern",
+          "text": "Stern",
+          "startcode": "from turtle import *\n\n",
+          "ziel": {
+            "elemente": [
+              {
+                "art": "linienzug",
+                "punkte": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    200.0,
+                    0.0
+                  ],
+                  [
+                    38.2,
+                    -117.6
+                  ],
+                  [
+                    100.0,
+                    72.6
+                  ],
+                  [
+                    161.8,
+                    -117.6
+                  ],
+                  [
+                    -0.0,
+                    -0.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "aufgabe-struktogramm_1",
+          "titel": "Struktogramm_1",
+          "text": "Struktogramm_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-struktogramm_2",
+          "titel": "Struktogramm_2",
+          "text": "Struktogramm_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-struktogramm_3",
+          "titel": "Struktogramm_3",
+          "text": "Struktogramm_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-struktogramm_4",
+          "titel": "Struktogramm_4",
+          "text": "Struktogramm_4",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-summe-natuerlicher-zahlen",
+          "titel": "Summe natürlicher Zahlen",
+          "text": "Summe natürlicher Zahlen",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-superhelix",
+          "titel": "Superhelix",
+          "text": "Superhelix",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-teilerliste",
+          "titel": "Teilerliste",
+          "text": "Teilerliste",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-test",
+          "titel": "Test",
+          "text": "Test",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-test-copy",
+          "titel": "Test (Copy)",
+          "text": "Test (Copy)",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-treppe",
+          "titel": "Treppe",
+          "text": "Treppe",
+          "startcode": "from turtle import *\n\n",
+          "ziel": {
+            "elemente": [
+              {
+                "art": "linienzug",
+                "punkte": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    20,
+                    0
+                  ],
+                  [
+                    20,
+                    10
+                  ],
+                  [
+                    40,
+                    10
+                  ],
+                  [
+                    40,
+                    20
+                  ],
+                  [
+                    60,
+                    20
+                  ],
+                  [
+                    60,
+                    30
+                  ],
+                  [
+                    80,
+                    30
+                  ],
+                  [
+                    80,
+                    40
+                  ],
+                  [
+                    100,
+                    40
+                  ],
+                  [
+                    100,
+                    50
+                  ],
+                  [
+                    120,
+                    50
+                  ],
+                  [
+                    120,
+                    60
+                  ],
+                  [
+                    140,
+                    60
+                  ],
+                  [
+                    140,
+                    70
+                  ],
+                  [
+                    160,
+                    70
+                  ],
+                  [
+                    160,
+                    80
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "aufgabe-treppe_2",
+          "titel": "Treppe_2",
+          "text": "Treppe_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-viertelkreise_1",
+          "titel": "Viertelkreise_1",
+          "text": "Viertelkreise_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-viertelkreise_2",
+          "titel": "Viertelkreise_2",
+          "text": "Viertelkreise_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-wuerfel",
+          "titel": "Würfel",
+          "text": "Würfel",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-wuerfeln_bis_zur_6",
+          "titel": "Würfeln bis zur 6",
+          "text": "Würfeln bis zur 6",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_1",
+          "titel": "Zeichnung_1",
+          "text": "Zeichnung_1",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_2",
+          "titel": "Zeichnung_2",
+          "text": "Zeichnung_2",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_3",
+          "titel": "Zeichnung_3",
+          "text": "Zeichnung_3",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_4",
+          "titel": "Zeichnung_4",
+          "text": "Zeichnung_4",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_6",
+          "titel": "Zeichnung_6",
+          "text": "Zeichnung_6",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_7",
+          "titel": "Zeichnung_7",
+          "text": "Zeichnung_7",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zeichnung_9",
+          "titel": "Zeichnung_9",
+          "text": "Zeichnung_9",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zielscheibe",
+          "titel": "Zielscheibe",
+          "text": "Zielscheibe",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zinseszinsrechner",
+          "titel": "Zinseszinsrechner",
+          "text": "Zinseszinsrechner",
+          "startcode": "from turtle import *\n\n"
+        },
+        {
+          "id": "aufgabe-zufallsreihenfolge",
+          "titel": "Zufallsreihenfolge",
+          "text": "Zufallsreihenfolge",
+          "startcode": "from turtle import *\n\n"
+        }
+      ]
+    }
+  ]
+}

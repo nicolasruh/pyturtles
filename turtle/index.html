@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turtle</title>
+<meta name="description" content="Mit Python und der Turtle zeichnen: direkt im Browser, ohne Installation und ohne Anmeldung.">
+<link rel="icon" href="assets/favicon.svg">
+<script>if(/[?&]arena(=|&|$)/.test(location.search))location.replace("arena.html"+location.hash);</script>
+<script src="assets/design-start.js"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="vendor/codemirror.css">
+<link rel="stylesheet" href="assets/basis.css">
+<link rel="stylesheet" href="assets/oberflaeche.css?v=6">
+<link rel="stylesheet" href="assets/turtle.css?v=7">
+<link rel="stylesheet" href="assets/designs.css?v=5">
+<link rel="stylesheet" href="assets/run.css?v=7">
+</head>
+<body>
+<script>if(new URLSearchParams(location.search).get("ansicht")==="run")document.body.classList.add("run-einbettung");</script>
+<div class="bk" id="bk">
+  <header class="bk-kopf-seite">
+    <span class="eyebrow">Turtle · Python programmieren</span>
+    <h1>Turtle</h1>
+    <a id="linkPortal" href="../?bereich=demos" hidden>← Zur Übersicht</a>
+    <p class="lead" id="lead">Schreiben Sie ein Python-Programm und lassen Sie die Turtle zeichnen. Läuft direkt im Browser, ohne Installation und ohne Anmeldung; Ihre Programme merkt sich nur dieser Browser.</p>
+    <div class="tu-kursleiste" id="kursLeiste" hidden>
+      <a class="bk-knopf" id="linkKursUebersicht" href="../?bereich=kurs" hidden>Übersicht</a>
+      <button type="button" class="bk-knopf" id="knopfKonzepte" aria-controls="doku" title="Konzepte in der Doku nachlesen">Konzepte</button>
+      <button type="button" class="bk-knopf" id="knopfBefehle" aria-controls="doku" title="Befehle in der Doku nachlesen">Befehle</button>
+      <button type="button" class="bk-knopf" id="knopfMenue" aria-haspopup="menu" aria-expanded="false" aria-label="Weitere Befehle">⋯</button>
+      <div class="tu-menue" id="menue" role="menu" hidden>
+        <button type="button" role="menuitem" id="knopfUebersicht" aria-haspopup="dialog">Kursübersicht</button>
+        <a role="menuitem" id="linkFrei" href="./">Ohne Kurs programmieren</a>
+      </div>
+    </div>
+    <div class="pixelrule" id="pixelrule" aria-hidden="true"></div>
+  </header>
+
+  <noscript><p class="oops">Diese Seite braucht JavaScript.</p></noscript>
+
+  <div class="tu-kurs" id="kurs" hidden>
+    <p class="bk-meldung fehler" id="kursFehler" role="alert" hidden></p>
+    <section class="bk-pfad" id="pfad" aria-label="Lernpfad" hidden>
+      <div class="bk-einheiten" id="einheiten" role="group" aria-label="Einheiten"></div>
+      <div class="bk-strecke" id="strecke"><div class="bk-abschnitte" id="abschnitte"></div></div>
+      <div class="bk-legende" aria-hidden="true">
+        <span><i class="g"></i>automatisch geprüft</span>
+        <span><i class="s"></i>selbst abgehakt</span>
+        <span><i class="a"></i>aktuelle Aufgabe</span>
+        <span><i class="k"></i>Selbstkontrolle</span>
+        <span>★ Zusatzaufgabe</span>
+      </div>
+    </section>
+
+    <section class="bk-aufgabe" id="aufgabe" aria-labelledby="aufgabeTitel" hidden>
+      <div class="tu-kartenkopf">
+        <h2 id="aufgabeTitel"><small id="aufgabeOrt"></small><span id="aufgabeName"></span></h2>
+        <div class="tu-navi">
+          <button type="button" class="bk-knopf" id="knopfZurueck">‹ Zurück</button>
+          <button type="button" class="bk-knopf" id="knopfWeiter">Weiter ›</button>
+        </div>
+        <button type="button" class="tu-einklappen" id="einklappen" aria-expanded="true" aria-controls="aufgabeInhalt">Einklappen ▴</button>
+      </div>
+      <div class="tu-karteninhalt" id="aufgabeInhalt">
+      <p class="tu-freigabe" id="freigabe" hidden></p>
+      <p class="tu-etiketten" id="etiketten" hidden></p>
+      <div class="tu-text" id="aufgabeText"></div>
+      <fieldset class="bk-frage tu-vorher" id="vorherBox" hidden>
+        <legend>Vorher: Ihre Vorhersage</legend>
+        <p class="bk-frage-text" id="vorherText"></p>
+        <div class="bk-frage-antworten" id="vorherAntworten"></div>
+        <div class="tu-vorher-fuss">
+          <p class="bk-frage-rueck" id="vorherRueck" role="status" aria-live="polite"></p>
+          <button type="button" class="bk-knopf tu-klein" id="vorherOhne">Ohne Vorhersage starten</button>
+        </div>
+      </fieldset>
+      <ol class="tu-fragen" id="fragen" hidden></ol>
+      <div class="tu-vorhersage" id="vorhersage" hidden>
+        <label for="vorhersageText">Ihre Vorhersage: Was wird dieses Programm zeichnen? Schreiben Sie es auf, bevor Sie «Start» drücken.</label>
+        <textarea id="vorhersageText" rows="2" spellcheck="true"></textarea>
+        <div class="tu-vergleich" id="vergleich" role="group" aria-label="Stimmte Ihre Vorhersage?"></div>
+      </div>
+      <ul class="tu-checkliste" id="checkliste" hidden></ul>
+      <div class="tu-ideen" id="ideen" hidden>
+        <p class="tu-ideen-titel">Ideenkarten: wenn Sie nicht weiterwissen</p>
+        <div class="tu-ideen-liste" id="ideenListe"></div>
+      </div>
+      <img class="tu-bild" id="aufgabeBild" alt="" hidden>
+      <p class="tu-weiter" id="weiterHinweis" hidden></p>
+      <details class="bk-hinweis" id="hinweisBox">
+        <summary>Hinweis anzeigen</summary>
+        <div id="hinweisListe"></div>
+        <button type="button" class="bk-knopf bk-tipp" id="knopfTipp">Noch ein Tipp</button>
+      </details>
+      <div class="tu-erledigt">
+        <label class="bk-nebel-schalter"><input type="checkbox" id="selbst"> Als erledigt markieren</label>
+        <span class="tu-status" id="aufgabeStatus" role="status" aria-live="polite"></span>
+      </div>
+      <div class="bk-challenge">
+        <button type="button" class="bk-knopf" id="aufgabeTeilen">Link zum Teilen kopieren</button>
+        <input type="text" class="bk-ch-link" id="aufgabeLink" readonly hidden aria-label="Link zur Aufgabe">
+        <p class="bk-ch-meldung" id="aufgabeMeldung" role="status" aria-live="polite" hidden></p>
+      </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bk-raster">
+    <section class="bk-bau" aria-labelledby="bauTitel">
+      <div class="tu-sektionkopf">
+        <h2 id="bauTitel">Programm</h2>
+        <span class="tu-schrift" role="group" aria-label="Schriftgrösse im Editor">
+          <button type="button" class="bk-knopf" id="schriftKleiner" title="Schrift kleiner" aria-label="Schrift kleiner">A−</button>
+          <button type="button" class="bk-knopf" id="schriftNormal" title="Normale Schriftgrösse"></button>
+          <button type="button" class="bk-knopf" id="schriftGroesser" title="Schrift grösser" aria-label="Schrift grösser">A+</button>
+        </span>
+        <button type="button" class="bk-knopf tu-vollbild" data-vollbild="programm" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="gross" d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/><path class="klein" d="M6 2v4H2M14 6h-4V2M10 14v-4h4M2 10h4v4"/></svg><span>Vollbild</span></button>
+      </div>
+
+      <div class="tu-kopf">
+        <input type="text" class="tu-name" id="name" maxlength="60" aria-label="Name des Programms" placeholder="Name des Programms">
+        <select class="tu-wahl" id="beispiele" aria-label="Beispiel öffnen"><option value="">Beispiele …</option></select>
+      </div>
+      <div class="bk-leiste">
+        <span class="tu-gespeichert" id="gespeichert" role="status" aria-live="polite"></span>
+        <span class="bk-leiste-knoepfe">
+          <button type="button" class="bk-knopf" id="knopfStartcode" hidden>Zurück zum Startcode</button>
+          <button type="button" class="bk-knopf" id="knopfNeu">Neu</button>
+          <button type="button" class="bk-knopf" id="knopfProgramme">Meine Programme</button>
+          <button type="button" class="bk-knopf" id="knopfSpeichernUnter">Speichern unter …</button>
+          <button type="button" class="bk-knopf tu-doku-knopf" id="knopfDoku" aria-controls="doku" aria-expanded="false" title="Befehle und Konzepte nachschlagen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5C2 2.7 2.7 2 3.5 2H7v12H3.5C2.7 14 2 13.3 2 12.5zM14 3.5c0-.8-.7-1.5-1.5-1.5H9v12h3.5c.8 0 1.5-.7 1.5-1.5z"/></svg>Doku</button>
+        </span>
+      </div>
+
+      <div class="tu-editor"><textarea id="code" aria-label="Python-Programm"></textarea></div>
+      <p class="tu-kurzhilfe" id="kurzhilfe" aria-live="polite"></p>
+
+      <div class="bk-challenge">
+        <button type="button" class="bk-knopf" id="knopfTeilen">Link zum Teilen kopieren</button>
+        <button type="button" class="bk-knopf" id="knopfLaden">Herunterladen (.py)</button>
+        <input type="text" class="bk-ch-link" id="teilenLink" readonly hidden aria-label="Link zum Programm">
+        <p class="bk-ch-meldung" id="teilenMeldung" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+
+    <section class="bk-lauf" aria-labelledby="laufTitel">
+      <div class="tu-sektionkopf">
+        <h2 id="laufTitel">Turtle-Feld</h2>
+        <button type="button" class="bk-knopf tu-vollbild" data-vollbild="feld" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="gross" d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/><path class="klein" d="M6 2v4H2M14 6h-4V2M10 14v-4h4M2 10h4v4"/></svg><span>Vollbild</span></button>
+      </div>
+      <div class="tu-buehne">
+        <label class="bk-nebel-schalter">
+          <input type="checkbox" id="koordinaten"> Koordinatensystem einblenden
+        </label>
+        <label class="bk-nebel-schalter" id="vorlageSchalter" hidden>
+          <input type="checkbox" id="vorlage"> Zielbild als Vorlage einblenden
+        </label>
+        <div class="tu-feld" id="feld">
+          <div class="tu-leer" id="leer"><span>Drücken Sie «Start».</span></div>
+          <svg class="tu-raster" id="raster" aria-hidden="true"></svg>
+          <div class="tu-maus" id="maus" aria-hidden="true" hidden></div>
+        </div>
+        <p class="bk-feldinfo tu-feldinfo" aria-live="polite"><span id="feldPos"></span><span id="feldZoom"></span></p>
+      </div>
+
+      <div class="tu-seite">
+        <div class="bk-steuerung">
+          <button type="button" class="bk-knopf primaer" id="knopfStart" title="Strg/⌘ + Eingabetaste startet neu">Start</button>
+          <button type="button" class="bk-knopf" id="knopfReset">Zurücksetzen</button>
+          <label class="bk-tempo">Tempo
+            <input type="range" id="tempo" min="1" max="7" step="1" value="3" aria-valuetext="mittel">
+            <span class="bk-tempo-skala" aria-hidden="true"><span>langsam</span><span>schnell</span></span>
+          </label>
+        </div>
+        <p class="bk-schritt" id="zustand" aria-live="polite"></p>
+
+        <div class="bk-meldung fehler" id="meldung" role="alert" hidden></div>
+        <div class="bk-meldung" id="vorherMeldung" role="status" aria-live="polite" hidden></div>
+        <div class="bk-meldung" id="pruefung" role="status" aria-live="polite" hidden></div>
+        <fieldset class="bk-frage" id="nachherBox" hidden>
+          <legend>Nachher: Frage zum Programm</legend>
+          <p class="bk-frage-text" id="nachherText"></p>
+          <div class="bk-frage-antworten" id="nachherAntworten"></div>
+          <p class="bk-frage-rueck" id="nachherRueck" role="status" aria-live="polite"></p>
+        </fieldset>
+        <div class="bk-meldung" id="frageWerkzeug" hidden>
+          <strong>Fragen-Werkzeug</strong>
+          <p>Schlüssel für «richtig» bei «vorher» und «nachher» in kurs.json.</p>
+          <div class="tu-fw">
+            <label>Aufgabe (id) <input type="text" id="fwId" autocomplete="off" spellcheck="false"></label>
+            <label>Frage <select id="fwArt"><option value="vorher">vorher</option><option value="nachher">nachher</option></select></label>
+            <label>Richtige Antwort <input type="text" id="fwWert" autocomplete="off" spellcheck="false" placeholder="Nummer (1, 2 …) oder Zahl"></label>
+            <label><input type="checkbox" id="fwZahl"> Zahl-Frage</label>
+          </div>
+          <p class="tu-fw-aus">«richtig»: <code id="fwAus">–</code></p>
+        </div>
+        <div class="bk-meldung" id="zielWerkzeug" hidden>
+          <strong>Zielbild-Werkzeug</strong>
+          <p>Nach jedem Lauf steht hier die Zeichnung als «ziel» für kurs.json.</p>
+          <label class="bk-nebel-schalter"><input type="checkbox" id="zielFarbe"> Farben übernehmen</label>
+          <textarea class="tu-zieltext" id="zielText" readonly rows="6" aria-label="Zielbild als JSON"></textarea>
+          <button type="button" class="bk-knopf" id="zielKopieren">Kopieren</button>
+        </div>
+
+        <div class="tu-ausgabe-kopf"><h2 id="ausgabeTitel">Ausgabe</h2></div>
+        <pre class="tu-ausgabe" id="ausgabe" aria-labelledby="ausgabeTitel" aria-live="polite"></pre>
+        <div class="tu-eingabe" id="eingabeZeile" hidden>
+          <input type="text" id="eingabe" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Eingabe für input()">
+          <button type="button" class="bk-knopf primaer" id="knopfEingabe">Senden</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<aside class="tu-doku" id="doku" aria-labelledby="dokuTitel" hidden>
+  <div class="tu-doku-kopf">
+    <h2 id="dokuTitel">Doku</h2>
+    <button type="button" class="bk-knopf" id="dokuZu" title="Doku schliessen (Esc)">Schliessen</button>
+  </div>
+  <div class="tu-doku-reiter" role="group" aria-label="Bereich der Doku">
+    <button type="button" class="bk-reihe" id="dokuReiterBefehle" aria-pressed="true" title="Kurzreferenz: Aufruf, Erklärung, Beispiel">Befehle</button>
+    <button type="button" class="bk-reihe" id="dokuReiterKonzepte" aria-pressed="false" title="Erklärungen mit Beispielen und Stolpersteinen">Konzepte</button>
+  </div>
+  <div class="tu-doku-suchzeile">
+    <input type="search" class="tu-doku-suche" id="dokuSuche" placeholder="Suchen, z. B. Kreis, Schleife" aria-label="In Befehlen und Konzepten suchen" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <select class="tu-wahl" id="dokuGruppe" aria-label="Zu einer Gruppe springen"><option value="">Gruppe …</option></select>
+  </div>
+  <p class="tu-doku-info" id="dokuInfo" role="status" aria-live="polite"></p>
+  <div class="tu-doku-liste" id="dokuListe"></div>
+</aside>
+
+<dialog class="bk-bild tu-dialog" id="rueckfrageDialog" aria-labelledby="rueckfrageTitel" aria-describedby="rueckfrageText">
+  <button type="button" class="dialog-schliessen" aria-label="Schliessen">×</button>
+  <h2 id="rueckfrageTitel">Bestätigen</h2>
+  <p id="rueckfrageText"></p>
+  <form method="dialog" id="rueckfrageForm">
+    <label id="rueckfrageEingabe" hidden><span id="rueckfrageLabel">Name</span>
+      <input id="rueckfrageWert" type="text" maxlength="60" autocomplete="off">
+    </label>
+    <div class="bk-bild-knoepfe">
+      <button type="submit" class="bk-knopf primaer" value="ja">OK</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="bk-bild tu-dialog" id="programmeDialog" aria-labelledby="programmeTitel">
+  <h2 id="programmeTitel">Meine Programme</h2>
+  <p class="bk-bild-hilfe">Die Programme liegen nur in diesem Browser. Sichern Sie wichtige Programme zusätzlich als Datei.</p>
+  <label>Herkunft
+    <select id="programmFilter" class="tu-wahl">
+      <option value="">Alle Programme</option>
+      <option value="demo">Demos</option>
+      <option value="aufgabe">Aufgaben</option>
+      <option value="kurs">Kursaufgaben</option>
+      <option value="beispiel">Beispiele</option>
+      <option value="eigen">Eigene</option>
+    </select>
+  </label>
+  <ul class="tu-liste" id="liste"></ul>
+  <div class="bk-bild-knoepfe">
+    <button type="button" class="bk-knopf" id="knopfOeffnen">Datei öffnen (.py, .json)</button>
+    <button type="button" class="bk-knopf" id="knopfSichern">Alle sichern (.json)</button>
+    <button type="button" class="bk-knopf" id="programmeZu">Schliessen</button>
+  </div>
+  <input type="file" id="datei" accept=".py,.txt,.json,text/plain,application/json" hidden>
+</dialog>
+
+<dialog class="bk-bild tu-dialog" id="importDialog" aria-labelledby="importTitel">
+  <h2 id="importTitel">Programm erhalten</h2>
+  <p class="bk-bild-hilfe" id="importText"></p>
+  <pre class="tu-vorschau" id="importCode"></pre>
+  <div class="bk-bild-knoepfe">
+    <button type="button" class="bk-knopf primaer" id="importJa">Übernehmen</button>
+    <button type="button" class="bk-knopf" id="importNein">Ablehnen</button>
+  </div>
+</dialog>
+
+<dialog class="bk-bild tu-dialog tu-uebersicht" id="uebersichtDialog" aria-labelledby="uebersichtTitel">
+  <div class="tu-dialogkopf">
+    <h2 id="uebersichtTitel">Kursübersicht</h2>
+    <button type="button" class="bk-knopf" id="uebersichtZu">Schliessen</button>
+  </div>
+  <div class="tu-ue-gitter" id="uebersichtGitter"></div>
+</dialog>
+
+<div class="bk-schild" id="schild" aria-hidden="true" hidden></div>
+
+
+<script src="vendor/codemirror.js"></script>
+<script src="vendor/python.js"></script>
+<script src="vendor/closebrackets.js"></script>
+<script src="vendor/matchbrackets.js"></script>
+<script src="vendor/lz-string.min.js"></script>
+<script src="assets/beispiele.js"></script>
+<script src="assets/fehlerhilfe.js"></script>
+<script src="assets/befehle.js"></script>
+<script src="assets/kurs.js"></script>
+<script src="assets/kursuebersicht.js?v=7"></script>
+<script src="assets/kursspeicher.js"></script>
+<script src="assets/pruefung.js"></script>
+<script src="assets/overlays.js?v=6"></script>
+<script src="assets/app.js?v=7"></script>
+<script src="assets/kursmodus.js?v=7"></script>
+<script src="assets/doku.js?v=7"></script>
+<script src="assets/design.js"></script>
+<script src="assets/run-einbettung.js?v=4"></script>
+</body>
+</html>

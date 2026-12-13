@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Python programmieren lernen mit PyTurtles</title>
+  <link rel="stylesheet" href="kurs.css?v=7">
+  <link rel="stylesheet" href="turtle/assets/designs.css">
+</head>
+<body>
+<main class="seite">
+  <header class="kopf">
+    <h1>Python programmieren lernen mit PyTurtles</h1>
+    <nav class="bereichsnavigation" aria-label="Bereiche">
+      <a href="?bereich=demos" data-bereich="demos">Demos</a>
+      <a href="?bereich=aufgaben" data-bereich="aufgaben">Aufgaben</a>
+      <a href="?bereich=kurs" data-bereich="kurs">Kurs</a>
+      <a href="turtle/">Editor</a>
+    </nav>
+    <p class="design-status" id="designStatus" role="status" aria-live="polite"></p>
+  </header>
+
+  <p class="ladefehler" id="ladefehler" role="alert" hidden></p>
+
+  <section id="bereich-demos" aria-labelledby="demos" hidden>
+    <h2 id="demos">Demos</h2>
+    <p class="hinweis">Programme entdecken und verändern.</p>
+    <ol class="demoliste" id="demoliste"></ol>
+  </section>
+
+  <section id="bereich-aufgaben" aria-labelledby="aufgaben" hidden>
+    <h2 id="aufgaben">Aufgaben</h2>
+    <p class="hinweis">Selbstständig üben und eigene Lösungen entwickeln.</p>
+    <div class="filter">
+      <label>Schwierigkeit
+        <select id="schwierigkeit">
+          <option value="">Alle</option>
+        </select>
+      </label>
+      <label>Konzept
+        <select id="konzept">
+          <option value="">Alle</option>
+        </select>
+      </label>
+      <label>Sortieren
+        <select id="sortierung">
+          <option value="titel">Name</option>
+          <option value="stufe">Schwierigkeit, dann Name</option>
+        </select>
+      </label>
+    </div>
+    <div class="karten" id="aufgabenliste"></div>
+    <p id="keine-treffer" hidden>Keine Aufgaben für diese Auswahl.</p>
+  </section>
+  <section id="bereich-kurs" aria-labelledby="kurs" hidden>
+    <h2 id="kurs">Kurs</h2>
+    <p class="hinweis">Schritt für Schritt durch Einheiten und Übungen.</p>
+    <p id="kurstitel"></p>
+    <div class="tu-ue-gitter" id="kursuebersicht"></div>
+  </section>
+</main>
+<script src="turtle/assets/run-fortschritt.js"></script>
+<script src="turtle/assets/befehle.js"></script>
+<script src="turtle/assets/kurs.js"></script>
+<script src="turtle/assets/kursuebersicht.js?v=7"></script>
+<script src="kurs-design.js"></script>
+<script src="uebersicht.js?v=7"></script>
+</body>
+</html>
