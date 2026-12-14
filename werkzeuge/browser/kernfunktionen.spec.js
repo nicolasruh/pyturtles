@@ -1,5 +1,151 @@
 const { test, expect } = require("@playwright/test");
 
+test("Ansichtsumschalter, Demo-Reihenfolge und Filter entfernen", async ({ page }) => {
+  await page.goto("/?bereich=demos");
+  const titel = await page.locator(".demo-inhalt strong").allTextContents();
+  expect(titel).toHaveLength(12);
+  expect(titel.slice(-3)).toEqual(["Zahlenraten", "Farblisten", "Objekte"]);
+  expect(titel.some(t => t.includes("Entwurf"))).toBe(false);
+  await expect(page.getByRole("group", { name: "Ansicht wechseln" }).locator("a")).toHaveCount(3);
+  const editor = page.locator(".editorlink");
+  const schalter = await page.locator(".ansichtsumschalter").boundingBox();
+  expect((await editor.boundingBox()).x).toBeGreaterThan(schalter.x + schalter.width);
+  await page.goto("/?bereich=aufgaben&konzept=Farben&schwierigkeit=1");
+  await expect(page.locator("#konzept")).toHaveValue("Farben");
+  await page.locator("#sortierung").selectOption("stufe");
+  await page.locator("#filterEntfernen").click();
+  await expect(page.locator("#schwierigkeit")).toHaveValue("");
+  await expect(page.locator("#konzept")).toHaveValue("");
+  await expect(page.locator("#sortierung")).toHaveValue("stufe");
+  await expect(page.locator(".karte:visible")).toHaveCount(79);
+  expect(new URL(page.url()).searchParams.has("konzept")).toBe(false);
+  expect(new URL(page.url()).searchParams.has("schwierigkeit")).toBe(false);
+  await expect(page.locator("#filterEntfernen")).toBeDisabled();
+  const controls = await page.locator(".filter > *").evaluateAll(elements =>
+    elements.map(e => Math.round(e.getBoundingClientRect().top + e.getBoundingClientRect().height / 2)));
+  expect(Math.max(...controls) - Math.min(...controls)).toBeLessThan(2);
+  await page.setViewportSize({ width: 375, height: 800 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
+});
+
+test("Aufgabenbilder und Erweiterungen haben kompakte, vergrösserbare Vorschauen", async ({ page }) => {
+  await page.goto("/einheit.html?typ=aufgabe&slug=dashdot");
+  await page.locator(".erweiterungen-kopf").click();
+  const bilder = page.locator(".bildvorschau");
+  expect(await bilder.count()).toBeGreaterThan(1);
+  const ziel = await bilder.first().boundingBox();
+  const erweiterung = await bilder.nth(1).boundingBox();
+  expect(erweiterung.width).toBeCloseTo(ziel.width, 0);
+  expect(erweiterung.height).toBeCloseTo(ziel.height, 0);
+  const dialog = page.locator(".bilddialog");
+  for (const [index, methode] of ["x", "escape", "hintergrund"].entries()) {
+    const bild = bilder.nth(index === 0 ? 0 : 1);
+    await bild.click();
+    await expect(dialog).toBeVisible();
+    const box = await dialog.boundingBox();
+    expect(Math.abs(box.x + box.width / 2 - 640)).toBeLessThan(2);
+    expect(Math.abs(box.y + box.height / 2 - 400)).toBeLessThan(2);
+    expect((await dialog.locator("img").boundingBox()).width).toBeGreaterThan(ziel.width);
+    if (methode === "x") await dialog.getByRole("button", { name: "Schliessen", exact: true }).click();
+    else if (methode === "escape") await page.keyboard.press("Escape");
+    else await page.mouse.click(2, 2);
+    await expect(dialog).toBeHidden();
+    await expect(bild).toBeFocused();
+  }
+  await page.frameLocator("#editor").locator("#knopfDoku").click();
+  await bilder.nth(1).click();
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  await expect(page.locator("#editorOverlays #doku")).toBeVisible();
+});
+
+test("Doku bleibt im Programm-Vollbild rechts über dem Turtle-Feld erreichbar", async ({ page, browserName }) => {
+  for (const url of ["/turtle/", "/einheit.html?typ=demo&slug=stern", "/einheit.html?typ=aufgabe&slug=quadrat",
+    "/turtle/?kurs=inhalte/sma&aufgabe=erste-striche"]) {
+    await page.goto(url);
+    const eingebettet = url.startsWith("/einheit");
+    const editor = eingebettet ? page.frameLocator("#editor") : page;
+    await expect(editor.locator("#name")).not.toHaveValue("");
+    await editor.locator('.tu-vollbild[data-vollbild="programm"]').click();
+    await expect(editor.locator("body")).toHaveAttribute("data-vollbild", "programm");
+    if (browserName === "chromium") {
+      await expect.poll(() => editor.locator("body").evaluate(() => !!document.fullscreenElement)).toBe(true);
+    }
+    await expect(editor.locator(".tu-sektionkopf #knopfDoku")).toBeVisible();
+    await editor.locator("#knopfDoku").click();
+    const panel = eingebettet ? editor.locator("#editorOverlays #doku") : page.locator("#doku");
+    await expect(panel).toBeVisible();
+    const box = await panel.boundingBox();
+    const feld = await editor.locator(".bk-lauf").boundingBox();
+    expect(box.x + box.width).toBeCloseTo(await editor.locator("body").evaluate(() => innerWidth), 0);
+    expect(box.x).toBeLessThan(feld.x + feld.width);
+    await panel.locator("#dokuZu").click();
+    await expect(panel).toBeHidden();
+    await editor.locator('.tu-vollbild[data-vollbild="programm"]').click();
+    await expect(editor.locator("body")).not.toHaveAttribute("data-vollbild");
+    await editor.locator("#knopfDoku").click();
+    await expect(page.locator(eingebettet ? "#editorOverlays #doku" : "#doku")).toBeVisible();
+  }
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.goto("/einheit.html?typ=demo&slug=stern");
+  const editor = page.frameLocator("#editor");
+  await expect(editor.locator("#name")).toHaveValue("my Stern");
+  await editor.locator("body").evaluate(() => {
+    document.documentElement.requestFullscreen = undefined;
+    document.documentElement.webkitRequestFullscreen = undefined;
+  });
+  await editor.locator('.tu-vollbild[data-vollbild="programm"]').click();
+  await expect(editor.locator("#knopfDoku")).toBeVisible();
+  await editor.locator("#knopfDoku").click();
+  await expect(page.locator("#editorOverlays #doku")).toBeVisible();
+});
+
+test("Objekte: autonomes Muster, Pfeiltasten, Maus ohne Klick und Pause", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", error => errors.push(error.message));
+  await page.goto("/einheit.html?typ=demo&slug=objekte");
+  const editor = page.frameLocator("#editor");
+  await expect(editor.locator("#name")).toHaveValue("my Objekte");
+  await editor.locator("#knopfStart").click();
+  const feld = editor.frameLocator("#feld iframe");
+  await expect.poll(() => feld.locator("body").evaluate(() => {
+    const hauptmodul = window.Sk && Sk.sysmodules.mp$lookup(new Sk.builtin.str("__main__"));
+    window.demoGlobals = hauptmodul && hauptmodul.$d;
+    return !!(window.demoGlobals && demoGlobals.folger && demoGlobals.muster);
+  })).toBe(true);
+  const stand = name => feld.locator("body").evaluate((element, name) => {
+    const t = demoGlobals[name].instance;
+    return { x: t._x, y: t._y, winkel: t._angle };
+  }, name);
+  const vorher = await stand("zeichner");
+  await expect.poll(() => stand("zeichner")).not.toEqual(vorher);
+  expect(await stand("spieler")).toMatchObject({ x: 80, y: -100 });
+  await page.keyboard.press("ArrowUp");
+  await expect.poll(async () => (await stand("spieler")).x).toBeCloseTo(100, 0);
+  await page.keyboard.press("ArrowLeft");
+  await expect.poll(async () => (await stand("spieler")).winkel).toBeCloseTo(30, 0);
+  const frame = editor.locator("#feld iframe");
+  await frame.scrollIntoViewIfNeeded();
+  const box = await frame.boundingBox();
+  await page.mouse.move(box.x + box.width * .75, box.y + box.height * .4);
+  await expect.poll(async () => Math.abs((await stand("folger")).x - 125)).toBeLessThan(2);
+  await expect.poll(async () => Math.abs((await stand("folger")).y - 50)).toBeLessThan(2);
+  await page.mouse.move(box.x + box.width * .3, box.y + box.height * .6);
+  await expect.poll(async () => Math.abs((await stand("folger")).x + 100)).toBeLessThan(2);
+  await expect.poll(async () => Math.abs((await stand("folger")).y + 50)).toBeLessThan(2);
+  await editor.locator("#knopfStart").click();
+  await expect(editor.locator("#knopfStart")).toHaveText("Weiter");
+  // Let an already dispatched callback reach its suspension before measuring.
+  await page.waitForTimeout(200);
+  const pausiert = await stand("zeichner");
+  await page.waitForTimeout(300);
+  expect(await stand("zeichner")).toEqual(pausiert);
+  await editor.locator("#knopfStart").click();
+  await expect.poll(() => stand("zeichner")).not.toEqual(pausiert);
+  await expect(editor.locator("#meldung")).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
 test("Alle Demos laden; Empfehlungen öffnen die passende Doku", async ({ page }) => {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));

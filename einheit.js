@@ -192,7 +192,7 @@
     var konzepteZeile = gruppe("Benutzte Konzepte");
     var titel = { befehle: "Befehle", schleifen: "Schleifen", variablen: "Variablen", farben: "Farben",
       modulo: "Modulo", verzweigungen: "Verzweigungen", zufall: "Zufall", funktionen: "Funktionen",
-      listen: "Listen", eingaben: "Eingaben" };
+      listen: "Listen", eingaben: "Eingaben", objekte: "Mehrere Turtles (Objekte)", ereignisse: "Tasten, Klicks, Timer", animation: "Animation" };
     empfehlung.konzepte.forEach(function (id, index) {
       if (index) konzepteZeile.appendChild(document.createTextNode(" · "));
       var link = textElement("a", titel[id]);
@@ -339,6 +339,38 @@
     });
   }
 
+  function bildvorschauen() {
+    var dialog = document.createElement("dialog");
+    dialog.className = "bilddialog";
+    dialog.setAttribute("aria-label", "Vergrösserte Vorlage");
+    var schliessen = textElement("button", "×");
+    schliessen.type = "button";
+    schliessen.setAttribute("aria-label", "Schliessen");
+    schliessen.title = "Schliessen (Esc)";
+    var gross = document.createElement("img");
+    dialog.append(schliessen, gross);
+    document.body.appendChild(dialog);
+    schliessen.addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("click", function (event) {
+      if (event.target !== dialog) return;
+      var r = dialog.getBoundingClientRect();
+      if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+    });
+    abschnitte.querySelectorAll(".aufgabenziel img, .erweiterungstext img").forEach(function (bild) {
+      var knopf = document.createElement("button");
+      knopf.type = "button";
+      knopf.className = "bildvorschau";
+      knopf.setAttribute("aria-label", (bild.alt || "Vorlage") + " vergrössern");
+      bild.before(knopf);
+      knopf.appendChild(bild);
+      knopf.addEventListener("click", function () {
+        gross.src = bild.src;
+        gross.alt = bild.alt || "Vorlage";
+        dialog.showModal();
+      });
+    });
+  }
+
   function render(item, items) {
     var index = items.indexOf(item);
     erzeugeNavigation(items, index);
@@ -391,6 +423,7 @@
     }
 
     Array.from(abschnitte.querySelectorAll(":scope > details")).forEach(accordion);
+    bildvorschauen();
 
     var iframe = document.getElementById("editor");
     iframe.title = "Turtle-Editor zur " + (istDemo ? "Demo " : "Aufgabe ") + item.titel;

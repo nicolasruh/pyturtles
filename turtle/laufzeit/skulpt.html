@@ -141,6 +141,8 @@
   //    (sonst wirken Tasten erst nach einem Klick ins Feld).
   // 7. Farben wie color(0, 255, 127) ohne colormode(255): Ist ein Wert grösser als 1, gilt
   //    0 … 255 (so hat es Trinket gehalten); color(1, 1, 1) bleibt Weiss wie in Python.
+  // 8. onmousemove nutzt dieselben Koordinaten und Callback-/Pause-Regeln wie Klicks,
+  //    reagiert auf dem Screen aber ohne gedrückte Maustaste; Turtle-Dragging bleibt unverändert.
   (function anpassen() {
     var pfad = "src/lib/turtle.js", q = Sk.builtinFiles.files[pfad];
     var ersatz = [
@@ -154,11 +156,13 @@
       ["e.$listen=function(){this._createKeyUpListener(),", "e.$listen=function(){focusTurtle(!0),this._createKeyUpListener(),"],
       ["e.$ontimer=function(e,t){", "e.$ontimer=function(e,t){Sk.TurtleGraphics.ereignis();"],
       ["e.$onscreenclick=function(e,t,r){", "e.$onscreenclick=function(e,t,r){Sk.TurtleGraphics.ereignis();"],
+      ["e.$onscreenclick.minArgs=1,", 'e.$onmousemove=function(e){Sk.TurtleGraphics.ereignis();this.getManager("mousemove").addHandler(e)},e.$onmousemove.minArgs=1,e.$onmousemove.co_varnames=["method"],e.$onscreenclick.minArgs=1,'],
+      ['"mousemove"===t&&o[l].canMove()', '"mousemove"===t&&(o[l]._target===getScreen()||o[l].canMove())'],
       ["e.$onclick=function(e,t,r){", "e.$onclick=function(e,t,r){Sk.TurtleGraphics.ereignis();", true],
       ["t.constructor===Array&&t.length){if(255===e){", "t.constructor===Array&&t.length){if(255===e||Sk.TurtleGraphics.ueber1(t)){"],
       ["var u,m=e._computed_speed,", "var u,m=Sk.TurtleGraphics.tempo(e._computed_speed),"],
       ['addModuleMethod(Screen,y,"$title",getScreen),', 'addModuleMethod(Screen,y,"$title",getScreen),' +
-        ["bgcolor", "bgpic", "exitonclick", "listen", "onkey", "onscreenclick", "ontimer", "clearscreen",
+        ["bgcolor", "bgpic", "exitonclick", "listen", "onkey", "onscreenclick", "onmousemove", "ontimer", "clearscreen",
          "resetscreen", "register_shape", "addshape", "getshapes", "turtles"].map(function (n) {
           return 'addModuleMethod(Screen,y,"$' + n + '",getScreen),';
         }).join("")],

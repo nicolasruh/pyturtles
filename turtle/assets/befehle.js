@@ -107,6 +107,8 @@
     [["listen"], "listen()", "Ab jetzt auf Tasten achten (nach onkey).", { such: "taste tastatur", siehe: ["onkey"] }],
     [["onscreenclick"], "onscreenclick(fun)", "Ruft fun(x, y) bei einem Klick ins Feld auf; x und y sind die Koordinaten des Klicks.",
       { such: "klick maus klicken feld", siehe: ["onclick", "goto"] }],
+    [["onmousemove"], "onmousemove(fun)", "Ruft fun(x, y) bei Mausbewegungen im Feld auf, ohne Klick. PyTurtles-Erweiterung, nicht Teil der Standard-Turtle-Bibliothek; onmousemove(None) meldet den Befehl ab.",
+      { bsp: "folger = Turtle()\nfolger.penup()\n\ndef folgen(x, y):\n    folger.goto(x, y)\n\nonmousemove(folgen)", such: "maus bewegen folgen mauszeiger", siehe: ["onscreenclick", "Turtle", "goto"] }],
     [["onclick"], "onclick(fun)", "Ruft fun(x, y) bei einem Klick auf die Turtle auf.", { such: "klick maus klicken turtle", siehe: ["onscreenclick"] }],
     [["ontimer"], "ontimer(fun, t)", "Ruft «fun» einmal nach «t» Millisekunden auf; für einen Takt ruft fun selbst wieder ontimer auf.",
       { such: "zeit timer takt warten später animation", siehe: ["onkey", "def"] }],

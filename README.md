@@ -5,8 +5,10 @@
 **Repository:** <https://github.com/nicolasruh/pyturtles>
 
 Vorschlag für eine gemeinsame Oberfläche mit den Ansichten Demos, Aufgaben und
-Kurs sowie einem freien Editor. Die 12 Demos und 79 Aufgaben stammen aus
-`RessourcenOinf/`. Der geführte Beispielkurs ist eine lokale Kopie von
+Kurs sowie einem freien Editor. 11 ursprüngliche Demos und 79 Aufgaben stammen
+aus `RessourcenOinf/`; die neue zwölfte Demo «Objekte» ergänzt drei gleichzeitig
+aktive Turtles (Muster, Pfeiltasten, Mausfolger). Die Entwurfsdemo entfällt,
+«Zahlenraten» steht vor «Farblisten». Der geführte Beispielkurs ist eine lokale Kopie von
 `turtle-aufgaben-main/beispiel/kurs.json` in `inhalte/sma/kurs.json`. Der
 Editor in `turtle/` ist eine angepasste Kopie; die Originalordner bleiben
 unverändert.
@@ -53,6 +55,12 @@ Farben und Schrift der eingebetteten Doku folgen dem Editor auch beim Wechsel
 des Betriebssystem-Farbschemas. Der Fokus kehrt zum Auslöser zurück.
 «Benutzte Konzepte» öffnet die passende Doku; Tags und Sterne öffnen gefilterte
 Aufgabenübersichten.
+Die Ansichten bilden einen gemeinsamen Umschalter, der Editor ist ein separater
+Knopf rechts. «Filter entfernen» setzt die Aufgabenfilter zurück, nicht die
+Sortierung. In Aufgaben öffnen Ziel- und Erweiterungsbilder per Klick eine
+zentrierte Vergrösserung (×, Esc oder Hintergrundklick zum Schliessen).
+Auch im Programm-Vollbild ist «Doku» erreichbar und überlagert rechts das
+Turtle-Feld.
 Im Kurs führt «Übersicht» zur Kursansicht der Hauptseite; «Konzepte» und
 «Befehle» öffnen die Doku. Unter «⋯» liegen «Kursübersicht» (Overlay) und
 «Ohne Kurs programmieren». Kurs-, Reihen- und Abschnittstitel sind wie die
@@ -86,6 +94,10 @@ Nach Änderungen an den Quellen kann die Kursdaten-Datei mit
 `python3 werkzeuge/erzeuge_kurs.py` neu erzeugt werden. Der Generator benötigt
 die Pakete aus `werkzeuge/requirements.txt`; Trinket-Programme werden nur mit
 `--aktualisiere-demos` erneut aus dem Netz geladen.
+Unveröffentlichte Demos werden ausgelassen. Lokaler Demo-Code in `main.py`
+neben der Markdown-Quelle hat Vorrang vor den heruntergeladenen Programmen.
+Die Demo «Objekte» nutzt `onmousemove(fun)`: eine in der Doku gekennzeichnete
+PyTurtles-Erweiterung für Mausbewegungen ohne Klick, nicht Standard-Python.
 Die Fortschrittsspeicherung lässt sich mit `node --test werkzeuge/test_run.js`
 prüfen.
 

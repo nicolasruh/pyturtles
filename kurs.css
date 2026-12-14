@@ -18,9 +18,13 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .seite > section { margin-top: 32px; }
 .kopf { border-bottom: 4px solid var(--accent); padding-bottom: 18px; }
 .kopf p { margin: 8px 0 0; }
-.bereichsnavigation { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-.bereichsnavigation a { padding: 7px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); text-decoration: none; font-weight: 600; }
-.bereichsnavigation a[aria-current="page"] { color: #fff; background: var(--accent); border-color: var(--accent); }
+.bereichsnavigation { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.ansichtsumschalter { display: flex; flex: 0 1 660px; padding: 4px; gap: 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--accent-soft); }
+.bereichsnavigation a { padding: 9px 18px; border-radius: 6px; text-decoration: none; font-weight: 600; text-align: center; }
+.ansichtsumschalter a { flex: 1; font-size: 1.05rem; }
+.ansichtsumschalter a:hover { background: var(--surface); }
+.ansichtsumschalter a[aria-current="page"] { color: #fff; background: var(--accent); box-shadow: 0 1px 3px #0002; }
+.bereichsnavigation .editorlink { margin-left: auto; border: 1px solid var(--accent); background: var(--surface); }
 h1, h2, h3 { line-height: 1.2; }
 h1 { font-size: 2rem; margin: 4px 0; }
 h2 { font-size: 1.35rem; }
@@ -44,9 +48,12 @@ h2 { font-size: 1.35rem; }
 .demolink { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 10px 0; text-decoration: none; }
 .demo-inhalt { display: flex; flex-direction: column; }
 .demolink:hover strong { text-decoration: underline; }
-.filter { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 16px 0; }
+.filter { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 16px 0; padding: 12px 14px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; background: var(--accent-soft); }
 .filter label { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; font-size: .88rem; font-weight: 600; }
 .filter select { min-width: 0; }
+.filter button { margin-left: auto; border: 1px solid var(--accent); border-radius: 6px; padding: 8px 10px; background: var(--surface); color: var(--accent); font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer; }
+.filter button:disabled { border-color: var(--line); color: var(--ink-soft); opacity: .65; cursor: default; }
+.filter button:not(:disabled):hover { background: var(--accent); color: #fff; }
 select { min-width: 125px; padding: 8px 30px 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
 .karten { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .karte { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
@@ -128,6 +135,13 @@ select { min-width: 125px; padding: 8px 30px 8px 10px; border: 1px solid var(--l
 .aufgabentext { flex: 1; min-width: 0; }
 .aufgabenziel { flex: 0 1 260px; min-width: 0; text-align: right; }
 .aufgabenziel img { display: inline-block; max-width: 100%; max-height: 220px; object-fit: contain; }
+.aufgabenziel .bildvorschau, .erweiterungstext .bildvorschau { width: min(260px, 100%); }
+.bildvorschau { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; vertical-align: middle; }
+.bildvorschau img { display: block; width: auto; height: auto; max-width: 100%; max-height: 220px; object-fit: contain; }
+.bilddialog { position: fixed; inset: 0; width: fit-content; max-width: 94vw; max-height: 94dvh; padding: 44px 16px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.bilddialog::backdrop { background: #0009; }
+.bilddialog img { display: block; width: auto; height: auto; max-width: calc(94vw - 34px); max-height: calc(94dvh - 62px); object-fit: contain; }
+.bilddialog button { position: absolute; top: 4px; right: 6px; width: 36px; height: 36px; border: 0; background: transparent; color: inherit; font-size: 26px; cursor: pointer; }
 .aufgabe-erledigt { display: flex; align-items: center; gap: 8px; margin-top: 16px; color: var(--ink); font-weight: 600; cursor: pointer; }
 .aufgabe-erledigt input { width: 20px; height: 20px; accent-color: var(--ok); }
 .pruefhinweis { color: var(--ink-soft); font-size: .82rem; }
@@ -168,6 +182,8 @@ html[data-design="winter"] .kopf { border-image: linear-gradient(90deg, #1a68a0,
   .demolink { align-items: flex-start; flex-direction: column; gap: 4px; }
 }
 @media (max-width: 480px) {
+  .ansichtsumschalter { flex-basis: 100%; }
+  .ansichtsumschalter a { padding: 9px 12px; }
   .erweiterungszeile { flex-direction: column; gap: 8px; }
   .aufgabenstellung { flex-direction: column; }
   .aufgabenziel { flex-basis: auto; align-self: center; text-align: center; }

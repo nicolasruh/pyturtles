@@ -6,6 +6,7 @@
   var schwierig = document.getElementById("schwierigkeit");
   var konzept = document.getElementById("konzept");
   var sortierung = document.getElementById("sortierung");
+  var filterEntfernen = document.getElementById("filterEntfernen");
   var ladefehler = document.getElementById("ladefehler");
   var keineTreffer = document.getElementById("keine-treffer");
   var daten = null;
@@ -204,6 +205,13 @@
       liste.appendChild(karte);
     });
     keineTreffer.hidden = sichtbar !== 0;
+    filterEntfernen.disabled = !schwierig.value && !konzept.value;
+    var url = new URL(location.href);
+    [["schwierigkeit", schwierig.value], ["konzept", konzept.value]].forEach(function (filter) {
+      if (filter[1]) url.searchParams.set(filter[0], filter[1]);
+      else url.searchParams.delete(filter[0]);
+    });
+    history.replaceState(null, "", url);
   }
 
   function kursAufgabeUrl(a, r) {
@@ -231,6 +239,11 @@
 
   [schwierig, konzept, sortierung].forEach(function (feld) {
     feld.addEventListener("change", aktualisieren);
+  });
+  filterEntfernen.addEventListener("click", function () {
+    schwierig.value = "";
+    konzept.value = "";
+    aktualisieren();
   });
   window.addEventListener("storage", function (event) {
     if (daten && (event.key === window.RunFortschritt.schluessel ||

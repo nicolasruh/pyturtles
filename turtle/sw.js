@@ -8,7 +8,7 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "turtle-run-v7";
+var VERSION = "turtle-run-v8";
 var DATEIEN = [
   "./",
   "index.html",
@@ -25,7 +25,7 @@ var DATEIEN = [
   "assets/design.js",
   "assets/designs.css",
   "assets/doku.js",
-  "assets/overlays.js?v=6",
+  "assets/overlays.js?v=8",
   "assets/favicon.svg",
   "assets/fehlerhilfe.js",
   "assets/kurs.js",

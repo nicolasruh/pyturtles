@@ -36,6 +36,14 @@
     beobachter.observe(document.documentElement, { attributes: true });
     var farbschema = matchMedia("(prefers-color-scheme: dark)");
     farbschema.addEventListener("change", design);
+    function vollbildOverlays() {
+      // Native iframe fullscreen only displays descendants of its own document.
+      var vollbild = document.fullscreenElement || document.webkitFullscreenElement;
+      (vollbild ? document.body : window.parent.document.body).appendChild(gast);
+    }
+    ["fullscreenchange", "webkitfullscreenchange"].forEach(function (typ) {
+      document.addEventListener(typ, vollbildOverlays);
+    });
     window.addEventListener("pagehide", function (event) {
       if (event.persisted) return;
       beobachter.disconnect();

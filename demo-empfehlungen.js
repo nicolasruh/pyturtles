@@ -14,7 +14,7 @@
     farblisten: { aufgaben: ["rainbowbenzen", "spiralblume_11", "zufallsreihenfolge"], kurs: ["farbliste", "regenbogen", "groessen"] },
     zahlenraten: { aufgaben: ["additionstrainer", "rechentrainer", "nim-spiel"], kurs: ["tasten", "zeichenmaschine", "snake-steuern"],
       hinweis: "Diese Kursübungen behandeln Tastensteuerung; Texteingaben sind dort kein eigenes Thema." },
-    "sternenhimmel-ohne-uebergabewerte": { aufgaben: ["blume_2", "gatter", "inputpoly"], kurs: ["sternenhimmel", "reihenfolge", "garten"] }
+    objekte: { aufgaben: ["derspringendepunkt", "flappyturtle", "inputpoly"], kurs: ["tasten", "zeichenmaschine", "snake-steuern"] }
   };
   var konzepte = {
     stern: ["befehle", "schleifen", "farben"],
@@ -28,7 +28,7 @@
     polygone: ["funktionen", "variablen", "schleifen"],
     farblisten: ["listen", "farben", "schleifen"],
     zahlenraten: ["eingaben", "zufall", "verzweigungen", "schleifen"],
-    "sternenhimmel-ohne-uebergabewerte": ["funktionen", "zufall"]
+    objekte: ["objekte", "ereignisse", "animation"]
   };
   Object.keys(empfehlungen).forEach(function (id) { empfehlungen[id].konzepte = konzepte[id]; });
 

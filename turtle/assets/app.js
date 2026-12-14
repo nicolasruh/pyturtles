@@ -1088,9 +1088,13 @@
   // «programm»: Editor gross, Feld und Ausgabe schmal daneben; «feld»: Turtle-Feld so gross wie möglich.
   // Wo der Browser es erlaubt, zusätzlich echtes Vollbild (ohne Browserleiste); sonst nur die Ansicht.
   var vollbildModus = null;
+  var dokuPlatz = document.createTextNode("");
+  $("knopfDoku").before(dokuPlatz);
   function istVollbild() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
   function vollbildSetzen(modus) {
     vollbildModus = modus;
+    if (modus === "programm") document.querySelector(".bk-bau .tu-sektionkopf").appendChild($("knopfDoku"));
+    else dokuPlatz.after($("knopfDoku"));
     if (modus) document.body.dataset.vollbild = modus; else delete document.body.dataset.vollbild;
     schriftZeigen();
     document.querySelectorAll(".tu-vollbild").forEach(function (k) {

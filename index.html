@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Python programmieren lernen mit PyTurtles</title>
-  <link rel="stylesheet" href="kurs.css?v=7">
+  <link rel="stylesheet" href="kurs.css?v=8">
   <link rel="stylesheet" href="turtle/assets/designs.css">
 </head>
 <body>
@@ -12,10 +12,12 @@
   <header class="kopf">
     <h1>Python programmieren lernen mit PyTurtles</h1>
     <nav class="bereichsnavigation" aria-label="Bereiche">
-      <a href="?bereich=demos" data-bereich="demos">Demos</a>
-      <a href="?bereich=aufgaben" data-bereich="aufgaben">Aufgaben</a>
-      <a href="?bereich=kurs" data-bereich="kurs">Kurs</a>
-      <a href="turtle/">Editor</a>
+      <div class="ansichtsumschalter" role="group" aria-label="Ansicht wechseln">
+        <a href="?bereich=demos" data-bereich="demos">Demos</a>
+        <a href="?bereich=aufgaben" data-bereich="aufgaben">Aufgaben</a>
+        <a href="?bereich=kurs" data-bereich="kurs">Kurs</a>
+      </div>
+      <a class="editorlink" href="turtle/">Editor ↗</a>
     </nav>
     <p class="design-status" id="designStatus" role="status" aria-live="polite"></p>
   </header>
@@ -48,6 +50,7 @@
           <option value="stufe">Schwierigkeit, dann Name</option>
         </select>
       </label>
+      <button type="button" id="filterEntfernen" disabled>Filter entfernen</button>
     </div>
     <div class="karten" id="aufgabenliste"></div>
     <p id="keine-treffer" hidden>Keine Aufgaben für diese Auswahl.</p>
@@ -60,10 +63,10 @@
   </section>
 </main>
 <script src="turtle/assets/run-fortschritt.js"></script>
-<script src="turtle/assets/befehle.js"></script>
+<script src="turtle/assets/befehle.js?v=8"></script>
 <script src="turtle/assets/kurs.js"></script>
 <script src="turtle/assets/kursuebersicht.js?v=7"></script>
 <script src="kurs-design.js"></script>
-<script src="uebersicht.js?v=7"></script>
+<script src="uebersicht.js?v=8"></script>
 </body>
 </html>

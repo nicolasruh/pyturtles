@@ -33,6 +33,10 @@ abgeglichen werden; die Kopie erhält Änderungen nicht automatisch.
   Farbvariablen und Schrift werden vom Editor übernommen; Attribut- und
   Betriebssystem-Farbschemawechsel aktualisieren die Übernahme. Beim Entladen
   des iframe werden Host und Listener entfernt.
+  Bei nativem iframe-Vollbild wird der Shadow-Host ins Editor-Dokument
+  übernommen und beim Verlassen zurückverschoben. Der Doku-Knopf bleibt im
+  Programmkopf sichtbar, auch wenn schmale Vollbildansichten die Speicherleiste
+  ausblenden.
 - Derselbe Overlayhelper bietet asynchrone Eingabe-, Bestätigungs- und
   Hinweisdialoge. Aufrufstellen müssen die Bestätigung abwarten; bei Abbruch
   darf keine Änderung stattfinden. Fokus und ARIA-Verweise berücksichtigen
@@ -40,6 +44,10 @@ abgeglichen werden; die Kopie erhält Änderungen nicht automatisch.
   Doku-Bezug, statt auf eine unerreichbare ID zu verweisen.
 - `demo-empfehlungen.js` ordnet jeder Demo ähnliche freie Aufgaben und
   Kursübungen zu. Die Kursübungstitel werden aus der lokalen Kurskopie geladen.
+- `laufzeit/skulpt.html` ergänzt `onmousemove(fun)` auch an `Screen()`:
+  Mausbewegung ohne Klick mit dem bestehenden Eventmanager, Zoomkoordinaten,
+  Pause und Fehlerbehandlung. Dies ist eine dokumentierte PyTurtles-Erweiterung;
+  Drag-Handler einzelner Turtles bleiben unverändert.
 
 ## Programme und Fortschritt
 

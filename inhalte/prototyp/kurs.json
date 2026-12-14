@@ -61,22 +61,22 @@
           "startcode": "from turtle import *\n  \ndef polygon(edges):\n  for i in range(edges):\n    forward(100)\n    right(360/edges)\n    \ndef teleport(x,y):\n  penup()\n  goto(x,y)\n  pendown()\n\npensize(3) \nspeed(5)\nteleport(-100,150)\nfor e in range(3,9):\n  polygon(e)\n"
         },
         {
-          "id": "demo-farblisten",
-          "titel": "Farblisten",
-          "text": "Dieses Demo führt ein in den Umgang mit Listen (bzw. Arrays).",
-          "startcode": "from turtle import *\nfrom random import *\n \nspeed(2)\npenup()\nScreen().bgcolor(\"#222222\")\n \nfarben = [\"green\", \"red\", \"blue\"]\n#farben.extend([\"yellow\", \"white\"])\n#farben.append(\"violet\")\nprint(farben)\n\nfarben.sort()\n#shuffle(farben)\n#print(farben)\n\n#radien = [40, 10, 30]\n\ngoto(-150,0)\nfor i in range(len(farben)):\n  color(farben[i])\n  dot(50)\n  #dot(radien[i])\n  forward(70)\n\n'''  \ngoto(-150,-70)\nfarbenKopie = list(farben)\nwhile (len(farbenKopie) > 0):\n  color(farbenKopie.pop())\n  dot(30)\n  forward(70)\n  print(farbenKopie)\n'''  \n\n"
-        },
-        {
           "id": "demo-zahlenraten",
           "titel": "Zahlenraten",
           "text": "Dieses Demo führt ein in Eingaben sowie Textausgabe (in die Konsole bzw. Zeichnungsfläche).",
           "startcode": "from turtle import * \nfrom random import randint\n\nScreen().setworldcoordinates(-50,-200,200,50)\npenup()\nmerkzahl = randint(1, 10)\nwrite(\"Erraten Sie die von mir ausgewählte Zahl!\")\ngoto(0,-30)\n\neingabe = 0\nwhile eingabe != merkzahl:\n  eingabe = int(input(\"Ihr Tipp: \"))\n  write(eingabe)\n  forward(15)\n  \ngoto(0,-60) \ncolor(\"green\")\nwrite(\"Richtig: \" + str(eingabe), font=(\"Arial\", 15))\n"
         },
         {
-          "id": "demo-sternenhimmel-ohne-uebergabewerte",
-          "titel": "Sternenhimmel ohne Übergabewerte",
-          "text": "Dieses Demo führt ein in selbst definierte Funktionen.",
-          "startcode": "from turtle import *\nfrom random import *\n \nScreen().bgcolor(\"white\")\nspeed(0)\npensize(3)\nsize = 33\n\n'''\ndef stern():\n  for i in range(6):\n    forward(size)\n    backward(size)\n    right(360/6)\n'''\n  \nfor e in range (100):\n  penup()\n  goto(randint(-200,200),randint(-200,200))\n  pendown()\n  color(randint(150,220),randint(150,255),randint(150,255),0.6)\n  #right(randint(0,360))\n  #size = randint(10,50)\n\n  for i in range(6):\n    forward(size)\n    backward(size)\n    right(360/6)\n \n  #stern()\n"
+          "id": "demo-farblisten",
+          "titel": "Farblisten",
+          "text": "Dieses Demo führt ein in den Umgang mit Listen (bzw. Arrays).",
+          "startcode": "from turtle import *\nfrom random import *\n \nspeed(2)\npenup()\nScreen().bgcolor(\"#222222\")\n \nfarben = [\"green\", \"red\", \"blue\"]\n#farben.extend([\"yellow\", \"white\"])\n#farben.append(\"violet\")\nprint(farben)\n\nfarben.sort()\n#shuffle(farben)\n#print(farben)\n\n#radien = [40, 10, 30]\n\ngoto(-150,0)\nfor i in range(len(farben)):\n  color(farben[i])\n  dot(50)\n  #dot(radien[i])\n  forward(70)\n\n'''  \ngoto(-150,-70)\nfarbenKopie = list(farben)\nwhile (len(farbenKopie) > 0):\n  color(farbenKopie.pop())\n  dot(30)\n  forward(70)\n  print(farbenKopie)\n'''  \n\n"
+        },
+        {
+          "id": "demo-objekte",
+          "titel": "Objekte",
+          "text": "Drei Turtle-Objekte, drei Rollen: Blau zeichnet selbständig, Rot reagiert auf die Pfeiltasten und Grün folgt der Maus im Turtle-Feld.",
+          "startcode": "from turtle import *\n\ntracer(0)\n\nzeichner = Turtle()\nzeichner.shape(\"turtle\")\nzeichner.color(\"royalblue\")\nzeichner.pensize(2)\nzeichner.penup()\nzeichner.goto(-130, 70)\nzeichner.pendown()\n\nspieler = Turtle()\nspieler.shape(\"turtle\")\nspieler.color(\"crimson\")\nspieler.penup()\nspieler.goto(80, -100)\n\nfolger = Turtle()\nfolger.shape(\"turtle\")\nfolger.color(\"forestgreen\")\nfolger.penup()\nfolger.goto(100, 100)\n\n\ndef vor():\n    spieler.forward(20)\n\n\ndef zurueck():\n    spieler.backward(20)\n\n\ndef links():\n    spieler.left(30)\n\n\ndef rechts():\n    spieler.right(30)\n\n\ndef maus(x, y):\n    folger.goto(x, y)\n\n\ndef muster():\n    zeichner.forward(120)\n    zeichner.right(155)\n    update()\n    ontimer(muster, 100)\n\n\nonkey(vor, \"Up\")\nonkey(zurueck, \"Down\")\nonkey(links, \"Left\")\nonkey(rechts, \"Right\")\n# PyTurtles-Erweiterung: Mausbewegungen statt nur Klicks.\nonmousemove(maus)\nlisten()\nmuster()\n"
         }
       ]
     },

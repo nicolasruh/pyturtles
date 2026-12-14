@@ -94,6 +94,7 @@ test("Jede Demo verweist auf vorhandene Aufgaben und Kursübungen", function () 
   var sma = JSON.parse(fs.readFileSync(path.join(__dirname, "../inhalte/sma/kurs.json"), "utf8"));
   var aufgaben = new Set(daten.aufgaben.map(function (a) { return a.slug; }));
   var kursaufgaben = new Set(sma.reihen.flatMap(function (r) { return r.aufgaben.map(function (a) { return a.id; }); }));
+  var konzepte = require("../turtle/assets/befehle.js").konzept;
   assert.deepEqual(Object.keys(empfehlungen).sort(), daten.demos.map(function (d) { return d.slug; }).sort());
   daten.demos.forEach(function (demo) {
     var e = empfehlungen[demo.slug];
@@ -103,6 +104,7 @@ test("Jede Demo verweist auf vorhandene Aufgaben und Kursübungen", function () 
     assert.equal(new Set(e.kurs).size, e.kurs.length, demo.slug);
     e.aufgaben.forEach(function (id) { assert.ok(aufgaben.has(id), demo.slug + ": " + id); });
     e.kurs.forEach(function (id) { assert.ok(kursaufgaben.has(id), demo.slug + ": " + id); });
+    e.konzepte.forEach(function (id) { assert.ok(konzepte[id], demo.slug + ": " + id); });
   });
 
 });

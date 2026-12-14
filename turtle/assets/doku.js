@@ -306,7 +306,8 @@
   $("dokuZu").addEventListener("click", function () { schliessen(true); });
   // Esc schliesst zuerst die Doku (vor dem Vollbild); nicht, wenn ein Dialog offen ist
   function escape(e) {
-    if (e.key !== "Escape" || panel.hidden || window.TurtleOverlays.root.querySelector("dialog[open]")) return;
+    if (e.key !== "Escape" || panel.hidden || window.TurtleOverlays.root.querySelector("dialog[open]") ||
+        panel.ownerDocument.querySelector("dialog[open]")) return;
     e.stopPropagation();
     schliessen(e.composedPath().indexOf(panel) >= 0);
   }

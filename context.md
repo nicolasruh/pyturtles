@@ -32,7 +32,8 @@ jeweils mit einem kurzen erklärenden Untertitel:
 | Kurs | `?bereich=kurs` | Geführtes Lernen in aufeinander abgestimmten Serien |
 | Freier Editor | `turtle/` | Unabhängig von Demo, Aufgabe oder Kurs programmieren |
 
-Neben dem Ansichtsumschalter steht der Editor-Link. Direktlinks zu Kursaufgaben
+Die drei Ansichten bilden einen zusammenhängenden Umschalter; der separate
+Editor-Knopf steht rechts. Direktlinks zu Kursaufgaben
 funktionieren weiterhin ohne Demo-/Aufgabenübersicht:
 `turtle/?kurs=inhalte/sma&aufgabe=<id>`. Der bisherige Kursname
 `turtle-aufgaben/beispiel` verweist im Prototyp auf dieselbe lokale Kopie und
@@ -46,7 +47,13 @@ zugehörige Aufgabe; der Overlaydialog verwendet dieselben Ziele.
 
 ## Inhalte und Darstellung
 
-- 12 Demos und 79 freie Aufgaben aus [RessourcenOinf/](RessourcenOinf/).
+- 12 Demos und 79 freie Aufgaben in [RessourcenOinf/](RessourcenOinf/).
+  Die ursprüngliche Entwurfsdemo ist nicht mehr im Angebot; «Zahlenraten»
+  steht vor «Farblisten». Den Abschluss bildet die neue Demo «Objekte»:
+  drei Turtles zeichnen selbständig, reagieren auf Pfeiltasten bzw. folgen
+  der Maus. Ihr Code liegt neben der Markdown-Quelle in `main.py`.
+  Der Generator lässt unveröffentlichte Demos aus und übernimmt lokalen
+  Python-Code ohne erneuten Download.
   [inhalte/kursdaten.json](inhalte/kursdaten.json) enthält die aufbereiteten
   Inhalte, [inhalte/prototyp/kurs.json](inhalte/prototyp/kurs.json) die
   Editor-/Prüfungsdaten für diese Inhalte.
@@ -56,7 +63,8 @@ zugehörige Aufgabe; der Overlaydialog verwendet dieselben Ziele.
   grosse Thumbnails, Titel und Erledigt-Anzeige oben, Sterne rechts oben,
   kleine Tags unten. Kein zusätzlicher «offen»-Status.
 - Tags und Sterne verlinken die Aufgabenübersicht mit passendem Filter;
-  Sortier-/Filtercontrols bleiben kompakt.
+  Sortier-/Filtercontrols bleiben kompakt. «Filter entfernen» löscht
+  Schwierigkeit und Konzept (auch aus der URL), nicht die Sortierwahl.
 - Demos zeigen rechts neben «Erweiterungen» den Stand `x / y umgesetzt`.
   Unter «Mehr»: ähnliche Aufgaben, passende Kursübungen, benutzte Konzepte
   als Doku-Links und freie Aufgabenauswahl. Die Zuordnung steht in
@@ -64,6 +72,9 @@ zugehörige Aufgabe; der Overlaydialog verwendet dieselben Ziele.
 - Aufgaben zeigen eine minimale Aufgabenstellung, ein kleineres Bild daneben
   und «Habe ich umgesetzt». Erweiterungen sind Anregungen, keine eigene
   Fortschrittsanforderung.
+- Aufgaben- und Erweiterungsbilder sind gleich kompakte Vorschauen.
+  Ein Klick öffnet ein fensterzentriertes Bild; ×, Esc oder Hintergrundklick
+  schliessen es wieder.
 - Für Quadrat, Stern, Treppe, DashDot und Olympische Ringe ist eine
   Zielbildprüfung möglich; passende Läufe setzen die Umsetzungsmarkierung.
   Grösse und Position müssen ungefähr der Vorlage entsprechen. Andere
@@ -128,6 +139,9 @@ bleiben. Der Elementlookup berücksichtigt beide DOM-Bereiche.
   Editor-/Turtle-Geometrie. Sie bleibt beim Weiterarbeiten offen; ×, Esc oder
   der Doku-Knopf schliessen sie. Bei Platzmangel überdeckt sie Inhalt.
   Eine dauerhaft reservierte rechte Spalte ist bewusst nicht umgesetzt.
+  Im Programm-Vollbild bleibt der Doku-Knopf im Programmkopf erreichbar;
+  die Doku überlagert rechts das Turtle-Feld. Bei echtem iframe-Vollbild
+  wandert der Shadow-Host vorübergehend ins Editor-Dokument und danach zurück.
 - Doku/Dialoge übernehmen Farbtokens und Schrift direkt vom Editor, auch bei
   Design- und Betriebssystem-Farbschemawechseln. Die Übersicht bleibt bewusst
   hell. Ein Designknopf steht rechts oben.
@@ -145,6 +159,12 @@ bleiben. Der Elementlookup berücksichtigt beide DOM-Bereiche.
 paralleler Kursänderungen zuständig. [run-einbettung.js](turtle/assets/run-einbettung.js)
 meldet die iframe-Höhe; Erfolgsmeldungen an die Elternseite werden auf
 Ursprung, Absender, Nachrichtenart und Aufgaben-ID geprüft.
+
+Die Skulpt-Laufzeit ergänzt `onmousemove(fun)` bzw. `Screen().onmousemove(fun)`
+für Mausbewegungen ohne Klick; `None` meldet den Handler ab. Dies ist eine
+explizit dokumentierte PyTurtles-Erweiterung, keine Standard-Python-Turtle-API.
+Sie verwendet den vorhandenen Eventmanager inklusive Zoomkoordinaten,
+Pausen und Fehlermeldungen; Turtle-Dragging wird nicht verändert.
 
 ## Starten, Prüfen und spätere Zusammenführung
 

@@ -69,9 +69,9 @@ def download_demo_code(paths):
     result = {}
     for path in paths:
         slug = demo_slug(path)
-        if slug == "sternenhimmel-ohne-uebergabewerte":
-            # Both original Markdown files reference the same Trinket.
-            result[slug] = result["sternenhimmel"]
+        local_code = path.parent / "main.py"
+        if local_code.is_file():
+            result[slug] = local_code.read_text(encoding="utf-8")
             continue
         url = "https://py.oinf.ch/demos/" + slug
         with urllib.request.urlopen(url, timeout=30) as response:
@@ -212,11 +212,21 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--aktualisiere-demos", action="store_true")
     args = parser.parse_args()
-    demo_paths = sorted((SOURCES / "03.demos").glob("*/default.md"))
+    demo_paths = [
+        p for p in sorted((SOURCES / "03.demos").glob("*/default.md"))
+        if read_source(p)[0].get("published") is not False
+    ]
+    zahlenraten = next(p for p in demo_paths if demo_slug(p) == "zahlenraten")
+    demo_paths.remove(zahlenraten)
+    demo_paths.insert(next(i for i, p in enumerate(demo_paths) if demo_slug(p) == "farblisten"), zahlenraten)
     task_paths = sorted((SOURCES / "05.aufgaben").glob("*/item.md"))
     if args.aktualisiere_demos:
         write_json(DEMO_CODE, download_demo_code(demo_paths))
     demo_code = json.loads(DEMO_CODE.read_text(encoding="utf-8"))
+    for path in demo_paths:
+        local_code = path.parent / "main.py"
+        if local_code.is_file():
+            demo_code[demo_slug(path)] = local_code.read_text(encoding="utf-8").rstrip()
     demo_ids = {demo_slug(p) for p in demo_paths}
     task_ids = {p.parent.name for p in task_paths}
     demos = [make_item(p, "demo", demo_ids, task_ids) for p in demo_paths]
